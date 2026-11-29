@@ -1,5 +1,6 @@
 holidays:
   # @source http://www.gov.ai/holiday.php
+  # @source https://web.archive.org/web/20250425025259/https://www.gov.ai/service/public-holidays-for-2025
   AI:
     names:
       en: Anguilla
@@ -40,10 +41,10 @@ holidays:
       1st monday in August:
         name:
           en: August Monday
-      1st thursday in August:
+      thursday after 1st monday in August:
         name:
           en: August Thursday
-      1st friday in August:
+      friday after 1st monday in August:
         _name: Constitution Day
       12-19:
         name:
