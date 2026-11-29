@@ -1,0 +1,155 @@
+[
+  {
+    "date": "2029-01-01 00:00:00",
+    "start": "2028-12-31T16:00:00.000Z",
+    "end": "2029-01-01T16:00:00.000Z",
+    "name": "一月一日",
+    "type": "public",
+    "rule": "01-01 not on Sunday",
+    "_weekday": "Mon"
+  },
+  {
+    "date": "2029-02-13 00:00:00",
+    "start": "2029-02-12T16:00:00.000Z",
+    "end": "2029-02-13T16:00:00.000Z",
+    "name": "農曆年初一",
+    "type": "public",
+    "rule": "chinese 01-0-01 not on Sunday",
+    "_weekday": "Tue"
+  },
+  {
+    "date": "2029-02-14 00:00:00",
+    "start": "2029-02-13T16:00:00.000Z",
+    "end": "2029-02-14T16:00:00.000Z",
+    "name": "農曆年初二",
+    "type": "public",
+    "rule": "chinese 01-0-02 not on Sunday",
+    "_weekday": "Wed"
+  },
+  {
+    "date": "2029-02-15 00:00:00",
+    "start": "2029-02-14T16:00:00.000Z",
+    "end": "2029-02-15T16:00:00.000Z",
+    "name": "農曆年初三",
+    "type": "public",
+    "rule": "chinese 01-0-03 not on Sunday",
+    "_weekday": "Thu"
+  },
+  {
+    "date": "2029-03-30 00:00:00",
+    "start": "2029-03-29T16:00:00.000Z",
+    "end": "2029-03-30T16:00:00.000Z",
+    "name": "耶穌受難節",
+    "type": "public",
+    "rule": "easter -2",
+    "_weekday": "Fri"
+  },
+  {
+    "date": "2029-03-31 00:00:00",
+    "start": "2029-03-30T16:00:00.000Z",
+    "end": "2029-03-31T16:00:00.000Z",
+    "name": "耶穌受難節翌日",
+    "type": "public",
+    "rule": "easter -1",
+    "_weekday": "Sat"
+  },
+  {
+    "date": "2029-04-02 00:00:00",
+    "start": "2029-04-01T16:00:00.000Z",
+    "end": "2029-04-02T16:00:00.000Z",
+    "name": "復活節星期一",
+    "type": "public",
+    "rule": "easter 1",
+    "_weekday": "Mon"
+  },
+  {
+    "date": "2029-04-04 00:00:00",
+    "start": "2029-04-03T16:00:00.000Z",
+    "end": "2029-04-04T16:00:00.000Z",
+    "name": "清明節",
+    "type": "public",
+    "rule": "chinese 5-01 solarterm not on Sunday",
+    "_weekday": "Wed"
+  },
+  {
+    "date": "2029-05-01 00:00:00",
+    "start": "2029-04-30T16:00:00.000Z",
+    "end": "2029-05-01T16:00:00.000Z",
+    "name": "勞動節",
+    "type": "public",
+    "rule": "05-01 not on Sunday",
+    "_weekday": "Tue"
+  },
+  {
+    "date": "2029-05-21 00:00:00",
+    "start": "2029-05-20T16:00:00.000Z",
+    "end": "2029-05-21T16:00:00.000Z",
+    "name": "佛誕翌日",
+    "type": "public",
+    "rule": "substitutes chinese 04-0-08 if Sunday then next Monday",
+    "_weekday": "Mon"
+  },
+  {
+    "date": "2029-06-16 00:00:00",
+    "start": "2029-06-15T16:00:00.000Z",
+    "end": "2029-06-16T16:00:00.000Z",
+    "name": "端午節",
+    "type": "public",
+    "rule": "chinese 05-0-05 not on Sunday",
+    "_weekday": "Sat"
+  },
+  {
+    "date": "2029-07-02 00:00:00",
+    "start": "2029-07-01T16:00:00.000Z",
+    "end": "2029-07-02T16:00:00.000Z",
+    "name": "香港特別行政區成立紀念日翌日",
+    "type": "public",
+    "rule": "substitutes 07-01 if Sunday then next Monday",
+    "_weekday": "Mon"
+  },
+  {
+    "date": "2029-09-24 00:00:00",
+    "start": "2029-09-23T16:00:00.000Z",
+    "end": "2029-09-24T16:00:00.000Z",
+    "name": "中秋節後第二日",
+    "type": "public",
+    "rule": "substitutes chinese 08-0-16 if Sunday then next Monday",
+    "_weekday": "Mon"
+  },
+  {
+    "date": "2029-10-01 00:00:00",
+    "start": "2029-09-30T16:00:00.000Z",
+    "end": "2029-10-01T16:00:00.000Z",
+    "name": "國慶日",
+    "type": "public",
+    "rule": "10-01 not on Sunday",
+    "_weekday": "Mon"
+  },
+  {
+    "date": "2029-10-16 00:00:00",
+    "start": "2029-10-15T16:00:00.000Z",
+    "end": "2029-10-16T16:00:00.000Z",
+    "name": "重陽節",
+    "type": "public",
+    "rule": "chinese 09-0-09 not on Sunday",
+    "_weekday": "Tue"
+  },
+  {
+    "date": "2029-12-25 00:00:00",
+    "start": "2029-12-24T16:00:00.000Z",
+    "end": "2029-12-25T16:00:00.000Z",
+    "name": "聖誕節",
+    "type": "public",
+    "rule": "12-25 not on Sunday",
+    "_weekday": "Tue"
+  },
+  {
+    "date": "2029-12-26 00:00:00",
+    "start": "2029-12-25T16:00:00.000Z",
+    "end": "2029-12-26T16:00:00.000Z",
+    "name": "聖誕節後第一個周日",
+    "type": "public",
+    "rule": "12-26 not on Sunday",
+    "_weekday": "Wed"
+  }
+]

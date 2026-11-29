@@ -3,19 +3,10 @@
     "date": "2019-01-01 00:00:00",
     "start": "2019-01-01T00:00:00.000Z",
     "end": "2019-01-02T00:00:00.000Z",
-    "name": "New Year's Day",
+    "name": "New Year’s Day",
     "type": "public",
     "rule": "01-01",
     "_weekday": "Tue"
-  },
-  {
-    "date": "2019-01-07 00:00:00",
-    "start": "2019-01-07T00:00:00.000Z",
-    "end": "2019-01-08T00:00:00.000Z",
-    "name": "Bank Holiday",
-    "type": "bank",
-    "rule": "1st monday in January",
-    "_weekday": "Mon"
   },
   {
     "date": "2019-03-17 00:00:00",
@@ -40,7 +31,7 @@
     "date": "2019-03-31 00:00:00",
     "start": "2019-03-31T00:00:00.000Z",
     "end": "2019-03-31T23:00:00.000Z",
-    "name": "Mother's Day",
+    "name": "Mother’s Day",
     "type": "observance",
     "rule": "easter -21",
     "_weekday": "Sun"
@@ -59,7 +50,7 @@
     "start": "2019-04-20T23:00:00.000Z",
     "end": "2019-04-21T23:00:00.000Z",
     "name": "Easter Sunday",
-    "type": "public",
+    "type": "observance",
     "rule": "easter",
     "_weekday": "Sun"
   },
@@ -76,7 +67,7 @@
     "date": "2019-05-06 00:00:00",
     "start": "2019-05-05T23:00:00.000Z",
     "end": "2019-05-06T23:00:00.000Z",
-    "name": "May Day",
+    "name": "First Monday in May",
     "type": "public",
     "rule": "1st monday in May",
     "_weekday": "Mon"
@@ -94,7 +85,7 @@
     "date": "2019-06-16 00:00:00",
     "start": "2019-06-15T23:00:00.000Z",
     "end": "2019-06-16T23:00:00.000Z",
-    "name": "Father's Day",
+    "name": "Father’s Day",
     "type": "observance",
     "rule": "3rd sunday in June",
     "_weekday": "Sun"
@@ -112,7 +103,7 @@
     "date": "2019-10-28 00:00:00",
     "start": "2019-10-28T00:00:00.000Z",
     "end": "2019-10-29T00:00:00.000Z",
-    "name": "October Bank Holiday",
+    "name": "Last Monday in October",
     "type": "public",
     "rule": "1st Monday before 11-01",
     "_weekday": "Mon"
@@ -130,7 +121,7 @@
     "date": "2019-12-26 00:00:00",
     "start": "2019-12-26T00:00:00.000Z",
     "end": "2019-12-27T00:00:00.000Z",
-    "name": "St. Stephen's Day",
+    "name": "St. Stephen’s Day",
     "type": "public",
     "rule": "12-26",
     "_weekday": "Thu"

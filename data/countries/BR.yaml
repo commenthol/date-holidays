@@ -31,11 +31,25 @@ holidays:
       04-21:
         name:
           pt: Dia de Tiradentes
-          en: Tiradentes' Day
-      easter -50 PT110H:
+          en: Tiradentes’ Day
+      easter -50 PT48H:
         name:
           pt: Carnaval
           en: Carnival
+        type: optional
+      # Carnival Monday & Tuesday — national bank holidays (banks closed) per
+      # Resolução CMN nº 4.880, art. 6. Modeled as two separate days because
+      # Carnival Tuesday is also a state public holiday in Rio de Janeiro
+      # (states.RJ, easter -47), which overrides this national entry.
+      # @source https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4880
+      easter -48:
+        _name: Carnival
+        type: bank
+      easter -47:
+        _name: Carnival
+        type: bank
+      easter -46 PT14H:
+        _name: Carnival
         type: optional
       easter -2:
         _name: easter -2
@@ -47,13 +61,14 @@ holidays:
       2nd sunday in May:
         _name: Mothers Day
         type: observance
+      # @source https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4880
       easter 60:
         _name: easter 60
-        type: optional
+        type: bank
       06-12:
         name:
           pt: Dia dos Namorados
-          en: Lovers' Day
+          en: Lovers’ Day
         type: observance
       2nd sunday in August:
         _name: Fathers Day
@@ -209,14 +224,45 @@ holidays:
             type: public
             active:
               - from: 1995-12-04
-      # ES:
-      #   name: Espírito Santo
-      #  zones:
-      #    - America/Sao_Paulo
-      # GO:
-      #   name: Goiás
-      #  zones:
-      #    - America/Sao_Paulo
+      ES:
+        name: Espírito Santo
+        # Data Magna do Estado: feriado estadual desde a Lei 11.010/2019.
+        # @source https://g1.globo.com/es/espirito-santo/noticia/2025/04/26/saiba-o-que-funciona-e-nao-funciona-no-feriado-de-nossa-senhora-da-penha-no-es.ghtml
+        zones:
+          - America/Sao_Paulo
+        days:
+          # "segunda-feira, oito dias depois do domingo de Páscoa"
+          easter 8:
+            name:
+              pt: Dia de Nossa Senhora da Penha
+            type: public
+            active:
+              - from: 2019-07-04
+      GO:
+        name: Goiás
+        sources:
+          - https://legisla.casacivil.go.gov.br/pesquisa_legislacao/100979/lei-20756
+        zones:
+          - America/Sao_Paulo
+        days:
+          07-26:
+            name:
+              pt: Fundação da Cidade de Goiás
+          10-24:
+            name:
+              pt: Lançamento da pedra fundamental de Goiânia
+        regions:
+          GOIANIA:
+            name: Goiânia
+            # Padroeira de Goiânia, feriado municipal pela Lei 701/1956.
+            # @source https://goias.gov.br/juceg/feriado-municipal-devido-ao-dia-de-nossa-senhora-auxiliadora-padroeira-do-municipio-de-goiania/
+            days:
+              05-24:
+                name:
+                  pt: Nossa Senhora Auxiliadora
+                type: public
+                active:
+                  - from: 1956-08-30
       MA:
         name: Maranhão
         zones:
@@ -309,7 +355,7 @@ holidays:
               06-24:
                 name:
                   pt: São João
-                  en: Saint John's Day
+                  en: Saint John’s Day
                 type: public
               07-16:
                 name:

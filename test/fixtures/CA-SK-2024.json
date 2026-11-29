@@ -3,7 +3,7 @@
     "date": "2024-01-01 00:00:00",
     "start": "2024-01-01T06:00:00.000Z",
     "end": "2024-01-02T06:00:00.000Z",
-    "name": "New Year's Day",
+    "name": "New Year’s Day",
     "type": "public",
     "rule": "01-01",
     "_weekday": "Mon"
@@ -21,7 +21,7 @@
     "date": "2024-02-14 00:00:00",
     "start": "2024-02-14T06:00:00.000Z",
     "end": "2024-02-15T06:00:00.000Z",
-    "name": "Valentine's Day",
+    "name": "Valentine’s Day",
     "type": "observance",
     "rule": "02-14",
     "_weekday": "Wed"
@@ -54,19 +54,10 @@
     "_weekday": "Fri"
   },
   {
-    "date": "2024-03-31 00:00:00",
-    "start": "2024-03-31T06:00:00.000Z",
-    "end": "2024-04-01T06:00:00.000Z",
-    "name": "Easter Sunday",
-    "type": "public",
-    "rule": "easter",
-    "_weekday": "Sun"
-  },
-  {
     "date": "2024-05-12 00:00:00",
     "start": "2024-05-12T06:00:00.000Z",
     "end": "2024-05-13T06:00:00.000Z",
-    "name": "Mother's Day",
+    "name": "Mother’s Day",
     "type": "observance",
     "rule": "2nd sunday after 05-01",
     "_weekday": "Sun"
@@ -84,7 +75,7 @@
     "date": "2024-06-16 00:00:00",
     "start": "2024-06-16T06:00:00.000Z",
     "end": "2024-06-17T06:00:00.000Z",
-    "name": "Father's Day",
+    "name": "Father’s Day",
     "type": "observance",
     "rule": "3rd sunday after 06-01",
     "_weekday": "Sun"
@@ -102,18 +93,9 @@
     "date": "2024-08-05 00:00:00",
     "start": "2024-08-05T06:00:00.000Z",
     "end": "2024-08-06T06:00:00.000Z",
-    "name": "Civic Holiday",
-    "type": "public",
-    "rule": "monday after 08-01",
-    "_weekday": "Mon"
-  },
-  {
-    "date": "2024-08-19 00:00:00",
-    "start": "2024-08-19T06:00:00.000Z",
-    "end": "2024-08-20T06:00:00.000Z",
     "name": "Saskatchewan Day",
     "type": "public",
-    "rule": "3rd monday after 08-01",
+    "rule": "1st monday in August",
     "_weekday": "Mon"
   },
   {
@@ -123,15 +105,6 @@
     "name": "Labour Day",
     "type": "public",
     "rule": "1st monday in September",
-    "_weekday": "Mon"
-  },
-  {
-    "date": "2024-09-30 00:00:00",
-    "start": "2024-09-30T06:00:00.000Z",
-    "end": "2024-10-01T06:00:00.000Z",
-    "name": "National Day for Truth and Reconciliation",
-    "type": "public",
-    "rule": "09-30 since 2021",
     "_weekday": "Mon"
   },
   {
@@ -169,14 +142,5 @@
     "type": "public",
     "rule": "12-25",
     "_weekday": "Wed"
-  },
-  {
-    "date": "2024-12-26 00:00:00",
-    "start": "2024-12-26T06:00:00.000Z",
-    "end": "2024-12-27T06:00:00.000Z",
-    "name": "Boxing Day",
-    "type": "public",
-    "rule": "12-26",
-    "_weekday": "Thu"
   }
 ]

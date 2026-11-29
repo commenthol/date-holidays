@@ -3,7 +3,7 @@
     "date": "2026-01-01 00:00:00",
     "start": "2026-01-01T07:00:00.000Z",
     "end": "2026-01-02T07:00:00.000Z",
-    "name": "New Year's Day",
+    "name": "New Year’s Day",
     "type": "public",
     "rule": "01-01",
     "_weekday": "Thu"
@@ -21,7 +21,7 @@
     "date": "2026-02-14 00:00:00",
     "start": "2026-02-14T07:00:00.000Z",
     "end": "2026-02-15T07:00:00.000Z",
-    "name": "Valentine's Day",
+    "name": "Valentine’s Day",
     "type": "observance",
     "rule": "02-14",
     "_weekday": "Sat"
@@ -45,15 +45,6 @@
     "_weekday": "Fri"
   },
   {
-    "date": "2026-04-05 00:00:00",
-    "start": "2026-04-05T07:00:00.000Z",
-    "end": "2026-04-06T07:00:00.000Z",
-    "name": "Easter Sunday",
-    "type": "public",
-    "rule": "easter",
-    "_weekday": "Sun"
-  },
-  {
     "date": "2026-04-06 00:00:00",
     "start": "2026-04-06T07:00:00.000Z",
     "end": "2026-04-07T07:00:00.000Z",
@@ -66,7 +57,7 @@
     "date": "2026-05-10 00:00:00",
     "start": "2026-05-10T07:00:00.000Z",
     "end": "2026-05-11T07:00:00.000Z",
-    "name": "Mother's Day",
+    "name": "Mother’s Day",
     "type": "observance",
     "rule": "2nd sunday after 05-01",
     "_weekday": "Sun"
@@ -84,9 +75,18 @@
     "date": "2026-06-21 00:00:00",
     "start": "2026-06-21T07:00:00.000Z",
     "end": "2026-06-22T07:00:00.000Z",
-    "name": "Father's Day",
+    "name": "Father’s Day",
     "type": "observance",
     "rule": "3rd sunday after 06-01",
+    "_weekday": "Sun"
+  },
+  {
+    "date": "2026-06-21 00:00:00",
+    "start": "2026-06-21T07:00:00.000Z",
+    "end": "2026-06-22T07:00:00.000Z",
+    "name": "National Indigenous Peoples Day",
+    "type": "public",
+    "rule": "06-21 since 2017",
     "_weekday": "Sun"
   },
   {
@@ -99,21 +99,12 @@
     "_weekday": "Wed"
   },
   {
-    "date": "2026-08-03 00:00:00",
-    "start": "2026-08-03T07:00:00.000Z",
-    "end": "2026-08-04T07:00:00.000Z",
-    "name": "Civic Holiday",
-    "type": "public",
-    "rule": "monday after 08-01",
-    "_weekday": "Mon"
-  },
-  {
     "date": "2026-08-17 00:00:00",
     "start": "2026-08-17T07:00:00.000Z",
     "end": "2026-08-18T07:00:00.000Z",
     "name": "Discovery Day",
     "type": "public",
-    "rule": "3rd monday after 08-01",
+    "rule": "3rd monday in August",
     "_weekday": "Mon"
   },
   {
@@ -130,7 +121,8 @@
     "start": "2026-09-30T07:00:00.000Z",
     "end": "2026-10-01T07:00:00.000Z",
     "name": "National Day for Truth and Reconciliation",
-    "type": "public",
+    "type": "observance",
+    "note": "Not a paid statutory holiday in all provinces and territories; Only federally-regulated employers governed by the Canada Labour Code are required to give their employees a paid day off work",
     "rule": "09-30 since 2021",
     "_weekday": "Wed"
   },
@@ -169,14 +161,5 @@
     "type": "public",
     "rule": "12-25",
     "_weekday": "Fri"
-  },
-  {
-    "date": "2026-12-26 00:00:00",
-    "start": "2026-12-26T07:00:00.000Z",
-    "end": "2026-12-27T07:00:00.000Z",
-    "name": "Boxing Day",
-    "type": "public",
-    "rule": "12-26",
-    "_weekday": "Sat"
   }
 ]

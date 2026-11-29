@@ -66,7 +66,7 @@ holidays:
             name:
               en: Canberra Day
           04-25: false
-          04-25 if sunday then next monday:
+          04-25 and if saturday,sunday then next monday:
             substitute: true
             name:
               en: Anzac Day
@@ -79,31 +79,44 @@ holidays:
               en: Reconciliation Day
           2nd monday in June:
             name:
-              en: Queen's Birthday
+              en: Queen’s Birthday
             active:
               - to: "2022-09-08"
           "2nd monday in June #1":
             name:
-              en: King's Birthday
+              en: King’s Birthday
             active:
               - from: "2022-09-09"
           1st monday in October:
             name:
               en: Labour Day
-      # @source https://www.legislation.nsw.gov.au/~/pdf/view/act/2010/115/whole
+      # @source https://www.legislation.nsw.gov.au/view/whole/html/inforce/current/act-2010-115
+      # @source https://www.legislation.nsw.gov.au/view/whole/html/inforce/current/sl-2011-0081
       NSW:
         name: New South Wales
         zones:
           - Australia/Sydney
         days:
+          04-25 and if saturday then next monday:
+            substitute: true
+            name:
+              en: Anzac Day
+            active:
+              - to: "2026-04-25"
+          04-25 and if saturday,sunday then next monday:
+            substitute: true
+            name:
+              en: Anzac Day
+            active:
+              - from: "2026-04-25"
           2nd monday in June:
             name:
-              en: Queen's Birthday
+              en: Queen’s Birthday
             active:
               - to: "2022-09-08"
           "2nd monday in June #1":
             name:
-              en: King's Birthday
+              en: King’s Birthday
             active:
               - from: "2022-09-09"
           1st monday in August:
@@ -113,13 +126,18 @@ holidays:
           1st monday in October:
             name:
               en: Labour Day
-      # @source https://legislation.nt.gov.au/en/Legislation/PUBLIC-HOLIDAYS-ACT-1981
+      # @source https://www.legislation.nt.gov.au/en/Legislation/PUBLIC-HOLIDAYS-ACT-1981
+      # @source https://www.legislation.nt.gov.au/en/Bills/Public-Holidays-Amendment-Bill-2023-S-86
       NT:
         name: Northern Territory
         zones:
           - Australia/Darwin
         days:
-          easter: false
+          easter:
+            name:
+              en: Easter Sunday
+            active:
+              - from: "2023-04-09"
           04-25: false
           04-25 if sunday then next monday:
             substitute: true
@@ -130,12 +148,12 @@ holidays:
               en: May Day
           2nd monday in June:
             name:
-              en: Queen's Birthday
+              en: Queen’s Birthday
             active:
               - to: "2022-09-08"
           "2nd monday in June #1":
             name:
-              en: King's Birthday
+              en: King’s Birthday
             active:
               - from: "2022-09-09"
           1st monday in August:
@@ -148,10 +166,15 @@ holidays:
           12-25 if saturday then next monday if sunday then next tuesday:
             substitute: true
             _name: 12-25
-          12-26 and if saturday then next monday if sunday then next tuesday: false
-          12-26 if saturday then next monday if sunday then next tuesday:
+          12-26 and if saturday then next monday if sunday then next tuesday:
             substitute: true
             _name: 12-26
+            active:
+              - from: "2023-12-26"
+          12-26 if saturday then next monday if sunday then next tuesday:
+            _name: 12-26
+            active:
+              - to: "2023-12-26"
           12-31 19:00:
             _name: 12-31
       # @source https://www.legislation.qld.gov.au/view/html/inforce/current/act-1983-018
@@ -172,7 +195,7 @@ holidays:
           2nd monday in June: false
           1st monday in October:
             name:
-              en: Queen's Birthday
+              en: Queen’s Birthday
             active:
               - to: "2022-09-08"
           "1st monday in October #1":
@@ -181,24 +204,28 @@ holidays:
               - from: "2022-09-09"
           12-24 18:00:
             _name: 12-24
-      # @source https://www.legislation.sa.gov.au/LZ/C/A/HOLIDAYS%20ACT%201910.aspx
+      # @source https://www.legislation.sa.gov.au/lz?path=%2FC%2FA%2FPublic%20Holidays%20Act%202023
       SA:
         name: South Australia
         zones:
           - Australia/Adelaide
         days:
-          easter: false
+          easter:
+            name:
+              en: Easter Sunday
+            active:
+              - from: "2024-03-31"
           2nd monday in March:
             name:
               en: Adelaide Cup Day
           2nd monday in June:
             name:
-              en: Queen's Birthday
+              en: Queen’s Birthday
             active:
               - to: "2022-09-08"
           "2nd monday in June #1":
             name:
-              en: King's Birthday
+              en: King’s Birthday
             active:
               - from: "2022-09-09"
           1st monday in October:
@@ -210,10 +237,15 @@ holidays:
           12-25 if saturday then next monday if sunday then next tuesday:
             substitute: true
             _name: 12-25
-          12-26 and if saturday then next monday if sunday then next tuesday: false
-          12-26 if saturday then next monday if sunday then next tuesday:
+          12-26 and if saturday then next monday if sunday then next tuesday:
             substitute: true
             name: Proclamation Day
+            active:
+              - from: "2024-12-26"
+          12-26 if saturday then next monday if sunday then next tuesday:
+            name: Proclamation Day
+            active:
+              - to: "2024-12-26"
           12-31 19:00:
             _name: 12-31
       # @source https://www.legislation.tas.gov.au/view/html/inforce/current/act-2000-096
@@ -223,26 +255,31 @@ holidays:
           - Australia/Hobart
         days:
           01-01 and if saturday,sunday then next monday: false
-          01-01 if saturday then next monday if sunday then next tuesday:
+          01-01 if saturday,sunday then next monday:
             substitute: true
             _name: 01-01
           2nd monday in March:
             name:
               en: Eight Hours Day
           easter -1: false
-          easter: false
+          # @source https://www.legislation.tas.gov.au/view/whole/html/asmade/act-2026-018
+          easter:
+            name:
+              en: Easter Sunday
+            active:
+              - from: "2026-10-09"
           easter +2:
             name: Easter Tuesday
             type: optional
             note: Public Service employees or contract dependent
           2nd monday in June:
             name:
-              en: Queen's Birthday
+              en: Queen’s Birthday
             active:
               - to: "2022-09-08"
           "2nd monday in June #1":
             name:
-              en: King's Birthday
+              en: King’s Birthday
             active:
               - from: "2022-09-09"
           1st monday in October: false
@@ -261,25 +298,199 @@ holidays:
               en: Labour Day
           2nd monday in June:
             name:
-              en: Queen's Birthday
+              en: Queen’s Birthday
             active:
               - to: "2022-09-08"
           "2nd monday in June #1":
             name:
-              en: King's Birthday
+              en: King’s Birthday
             active:
               - from: "2022-09-09"
           1st monday in October: false
           # introduced in 2015-08
-          # @source http://www.gazette.vic.gov.au/gazette/Gazettes2015
+          # @source http://www.gazette.vic.gov.au/gazette/Gazettes2015/GG2015S229.pdf
+          # @source https://business.vic.gov.au/business-information/public-holidays/victorian-public-holidays-2020
+          # @source https://business.vic.gov.au/business-information/public-holidays/victorian-public-holidays-2022
           1st friday before October:
             name:
               en: AFL Grand Final Friday
             note: Date might differ as dependent on AFL schedule
+            active:
+              - from: "2015-01-01"
+            disable:
+              - "2015-09-25"
+              - "2020-09-25"
+              - "2022-09-30"
+            enable:
+              - "2015-10-02"
+              - "2020-10-23"
+              - "2022-09-23"
           1st tuesday in November:
             name:
               en: Melbourne Cup
+          # @source https://www.vic.gov.au/school-term-dates-and-holidays-victoria
+          # 2026
+          "2026-04-03 P17D":
+            name:
+              en: Term 1 holidays
+            active:
+              - from: "2026-01-01"
+            type: school
+          "2026-06-27 P16D":
+            name:
+              en: Term 2 holidays
+            active:
+              - from: "2026-01-01"
+            type: school
+          "2026-09-19 P16D":
+            name:
+              en: Term 3 holidays
+            active:
+              - from: "2026-01-01"
+            type: school
+          # have to split the holidays over two entries - block doesn't wrap over end of year boundry
+          "2026-12-19 P12D":
+            name:
+              en: Term 4 holidays
+            active:
+              - from: "2026-01-01"
+            type: school
+          "2027-01-01 P27D":
+            name:
+              en: Term 4 holidays
+            active:
+              - from: "2026-01-01"
+            type: school
+          # 2027
+          "2027-03-26 P17D":
+            name:
+              en: Term 1 holidays
+            active:
+              - from: "2027-01-01"
+            type: school
+          "2027-06-26 P16D":
+            name:
+              en: Term 2 holidays
+            active:
+              - from: "2027-01-01"
+            type: school
+          "2027-09-18 P16D":
+            name:
+              en: Term 3 holidays
+            active:
+              - from: "2027-01-01"
+            type: school
+          # have to split the holidays over two entries - block doesn't wrap over end of year boundry
+          "2027-12-18 P13D":
+            name:
+              en: Term 4 holidays
+            active:
+              - from: "2027-01-01"
+            type: school
+          "2028-01-01 P27D":
+            name:
+              en: Term 4 holidays
+            active:
+              - from: "2027-01-01"
+            type: school
+          # 2028
+          "2028-04-01 P17D":
+            name:
+              en: Term 1 holidays
+            active:
+              - from: "2028-01-01"
+            type: school
+          "2028-07-01 P16D":
+            name:
+              en: Term 2 holidays
+            active:
+              - from: "2028-01-01"
+            type: school
+          "2028-09-23 P16D":
+            name:
+              en: Term 3 holidays
+            active:
+              - from: "2028-01-01"
+            type: school
+          # have to split the holidays over two entries - block doesn't wrap over end of year boundry
+          "2028-12-22 P9D":
+            name:
+              en: Term 4 holidays
+            active:
+              - from: "2028-01-01"
+            type: school
+          "2029-01-01 P29D":
+            name:
+              en: Term 4 holidays
+            active:
+              - from: "2028-01-01"
+            type: school
+          # 2029
+          "2029-03-30 P17D":
+            name:
+              en: Term 1 holidays
+            active:
+              - from: "2029-01-01"
+            type: school
+          "2029-06-30 P16D":
+            name:
+              en: Term 2 holidays
+            active:
+              - from: "2029-01-01"
+            type: school
+          "2029-09-22 P16D":
+            name:
+              en: Term 3 holidays
+            active:
+              - from: "2029-01-01"
+            type: school
+          # have to split the holidays over two entries - block doesn't wrap over end of year boundry
+          "2029-12-22 P9D":
+            name:
+              en: Term 4 holidays
+            active:
+              - from: "2029-01-01"
+            type: school
+          "2030-01-01 P29D":
+            name:
+              en: Term 4 holidays
+            active:
+              - from: "2029-01-01"
+            type: school
+          # 2030
+          "2030-04-06 P17D":
+            name:
+              en: Term 1 holidays
+            active:
+              - from: "2030-01-01"
+            type: school
+          "2030-06-29 P16D":
+            name:
+              en: Term 2 holidays
+            active:
+              - from: "2030-01-01"
+            type: school
+          "2030-09-21 P16D":
+            name:
+              en: Term 3 holidays
+            active:
+              - from: "2030-01-01"
+            type: school
+          # have to split the holidays over two entries - block doesn't wrap over end of year boundry
+          "2030-12-21 P10D":
+            name:
+              en: Term 4 holidays
+            active:
+              - from: "2030-01-01"
+            type: school
+          "2031-01-01 P27D":
+            name:
+              en: Term 4 holidays
+            active:
+              - from: "2030-01-01"
+            type: school
       # @source https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a639.html
+      # @source https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a147326.html
       WA:
         name: Western Australia
         zones:
@@ -290,7 +501,11 @@ holidays:
             name:
               en: Labour Day
           easter -1: false
-          easter: false
+          easter:
+            name:
+              en: Easter Sunday
+            active:
+              - from: "2022-04-17"
           04-25: false
           04-25 and if saturday,sunday then next monday:
             substitute: true
@@ -302,13 +517,13 @@ holidays:
           2nd monday in June: false
           monday before October:
             name:
-              en: Queen's Birthday
+              en: Queen’s Birthday
             note: Might be on a different day; is proclaimed by Governor
             active:
               - to: "2022-09-08"
           "monday before October #1":
             name:
-              en: King's Birthday
+              en: King’s Birthday
             note: Might be on a different day; is proclaimed by Governor
             active:
               - from: "2022-09-09"

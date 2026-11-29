@@ -3,7 +3,7 @@
     "date": "2023-01-01 00:00:00",
     "start": "2022-12-31T22:00:00.000Z",
     "end": "2023-01-01T22:00:00.000Z",
-    "name": "New Year's Day",
+    "name": "New Year’s Day",
     "type": "public",
     "rule": "01-01 and if sunday then next monday",
     "_weekday": "Sun"
@@ -12,7 +12,7 @@
     "date": "2023-01-02 00:00:00",
     "start": "2023-01-01T22:00:00.000Z",
     "end": "2023-01-02T22:00:00.000Z",
-    "name": "New Year's Day (substitute day)",
+    "name": "New Year’s Day (substitute day)",
     "type": "public",
     "substitute": true,
     "rule": "01-01 and if sunday then next monday",
@@ -65,6 +65,15 @@
     "_weekday": "Mon"
   },
   {
+    "date": "2023-04-28 00:00:00",
+    "start": "2023-04-27T22:00:00.000Z",
+    "end": "2023-04-28T22:00:00.000Z",
+    "name": "Kenneth Kaunda Day",
+    "type": "public",
+    "rule": "04-28 since 2022 and if sunday then next monday",
+    "_weekday": "Fri"
+  },
+  {
     "date": "2023-05-01 00:00:00",
     "start": "2023-04-30T22:00:00.000Z",
     "end": "2023-05-01T22:00:00.000Z",
@@ -86,7 +95,7 @@
     "date": "2023-07-03 00:00:00",
     "start": "2023-07-02T22:00:00.000Z",
     "end": "2023-07-03T22:00:00.000Z",
-    "name": "Heroes' Day",
+    "name": "Heroes’ Day",
     "type": "public",
     "rule": "1st monday in July",
     "_weekday": "Mon"
@@ -104,10 +113,19 @@
     "date": "2023-08-07 00:00:00",
     "start": "2023-08-06T22:00:00.000Z",
     "end": "2023-08-07T22:00:00.000Z",
-    "name": "Farmers' Day",
+    "name": "Farmers’ Day",
     "type": "public",
     "rule": "1st monday in August",
     "_weekday": "Mon"
+  },
+  {
+    "date": "2023-10-18 00:00:00",
+    "start": "2023-10-17T22:00:00.000Z",
+    "end": "2023-10-18T22:00:00.000Z",
+    "name": "National Day of Prayers",
+    "type": "public",
+    "rule": "10-18 and if sunday then next monday",
+    "_weekday": "Wed"
   },
   {
     "date": "2023-10-24 00:00:00",

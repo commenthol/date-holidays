@@ -1,4 +1,5 @@
 holidays:
+  # @source https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1989253-om-allmanna-helgdagar_sfs-1989-253/
   # @attrib https://de.wikipedia.org/wiki/Feiertage_in_Schweden
   # @attrib https://sv.wikipedia.org/wiki/Helgdagar_i_Sverige
   SE:
@@ -15,29 +16,30 @@ holidays:
         _name: 01-01
       01-05 12:00:
         name:
-          sv: Trettondagsafton
+          sv: trettondagsafton
           en: Twelfth Night
         type: optional
       01-06:
         _name: 01-06
       01-13:
         name:
-          sv: Tjugondag Knut
-          en: Saint Knut's Day
+          sv: tjugondag Knut
+          en: Saint Knut’s Day
         type: observance
       1st sunday in March:
         name:
           sv: Vasaloppet
         type: observance
-      03-25:
+      # @source https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-1989253-om-allmanna-helgdagar_sfs-1989-253/
+      03-25 prior to 1990:
         name:
-          sv: Marie Bebådelsedag
+          sv: Marie bebådelsedag
           en: Annunciation Day
           lat: Annuntiatio Mariæ
         type: observance
       04-30 12:00:
         name:
-          sv: Valborgsmässoafton
+          sv: valborgsmässoafton
           en: Walpurgis Night
         type: optional
       easter -3:
@@ -47,7 +49,6 @@ holidays:
         _name: easter -2
       easter:
         _name: easter
-        type: observance
       easter -1:
         _name: easter -1
         type: observance
@@ -59,7 +60,7 @@ holidays:
         _name: easter 39
       easter 48:
         name:
-          sv: Pingstafton
+          sv: pingstafton
           en: Whitsun Eve
         type: observance
       easter 49:
@@ -71,24 +72,30 @@ holidays:
       sunday before 06-01:
         _name: Mothers Day
         type: observance
-      06-06:
+      # @attrib https://sv.wikipedia.org/wiki/Sveriges_nationaldag#Svenska_flaggans_dag
+      06-06 since 2005:
         name:
-          sv: Sveriges nationaldag
+          sv: nationaldagen
           en: National Day
+      06-06 since 1983 prior to 2005:
+        name:
+          sv: nationaldagen
+          en: National Day
+        type: observance
       friday after 06-19:
         name:
-          sv: Midsommarafton
+          sv: midsommarafton
           en: Midsummer Eve
           fi: Juhannusaatto
         type: bank
       saturday after 06-20:
         name:
-          sv: Midsommardagen
+          sv: midsommardagen
           en: Midsummer Day
           fi: Juhannuspäivä
       friday after 10-30 12:00:
         name:
-          sv: Allhelgonaafton
+          sv: allhelgonaafton
           en: Halloween
         type: optional
       saturday after 10-31:
@@ -101,7 +108,7 @@ holidays:
       11-11:
         name:
           sv: Mårtensgås
-          en: Saint Martin's Day
+          en: Saint Martin’s Day
         type: observance
       12-10:
         name:
@@ -111,7 +118,7 @@ holidays:
       12-13:
         name:
           sv: Luciadagen
-          en: Saint Lucy's Day
+          en: Saint Lucy’s Day
         type: observance
       12-24:
         _name: 12-24

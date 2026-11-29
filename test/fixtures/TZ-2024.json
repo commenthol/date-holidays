@@ -3,19 +3,19 @@
     "date": "2024-01-01 00:00:00",
     "start": "2023-12-31T21:00:00.000Z",
     "end": "2024-01-01T21:00:00.000Z",
-    "name": "New Year's Day",
+    "name": "New Year’s Day",
     "type": "public",
     "rule": "01-01",
     "_weekday": "Mon"
   },
   {
-    "date": "2024-01-02 00:00:00",
-    "start": "2024-01-01T21:00:00.000Z",
-    "end": "2024-01-02T21:00:00.000Z",
+    "date": "2024-01-12 00:00:00",
+    "start": "2024-01-11T21:00:00.000Z",
+    "end": "2024-01-12T21:00:00.000Z",
     "name": "Zanzibar Revolution Day",
     "type": "public",
-    "rule": "01-02",
-    "_weekday": "Tue"
+    "rule": "01-12",
+    "_weekday": "Fri"
   },
   {
     "date": "2024-03-29 00:00:00",
@@ -147,7 +147,7 @@
     "date": "2024-12-26 00:00:00",
     "start": "2024-12-25T21:00:00.000Z",
     "end": "2024-12-26T21:00:00.000Z",
-    "name": "Christmas Day",
+    "name": "Boxing Day",
     "type": "public",
     "rule": "12-26",
     "_weekday": "Thu"

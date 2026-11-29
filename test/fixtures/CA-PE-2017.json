@@ -3,7 +3,7 @@
     "date": "2017-01-01 00:00:00",
     "start": "2017-01-01T05:00:00.000Z",
     "end": "2017-01-02T05:00:00.000Z",
-    "name": "New Year's Day",
+    "name": "New Year’s Day",
     "type": "public",
     "rule": "01-01",
     "_weekday": "Sun"
@@ -21,7 +21,7 @@
     "date": "2017-02-14 00:00:00",
     "start": "2017-02-14T05:00:00.000Z",
     "end": "2017-02-15T05:00:00.000Z",
-    "name": "Valentine's Day",
+    "name": "Valentine’s Day",
     "type": "observance",
     "rule": "02-14",
     "_weekday": "Tue"
@@ -54,15 +54,6 @@
     "_weekday": "Fri"
   },
   {
-    "date": "2017-04-16 00:00:00",
-    "start": "2017-04-16T04:00:00.000Z",
-    "end": "2017-04-17T04:00:00.000Z",
-    "name": "Easter Sunday",
-    "type": "public",
-    "rule": "easter",
-    "_weekday": "Sun"
-  },
-  {
     "date": "2017-04-17 00:00:00",
     "start": "2017-04-17T04:00:00.000Z",
     "end": "2017-04-18T04:00:00.000Z",
@@ -75,25 +66,16 @@
     "date": "2017-05-14 00:00:00",
     "start": "2017-05-14T04:00:00.000Z",
     "end": "2017-05-15T04:00:00.000Z",
-    "name": "Mother's Day",
+    "name": "Mother’s Day",
     "type": "observance",
     "rule": "2nd sunday after 05-01",
     "_weekday": "Sun"
   },
   {
-    "date": "2017-05-22 00:00:00",
-    "start": "2017-05-22T04:00:00.000Z",
-    "end": "2017-05-23T04:00:00.000Z",
-    "name": "Victoria Day",
-    "type": "public",
-    "rule": "monday before 05-25",
-    "_weekday": "Mon"
-  },
-  {
     "date": "2017-06-18 00:00:00",
     "start": "2017-06-18T04:00:00.000Z",
     "end": "2017-06-19T04:00:00.000Z",
-    "name": "Father's Day",
+    "name": "Father’s Day",
     "type": "observance",
     "rule": "3rd sunday after 06-01",
     "_weekday": "Sun"
@@ -106,15 +88,6 @@
     "type": "public",
     "rule": "07-01",
     "_weekday": "Sat"
-  },
-  {
-    "date": "2017-08-07 00:00:00",
-    "start": "2017-08-07T04:00:00.000Z",
-    "end": "2017-08-08T04:00:00.000Z",
-    "name": "Civic Holiday",
-    "type": "public",
-    "rule": "monday after 08-01",
-    "_weekday": "Mon"
   },
   {
     "date": "2017-08-18 00:00:00",
@@ -132,15 +105,6 @@
     "name": "Labour Day",
     "type": "public",
     "rule": "1st monday in September",
-    "_weekday": "Mon"
-  },
-  {
-    "date": "2017-10-09 00:00:00",
-    "start": "2017-10-09T04:00:00.000Z",
-    "end": "2017-10-10T04:00:00.000Z",
-    "name": "Thanksgiving",
-    "type": "public",
-    "rule": "2nd monday after 10-01",
     "_weekday": "Mon"
   },
   {
@@ -169,14 +133,5 @@
     "type": "public",
     "rule": "12-25",
     "_weekday": "Mon"
-  },
-  {
-    "date": "2017-12-26 00:00:00",
-    "start": "2017-12-26T05:00:00.000Z",
-    "end": "2017-12-27T05:00:00.000Z",
-    "name": "Boxing Day",
-    "type": "public",
-    "rule": "12-26",
-    "_weekday": "Tue"
   }
 ]

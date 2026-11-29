@@ -1,5 +1,411 @@
 # Changelog
 
+## [4.0.0](https://github.com/commenthol/date-holidays/compare/3.40.0...4.0.0) (2026-11-29)
+
+- feat!: new parser using calendar plugins [1fd4775d](https://github.com/commenthol/date-holidays/commit/1fd4775d8fa2bc7211de9f63bc4a0cb40a9293e0)
+
+## [3.40.0](https://github.com/commenthol/date-holidays/compare/3.39.2...3.40.0) (2026-11-29)
+
+- fix(BS): National Heroes' Day on the second Monday in October [0bd181d3](https://github.com/commenthol/date-holidays/commit/0bd181d30529be89719b5b592f7c628939e58da3)
+- fix(AI): August Thursday and Constitution Day after August Monday [a30e661c](https://github.com/commenthol/date-holidays/commit/a30e661c6e9d23d3131c48e8c0d4446590afa1d3)
+- fix(ZW): Defence Forces Day on the Tuesday after Heroes' Day [bebd6ae4](https://github.com/commenthol/date-holidays/commit/bebd6ae4d3b46c14272bae706629d06a28f4e63c)
+- fix(TZ): move Zanzibar Revolution Day to January 12 [cfe4ba1d](https://github.com/commenthol/date-holidays/commit/cfe4ba1d34d2b53195a12ee0391e1e6a400819d5)
+- fix(ID): Isra Mikraj name, Easter Sunday since 2024, Islamic dates per SKB 2026 and 2027 [e8f6ce6f](https://github.com/commenthol/date-holidays/commit/e8f6ce6f2a9650e83b9a844b44687085b36bbd46)
+- fix(TW): substitute days, Children's Day and the 2025 holidays act [09df87fd](https://github.com/commenthol/date-holidays/commit/09df87fd02892b90cf5817621b822e08ee360847)
+- fix(TR): holiday times and start years per Law No. 2429 [7d85bf21](https://github.com/commenthol/date-holidays/commit/7d85bf213c0f401014c456eac822d289fd4cf985)
+- fix(GB-SCT): add 2026 World Cup holiday [da59b907](https://github.com/commenthol/date-holidays/commit/da59b90723a74efeda4692e68bfbab5e3fb7e9b5)
+- feat(CN): add observance days, traditional festivals and solar terms [300a1c56](https://github.com/commenthol/date-holidays/commit/300a1c563d456a936620dedfb92037cd2898bba8)
+- fix(KR): add Labour Day as a public holiday from 2026 [6539fe08](https://github.com/commenthol/date-holidays/commit/6539fe08853aa774951a2bbc6b94a147a3d2230f)
+- fix(JP): mark December 29 and 30 as year-end holidays [50bee612](https://github.com/commenthol/date-holidays/commit/50bee6127218af8a04bf001f46e600ae3a447297)
+- fix(DO): move Constitution Day like the other Law 139-97 holidays [3b576772](https://github.com/commenthol/date-holidays/commit/3b5767720e05f7f085e8ab659dd5b40f3e069031)
+- fix(BD): Language Martyrs' Day, Victory Day and Christmas on their Gregorian dates [4ec209f7](https://github.com/commenthol/date-holidays/commit/4ec209f75e383d837b8ea8020bed062080c8f7bd)
+- fix(CN): update Spring Festival and Labour Day [1b788f87](https://github.com/commenthol/date-holidays/commit/1b788f87099c5bcafa839b75e14c03e0281cb833)
+- fix(SG,VC): correct disable dates so the moved holidays apply [fd4b4dd3](https://github.com/commenthol/date-holidays/commit/fd4b4dd38ab52bc267a26f21a86cd4f0817e677f)
+- feat(EC): add local holidays for Quito, Guayaquil and Cuenca [351b83f6](https://github.com/commenthol/date-holidays/commit/351b83f69c8540d849e7dc4dc0f48131c37e7270)
+- feat(EC): move holidays with the 2016 holiday law [81848433](https://github.com/commenthol/date-holidays/commit/81848433d117093a7f43fc2d3518aa97c67332d6)
+
+## [3.39.2](https://github.com/commenthol/date-holidays/compare/3.39.1...3.39.2) (2026-11-14)
+
+- fix(KY,MX): Constitution Day on first Monday in July; Oct 1 transfer of power since 2024 [bab03d7b](https://github.com/commenthol/date-holidays/commit/bab03d7bdffc51cd90344003d3e9a596327efec1)
+- fix(ET,ER): follow the Ethiopian calendar for Genna, Timket, Enkutatash and Meskel [f104680c](https://github.com/commenthol/date-holidays/commit/f104680c059536bd4260e75bdca1adedf88fe89b)
+- fix(KR): start Seollal on the day before the lunar new year [fa119e17](https://github.com/commenthol/date-holidays/commit/fa119e17f3bcf17856a7a301e67c6981c2010e96)
+- fix(EC): Independence of Guayaquil is on October 9 [d17965f2](https://github.com/commenthol/date-holidays/commit/d17965f2a03f4ab437b36aa02b1555f41bbeab5b)
+- fix(CY): correct Cyprus public holidays [5ce0fefd](https://github.com/commenthol/date-holidays/commit/5ce0fefd912759ab880bbc606c7ba81074c69f4b)
+- fix(JE): use "Spring Bank Holiday" name [13351a55](https://github.com/commenthol/date-holidays/commit/13351a558937ea75eb5f903ba0034a18c3213ac2)
+- fix(NA): use holiday names from Public Holidays Act [aed1f2ee](https://github.com/commenthol/date-holidays/commit/aed1f2ee75466248bd996dc4c96311ef8ad08bfc)
+
+## [3.39.1](https://github.com/commenthol/date-holidays/compare/3.39.0...3.39.1) (2026-11-08)
+
+- fix(PL): align holiday names with Polish law [84ec954f](https://github.com/commenthol/date-holidays/commit/84ec954fac921210f581dfc6dbe50adb916b5839)
+- fix(MA): official names and announced Islamic dates [ece11dd2](https://github.com/commenthol/date-holidays/commit/ece11dd23479697a1e2f59cdffecd8e004d56807)
+- fix(KE): rename 10 October to Mazingira Day from 2024 [c7bd5bb7](https://github.com/commenthol/date-holidays/commit/c7bd5bb7b62dd2b487162261543467f3c1df2c7a)
+
+## [3.39.0](https://github.com/commenthol/date-holidays/compare/3.38.1...3.39.0) (2026-11-08)
+
+- feat(types): generate TypeScript declarations [2e575b60](https://github.com/commenthol/date-holidays/commit/2e575b60f2655b560803df462c6329fec62b47fa)
+- feat: date-holidays-parser update [07bcfc27](https://github.com/commenthol/date-holidays/commit/07bcfc2724db463908e162e60f413634b9838f43)
+- test: update timezone changes in fixtures [063344c5](https://github.com/commenthol/date-holidays/commit/063344c5b7fe4484b21483d2e1933b8332a54724)
+
+## [3.38.1](https://github.com/commenthol/date-holidays/compare/3.38.0...3.38.1) (2026-11-07)
+
+- chore: bin date-holiday-parser to patch version [88d4f713](https://github.com/commenthol/date-holidays/commit/88d4f7139b2661da4ac08cd11e67440294a05b75)
+- chore: update gh-actions [e515117f](https://github.com/commenthol/date-holidays/commit/e515117fc69b7d2fc1aa2e9e4917b8d8c09a9f86)
+- fix(NZ,CK): rebase to fix fixtures [dbea3226](https://github.com/commenthol/date-holidays/commit/dbea32268906b8562f8d8876006339e8c2e06499)
+- fix(CK,NZ): upper-case state and region keys so their rules apply [77a306b8](https://github.com/commenthol/date-holidays/commit/77a306b838047b0a13f5193f06731c32b12f4749)
+- docs: fix country, region names [950df651](https://github.com/commenthol/date-holidays/commit/950df651401537610d5e2788535221682a1127e4)
+- fix(#695): License statement to (ISC AND CC-BY-SA-4.0) [77d4326d](https://github.com/commenthol/date-holidays/commit/77d4326d58471177e9a43e1f55776dca345a4bfe)
+- Merge branch 'master' into apostrophes [581bc0c1](https://github.com/commenthol/date-holidays/commit/581bc0c1ef3396dbf06d3a204cf5c04fa1e2c44c)
+- chore: remove eslint-plugins [a8a423fd](https://github.com/commenthol/date-holidays/commit/a8a423fd6db1794f7d3fa3aa94e481aebc2b668a)
+- fix(locales): normalize apostrophe forms [d49f55cb](https://github.com/commenthol/date-holidays/commit/d49f55cb611d16aa102174378cd6caf8db914e6a)
+- test(VN): remove dedicated holiday test suite [36cec93d](https://github.com/commenthol/date-holidays/commit/36cec93d4c42b2012f6ef171099e140cbcbb027c)
+- fix(VN): standardize and expand Vietnam holidays [2f9d50f5](https://github.com/commenthol/date-holidays/commit/2f9d50f58169ba7947ccc21cacea7cdb68687a19)
+- fix(names): use Ascensión del Señor for Ascension Day in Spanish [443a37ce](https://github.com/commenthol/date-holidays/commit/443a37ce4057c22a02173f533025a527c9fbf080)
+- fix(MA): add Amazigh New Year and Unity Day [3e9fee34](https://github.com/commenthol/date-holidays/commit/3e9fee340c57d098730bba1435f8055b8adfdca9)
+- fix(HU): align holiday names with Hungarian orthography [15712a53](https://github.com/commenthol/date-holidays/commit/15712a53ce73a8a5a90b337ed670597e0d89f1a7)
+- fix(names): add Carnival as name reference [6f7fd3fe](https://github.com/commenthol/date-holidays/commit/6f7fd3fe3c17986599485bf652861938ecc08d89)
+
+## [3.38.0](https://github.com/commenthol/date-holidays/compare/3.37.0...3.38.0) (2026-10-24)
+
+- docs: update supported countries [9cc2413e](https://github.com/commenthol/date-holidays/commit/9cc2413e514c71dc2147b02e9740c916b13bb6b5)
+- fix(BJ): apply law 2024-32 and use the legal holiday names [a10c1588](https://github.com/commenthol/date-holidays/commit/a10c15887efa14fb51395e148019679e246c3462)
+- feat(NL): Carnaval in Limburg and Noord-Brabant only [e851f1f9](https://github.com/commenthol/date-holidays/commit/e851f1f9eacc36144f8efade8eccd905782385c6)
+- Merge branch 'nl-observances' into nl-carnaval-regional [96d1504b](https://github.com/commenthol/date-holidays/commit/96d1504b12a7bc338918f2baa5467f04fd3e1d09)
+- feat(NL): add observances, and Driekoningen in Limburg and Noord-Brabant [e5779472](https://github.com/commenthol/date-holidays/commit/e5779472a33752d06419702a0c8f0ba7055553fe)
+- feat(NL): add Carnaval, Aswoensdag and Witte Donderdag [6b113567](https://github.com/commenthol/date-holidays/commit/6b113567caa4a42ffc132c6ed28df5ed92039e30)
+- fix(AU-TAS): add Easter Sunday from 2027 and move New Year's Day to Monday [9145a8fb](https://github.com/commenthol/date-holidays/commit/9145a8fb6fbc5b8c25a4d23aed7db6230ab4f392)
+- fix(AU-VIC): correct AFL Grand Final Friday for 2015, 2020 and 2022 [91ddbfa5](https://github.com/commenthol/date-holidays/commit/91ddbfa55f4847c21a797928b34a71e5fbab9971)
+- fix(ES): add Whit Monday and moved dates for Barcelona, Whit Monday for Catalonia [d5dc68bd](https://github.com/commenthol/date-holidays/commit/d5dc68bd7cb3c57c41bd97db777a4ab8bc099aae)
+- fix(GR): correct English names and move May Day 2024 [9bfd64aa](https://github.com/commenthol/date-holidays/commit/9bfd64aa3e069f854736d7e2e922cbda66e2dea8)
+- fix(RO): add start years for holidays introduced since 2012 [b97832ec](https://github.com/commenthol/date-holidays/commit/b97832eceb6b75f3d1d60111e3e4b1c1d6deed86)
+- fix(HR): align Croatian holiday names with legal wording [8a37e73e](https://github.com/commenthol/date-holidays/commit/8a37e73e3472b381cbf4f18b49d95ccc5ddae540)
+
+## [3.37.0](https://github.com/commenthol/date-holidays/compare/3.36.1...3.37.0) (2026-09-20)
+
+- feat(data): add public holidays for Uzbekistan (UZ) [36405e7c](https://github.com/commenthol/date-holidays/commit/36405e7c163a9d603fd349955e98e04749510d3a)
+- docs: updated links in README [3197e742](https://github.com/commenthol/date-holidays/commit/3197e74282642ed865f7ab5805eec66478d8921a)
+
+## [3.36.1](https://github.com/commenthol/date-holidays/compare/3.36.0...3.36.1) (2026-09-06)
+
+- docs: update country list [3477a3d7](https://github.com/commenthol/date-holidays/commit/3477a3d7fd1b18740406a4256250dfcba330cb48)
+- fix(BE): avoid duplicate naming of holiday names [8e588732](https://github.com/commenthol/date-holidays/commit/8e5887326d328744465f05500791e3b156ca61c1)
+- fix(BE): correct fr/de names of the Day of the Flemish Community [b8670489](https://github.com/commenthol/date-holidays/commit/b8670489c219d056d94955ffacb6eedce387bcfb)
+- fix(BE): add English names for all Belgian holidays [1bb9245f](https://github.com/commenthol/date-holidays/commit/1bb9245fc70dcb9700d0cd70e281e1d8e65335a9)
+- fix(AL): correct Albanian holiday substitutes [e773401a](https://github.com/commenthol/date-holidays/commit/e773401a85b6166dbc6272a6051ed86e69cb06ec)
+- fix(AD): correct holiday dates and types [41d02e86](https://github.com/commenthol/date-holidays/commit/41d02e86aa809c6cc8796a430aa179b68321623d)
+
+## [3.36.0](https://github.com/commenthol/date-holidays/compare/3.35.0...3.36.0) (2026-08-25)
+
+- docs: update license attributions and county info [2430f847](https://github.com/commenthol/date-holidays/commit/2430f847bbde8aa8563f8beb02aea661b3453360)
+- fix(AT): type Martinstag, Tag der Volksabstimmung and Rupert as observance [ee99da74](https://github.com/commenthol/date-holidays/commit/ee99da74f0c5f097497f075ac2a4a94bc831559e)
+- fix(IE): update holidays and source references [b78cff00](https://github.com/commenthol/date-holidays/commit/b78cff00d2683416d9c1c4de61b0e2414faf0fc6)
+- feat(RU): add regional holiday coverage [4a54d720](https://github.com/commenthol/date-holidays/commit/4a54d720c6d8a01f86b7d095157f96cb353c2f46)
+- fix(RO): align Romanian holiday labels [54f782ef](https://github.com/commenthol/date-holidays/commit/54f782ef409aefb325ef43a8c9ace58836328910)
+- fix(SE): align holiday name casing with law [6885774b](https://github.com/commenthol/date-holidays/commit/6885774b7b835d934c06225437f4e50c9f74ee57)
+- fix(AX): use official Finnish/Åland sources, fix flag day types and casing [c2572c01](https://github.com/commenthol/date-holidays/commit/c2572c0124d62b744ce7bdfad2311c92e0d24eb7)
+- fix(SK): mark Easter Sunday as observance, not a statutory holiday [a3d48516](https://github.com/commenthol/date-holidays/commit/a3d4851676d9ff4ef5dba711642aca09e76e86d5)
+- fix(SI): fix Slovenian capitalization + align wording with gov.si [50943688](https://github.com/commenthol/date-holidays/commit/50943688f057171cd7c122889e866e95bfa7b998)
+- fix(SK): use official law and sk-wiki as sources, fix Good Friday name [f6e8a5f9](https://github.com/commenthol/date-holidays/commit/f6e8a5f947427d25f7c2be163952303feeb16724)
+- fix(DE-BY-A): Make augsburg catholic In Bavaria [cd6a57b2](https://github.com/commenthol/date-holidays/commit/cd6a57b21c22eb7fa5082511d4d5983d34abe623)
+- fix(TO): align holidays with official source [d303e094](https://github.com/commenthol/date-holidays/commit/d303e09462a1b659974627a642d20850453dabdb)
+- fix(AU-VIC) adjusting 2026 end dates [451a065b](https://github.com/commenthol/date-holidays/commit/451a065b3f1e2a15691cc40318775a141c9e6638)
+
+## [3.35.0](https://github.com/commenthol/date-holidays/compare/3.34.1...3.35.0) (2026-08-14)
+
+- fix(IT): align holiday names with official sources [0c83bc5d](https://github.com/commenthol/date-holidays/commit/0c83bc5dea3bfae5fb853b8effd649a22fe2ea1a)
+- fix(FR): normalize French holiday apostrophes [cf521a8c](https://github.com/commenthol/date-holidays/commit/cf521a8cf2f36db09f0947e30f6f39ee74d9aeab)
+- feat(PA): add Colón Day, National Mourning Day and Flag Day [8eba12bd](https://github.com/commenthol/date-holidays/commit/8eba12bdb6557fbb494c2718b5c7c80fb5e6ef77)
+- feat(PE): add 4 missing national holidays [d7011c3e](https://github.com/commenthol/date-holidays/commit/d7011c3e91ad2a7e27da344a9f2de5d28e0619c9)
+- feat(AU-VIC): added Victorian School holidays for 2026 [363e0e4e](https://github.com/commenthol/date-holidays/commit/363e0e4e5b5d96a1a4f3a29951ef2bd9c2053d6c)
+
+## [3.34.1](https://github.com/commenthol/date-holidays/compare/3.34.0...3.34.1) (2026-08-02)
+
+- fix(FI): change attribution to source [1c3e8a94](https://github.com/commenthol/date-holidays/commit/1c3e8a947480cee0ee117383775c5b7bb18c3c1b)
+- fix(fi): use official Finnish holiday names [35577e6c](https://github.com/commenthol/date-holidays/commit/35577e6c15f3064d12943216b9bf941370def9d3)
+- fix(no): use consistent capitalization for Christmas holidays [5e2da902](https://github.com/commenthol/date-holidays/commit/5e2da902e34e6cdb5adce3808b70dbb6b7c530ac)
+- fix(US): Mardi Gras is a Louisiana state holiday, not New Orleans only [bc609d3b](https://github.com/commenthol/date-holidays/commit/bc609d3b27aa86db8357871241f3cebcae4c2030)
+
+## [3.34.0](https://github.com/commenthol/date-holidays/compare/3.33.0...3.34.0) (2026-07-26)
+
+- feat(KR): add substitute holiday (대체공휴일) support [a3270345](https://github.com/commenthol/date-holidays/commit/a3270345d0ffed64e51e928f0dc00b5fb0ffe2b5)
+- feat(US): add Frances Xavier Cabrini Day for Colorado [0ffbfcc1](https://github.com/commenthol/date-holidays/commit/0ffbfcc1ef50fbfd3cced8f4148d9db5cb3f2550)
+- fix(se): normalize names; fix himmelsfärdsdag typo [299db6aa](https://github.com/commenthol/date-holidays/commit/299db6aa33da7625b58df23a42abdd703c609d97)
+- test(ca): refresh holiday fixtures [8971459d](https://github.com/commenthol/date-holidays/commit/8971459de0c8e472cf26220e0bd518a74a3b75f2)
+- fix(ca): scope Thanksgiving by province [6232f7e4](https://github.com/commenthol/date-holidays/commit/6232f7e4727c4d23c86e66067122d1e2463d172b)
+- fix(ca): scope Victoria Day by province [284c321a](https://github.com/commenthol/date-holidays/commit/284c321a24d7728674ac3b482dfaff27a8b94c39)
+- fix(ca): remove national Easter Sunday [bb649d3c](https://github.com/commenthol/date-holidays/commit/bb649d3cd963e58a0e00f8b0083d2ccc10319337)
+- fix(ca): scope Remembrance Day by province [e2ce7b2d](https://github.com/commenthol/date-holidays/commit/e2ce7b2d62e960d12aaf1c5b0a9a3707287a23b8)
+- fix(ca): scope August holiday by province [4900d13e](https://github.com/commenthol/date-holidays/commit/4900d13efec54af1af796256db013f0a3cad272d)
+- fix(ca): scope Boxing Day to ON and NT [cf32e15b](https://github.com/commenthol/date-holidays/commit/cf32e15b2f49c98a119ce3f4232d437c5ab22511)
+- fix(ca): align provincial holiday overrides [d4eee9f2](https://github.com/commenthol/date-holidays/commit/d4eee9f20067382ef2614c6912398a13747f63d0)
+
+## [3.33.0](https://github.com/commenthol/date-holidays/compare/3.32.0...3.33.0) (2026-07-11)
+
+- fix(BR): fix source for holiday in Espírito Santo [0c83b026](https://github.com/commenthol/date-holidays/commit/0c83b026ebaec5373de1c605f7dfeda4a9b8cb33)
+- feat(PY): Add a new holiday for Paraguay in 2026 to recognize the historic victory of the Paraguayan national football team over Germany. [b2af84ea](https://github.com/commenthol/date-holidays/commit/b2af84eae673562a1ad6e0367c5f387b72d44437)
+- chore(tstyche): disable tstyche test as it fails CI [e42ca3b0](https://github.com/commenthol/date-holidays/commit/e42ca3b0a9845dc6be451dc0579ef945b6e1ffdb)
+- fix(DK): use formal Danish holiday names and optimize observance notes [5887c5d0](https://github.com/commenthol/date-holidays/commit/5887c5d0264c505c010e43dd97e56672aafc5be0)
+- feat(BR): add Espírito Santo and Goiás state holidays [0b875d25](https://github.com/commenthol/date-holidays/commit/0b875d25d29804cea6eb1b4175e78ed4d3f3e9ce)
+
+## [3.32.0](https://github.com/commenthol/date-holidays/compare/3.31.0...3.32.0) (2026-06-28)
+
+- chore(github-actions): add node@26 and pin actions to hash commits [55232316](https://github.com/commenthol/date-holidays/commit/552323166e32fd473bfeb1ba09be068b47b55cdb)
+- fix(CO): fix yaml linter issue [fc1f97f2](https://github.com/commenthol/date-holidays/commit/fc1f97f2b987c5f51d87d53407d58d53ee5236b6)
+- fix(NA): update holiday source URL and correct name for December 26 [d3a11e43](https://github.com/commenthol/date-holidays/commit/d3a11e4381b0d549315b149388adeb1135b79c5b)
+- feat(CO): Add new colombian holiday monday after 07-09 [baf3e801](https://github.com/commenthol/date-holidays/commit/baf3e80175bec4d21f9528dd3168d157d3569790)
+- chore(GB): update fixtures [8660a541](https://github.com/commenthol/date-holidays/commit/8660a541c4a743fdcc983fadc6f95345f0ecd013)
+- fix(GB): remove dead gov.gg source URL [2331a5c3](https://github.com/commenthol/date-holidays/commit/2331a5c3a0cd77e5066acad79ef96a23e663d6ab)
+- fix(GB): align names with GOV.UK sources [03a324b3](https://github.com/commenthol/date-holidays/commit/03a324b3006198dd0c2f081b967d005842e8e87b)
+- chore(GB): hormonize regions format [40ce8737](https://github.com/commenthol/date-holidays/commit/40ce87371bf421daaff13ed432814b05e27c5296)
+
+## [3.31.0](https://github.com/commenthol/date-holidays/compare/3.30.2...3.31.0) (2026-06-21)
+
+- feat(BR): add bank holidays for Carnival and Corpus Christi [e3c6fd82](https://github.com/commenthol/date-holidays/commit/e3c6fd829b53ab6a38c4e1bd6c0b06ed45635ccc)
+- chore: replace mobile Wikipedia URLs with universal ones [69726b93](https://github.com/commenthol/date-holidays/commit/69726b9309be226c2148f7976fa4485cead0f2b9)
+
+## [3.30.2](https://github.com/commenthol/date-holidays/compare/3.30.1...3.30.2) (2026-05-26)
+
+- fix(AT): set Easter and Pentecost Sundays to observance [b28c6207](https://github.com/commenthol/date-holidays/commit/b28c6207f2cf9bf1c181961eea8b98011685e2ff)
+- chore(hooks): run lint on pre-commit [5fab9015](https://github.com/commenthol/date-holidays/commit/5fab901572b35930724e45b813c016ab25290ed2)
+- chore(hooks): call commitlint directly [16250716](https://github.com/commenthol/date-holidays/commit/16250716c400f43c159342138798d2b3b62e028a)
+- chore(commitlint): centralize rules in config [323b9d40](https://github.com/commenthol/date-holidays/commit/323b9d4026ea601348b6085f765024bde7253c71)
+- chore(husky): use modern prepare command [7b607d60](https://github.com/commenthol/date-holidays/commit/7b607d607d7308dbcceb708f4f3bcdf835ad593a)
+- chore(hooks): drop deprecated husky.sh sourcing [7ac3b077](https://github.com/commenthol/date-holidays/commit/7ac3b0770c1bdf51f4397b7c13d15c0aace92d53)
+
+## [3.30.1](https://github.com/commenthol/date-holidays/compare/3.30.0...3.30.1) (2026-05-20)
+
+- docs: update license attributions [acc0f600](https://github.com/commenthol/date-holidays/commit/acc0f600d13bfca42d18467595ec5263fcfd24fc)
+- fix(BE): use Belgian holiday names and update sources [d1b6df26](https://github.com/commenthol/date-holidays/commit/d1b6df26c5b5f6bf6a16e1fbeff85094155394b5)
+
+## [3.30.0](https://github.com/commenthol/date-holidays/compare/3.29.0...3.30.0) (2026-05-20)
+
+- docs: update license attribution and README [43cbd5f9](https://github.com/commenthol/date-holidays/commit/43cbd5f94fbdc347343b9d3423a3b6a26bda7159)
+- chore: exclude pnpm-lock.yaml from yaml linting [44708cf6](https://github.com/commenthol/date-holidays/commit/44708cf62dff950cf235b7e7cf253303c7dfd1a0)
+- fix(DE): correct spelling of Mecklenburg-Vorpommern [a27b0c09](https://github.com/commenthol/date-holidays/commit/a27b0c09a341a262504d29265a5c5b131e587ac1)
+- feat(PK): add Pakistan public holidays [6728368c](https://github.com/commenthol/date-holidays/commit/6728368c39f278d967794bf6f84b91433616042c)
+- chore(AR): regenerate AR fixtures after holiday updates [69578d29](https://github.com/commenthol/date-holidays/commit/69578d295e12863aeaee0769d0bb447ec144466c)
+- fix(AR): include Friday in June 17 moving rule [0113669e](https://github.com/commenthol/date-holidays/commit/0113669e06514577a0afeee1cba83361aff1e232)
+- chore(AR): update top-level holiday sources [4ab7f5dd](https://github.com/commenthol/date-holidays/commit/4ab7f5dd010d68179de7dcbafa73748f00005a4c)
+- fix(AR): align Dec 8 holiday naming [101880b1](https://github.com/commenthol/date-holidays/commit/101880b10574f60dd5dc6e79354c1e33c00f7aaf)
+- fix(AR): split June 20 name by legal periods [ddf39f64](https://github.com/commenthol/date-holidays/commit/ddf39f64283b59c3c335214ca71e67de34b0680c)
+- fix(AR): use official Güemes holiday name [74e94e4a](https://github.com/commenthol/date-holidays/commit/74e94e4a6f43acf01cbf88ceaf54e46583076db3)
+- fix(AR): add 2026 tourism non-working days [f5731abf](https://github.com/commenthol/date-holidays/commit/f5731abfad4096b4482913426e82fa0743b99e48)
+- fix(AR): align May 25 holiday name with official source [22c35cb0](https://github.com/commenthol/date-holidays/commit/22c35cb080f544ed8e11592a8d57839edc8b7965)
+- chore: update actions/checkout and actions/setup-node to v6 [3df9f0d4](https://github.com/commenthol/date-holidays/commit/3df9f0d4c9b9f0aca6325962fe746b0891a55a86)
+- chore: add linting step to CI workflow [01d43967](https://github.com/commenthol/date-holidays/commit/01d439679d2f6585cf73149d05559ad179aa6949)
+- refactor: handle new linting issues after ESLint update [b3591d81](https://github.com/commenthol/date-holidays/commit/b3591d81c62a5e1667dde56e2d6bd9c40906980b)
+- chore: modernize ESLint setup [b5ff61e5](https://github.com/commenthol/date-holidays/commit/b5ff61e5b6d659972781c511dcf5de8ae268a904)
+- fix(IT): IT.21.TO region name [3689bf51](https://github.com/commenthol/date-holidays/commit/3689bf5109b2c3a0ace69d9132927f3553f2cf12)
+- docs(NF): Update README [59e3dc28](https://github.com/commenthol/date-holidays/commit/59e3dc284127ea33a26a3e7e070ead78f689fb2b)
+- feat(NF,#294): Add Norfolk Island [1e86866f](https://github.com/commenthol/date-holidays/commit/1e86866f072dc96e8c7825eb3447586d97c3363b)
+
+## [3.29.0](https://github.com/commenthol/date-holidays/compare/3.28.0...3.29.0) (2026-05-14)
+
+- fix(BZ): change attribution to source [433a44e2](https://github.com/commenthol/date-holidays/commit/433a44e29eae4d7d968460acfba11433c37253c8)
+- fix(BZ): create fixtures [5042567f](https://github.com/commenthol/date-holidays/commit/5042567f6c607176b8c62294acc428177750910a)
+- docs: update LICENSE and README [336e0d0a](https://github.com/commenthol/date-holidays/commit/336e0d0a46fd68b25da4b9650eb9cf51e01b661a)
+- fix(BZ): Add Belize Holidays [bf460605](https://github.com/commenthol/date-holidays/commit/bf46060508b2c63a8cf6b821d43ea1c270f47956)
+- feat(KZ): add Kazakhstan public holidays [19140f91](https://github.com/commenthol/date-holidays/commit/19140f91ebf90e8753cd940ff5088e8f7fa283d9)
+- fix(UA): split Easter and Trinity Monday carry-over by period [5eeae20b](https://github.com/commenthol/date-holidays/commit/5eeae20baa811f8a07a8e5d1196715b3a066b671)
+- feat(JE): add Summer Bank Holiday to Jersey holidays [78ddf36a](https://github.com/commenthol/date-holidays/commit/78ddf36a5c27cbe98925f1455bb6f105efb371d7)
+- feat(DE): model BY Assumption Day via KATH region [7c7cd571](https://github.com/commenthol/date-holidays/commit/7c7cd57144d45dfc917de1a0b490ef4952e2a0f4)
+- fix(AT): convert florian from public to observance [22eff697](https://github.com/commenthol/date-holidays/commit/22eff69762da3b9b1e014fd62c3d8c90ffb20ff4)
+
+## [3.28.0](https://github.com/commenthol/date-holidays/compare/3.27.0...3.28.0) (2026-05-03)
+
+- fix(MU): simplify rules for Hindu holidays (2020–2050) [4f56de17](https://github.com/commenthol/date-holidays/commit/4f56de17a361d45ee7f0cd70f82924818d390bf6)
+- fix(ZM): Kaunda Day is celebrated since 2022 [a58c1e19](https://github.com/commenthol/date-holidays/commit/a58c1e19aad54e2a65b871ac7d4eb8efa3e36130)
+- feat(MU): add Mauritius public holidays [d58aea6a](https://github.com/commenthol/date-holidays/commit/d58aea6a889d0b43028b3a69afdc78a2375784e8)
+- feat(ZM): add Kenneth Kaunda Day and update National Day of Prayers for multiple years [8c624df2](https://github.com/commenthol/date-holidays/commit/8c624df2dd31b12912155785bfb5caa47a7b50f5)
+- fix(ES-VC): San Juan [2c327738](https://github.com/commenthol/date-holidays/commit/2c327738c33a87965e17ab67f3168b25e937550e)
+- fix(ES-RI): Dia de La Rioja [797a0875](https://github.com/commenthol/date-holidays/commit/797a087568f9a52a84130a2f22dad2ae3b5c622d)
+- fix(ES-GA, ES-MC, ES-NC, ES-PV): Fix San José [b1fce2ae](https://github.com/commenthol/date-holidays/commit/b1fce2aeec547a3feb996cbc884e923e5f30742f)
+- fix(ES-GA, ES-PV): 25.7. is not substituted if Sunday, but fixed date [5b6e7264](https://github.com/commenthol/date-holidays/commit/5b6e72648b5dda43d184b669dda73d3172affe17)
+- fix(ES-CT): San Esteban is a public holiday in Catalonia [e314da8c](https://github.com/commenthol/date-holidays/commit/e314da8ca4b80effb90a8ca61156286396a41a7f)
+- fix(ES-CT): Mare de Déu de la Mercè is only a holiday in Barcelona, not in the whole Catalonia [04b11416](https://github.com/commenthol/date-holidays/commit/04b1141619c5ec0ecc1332d872979780f4447ebf)
+- fix(ES-CT): Lunes de Pentecostés is not a public holiday in Catalonia [91d9fee5](https://github.com/commenthol/date-holidays/commit/91d9fee5e7228e2cfad03ace3ef0fc55d5c1805a)
+- fix(ES-CM): Día de Castilla-La Mancha is not substituted next Monday if it falls on Sunday [61ab5049](https://github.com/commenthol/date-holidays/commit/61ab5049741c5e87619137fdaaabbd0eb232d860)
+- fix(ES-CB): Día de las Instituciones de Cantabria is not substituted next Monday if it falls on Sunday [2a686d50](https://github.com/commenthol/date-holidays/commit/2a686d5025849dfec9537fc29f231e3dc9f067fd)
+- fix(ES): Lunes siguiente al Día de la Constitución Española is not public in all states [c28131c6](https://github.com/commenthol/date-holidays/commit/c28131c647244c1da3803860ed1546e4af24b4d2)
+- fix(ES): Día siguiente a Todos los Santos is not public [2f567e2f](https://github.com/commenthol/date-holidays/commit/2f567e2fa1e535b97a6931070fe9afe57b99a004)
+- fix(ZM): corrected (October 18) as a recurring holiday and added Kenneth Kaunda Day(April 28) [aeda336a](https://github.com/commenthol/date-holidays/commit/aeda336adc995f136d8aeec8e93196993f656f67)
+- fix(ES-NC): Santiago Apóstol is not observed [513c3310](https://github.com/commenthol/date-holidays/commit/513c3310d09f6bbdaefac647df4072df639a0071)
+- fix(ES): Jueves santo not observed in CT, VC [24c358dc](https://github.com/commenthol/date-holidays/commit/24c358dc90ab7344dfb2af80abf9f5d42453a4fe)
+- fix(CA): National Day for Truth and Reconciliation not observed in all provinces [cb977a3d](https://github.com/commenthol/date-holidays/commit/cb977a3d80effb9df1630ef79c7eb54d0e84917e)
+
+## [3.27.0](https://github.com/commenthol/date-holidays/compare/3.26.13...3.27.0) (2026-04-11)
+
+- fix: update Sri Lanka data [06b537fe](https://github.com/commenthol/date-holidays/commit/06b537fe9e69ec4ac423ce937062320f20432d6a)
+- feat(LK): add Sri Lanka public holidays [82f808a8](https://github.com/commenthol/date-holidays/commit/82f808a8cdbea62295f3aafa2458bb6fa68e5f63)
+
+## [3.26.13](https://github.com/commenthol/date-holidays/compare/3.26.12...3.26.13) (2026-04-08)
+
+- fix(SG): add Vesak Day [33682655](https://github.com/commenthol/date-holidays/commit/33682655f907e2c2d179bec1b39692e107ba00ab)
+- docs(AU): update legislation sources for NSW [1e70aef9](https://github.com/commenthol/date-holidays/commit/1e70aef930c8e7fa0e7706193b058f5ef3cea9d3)
+- docs(AU): update legislation sources for WA, NT, and SA [22d4f463](https://github.com/commenthol/date-holidays/commit/22d4f4635c7ebc36b76e879ad36e973f1cba47cf)
+- fix(AU): ANZAC Day substitute rule for NSW [97fd1aaf](https://github.com/commenthol/date-holidays/commit/97fd1aafc75282fc93e8321f2875d98feef565c1)
+- fix(AU): 26 Dec substitute rules for NT and SA [aa9f5a40](https://github.com/commenthol/date-holidays/commit/aa9f5a40eb9ffcc35dfe5a7b68ade31b6f961196)
+- fix(AU): add Easter Sunday for WA, NT and SA [76e9204a](https://github.com/commenthol/date-holidays/commit/76e9204a8250e5743ab3c6a6475536ce4441c93f)
+- fix(AU-NSW): Anzac Day substitute rule [8e956973](https://github.com/commenthol/date-holidays/commit/8e95697356babbd8822691412324e991b5a54aa8)
+- docs: add awesome-europe badge [a0b7c3ac](https://github.com/commenthol/date-holidays/commit/a0b7c3ac69e7a9c5b20264df6269c6ff9b88ffc7)
+
+## [3.26.12](https://github.com/commenthol/date-holidays/compare/3.26.11...3.26.12) (2026-03-28)
+
+- docs: update license and readme [911026f3](https://github.com/commenthol/date-holidays/commit/911026f320137e4bbf48e3f48829edde4dd96cb2)
+- fix(NC,RE,GP,WF,PF): Fix FR territory bugs and add missing overseas collectivities [dab1169a](https://github.com/commenthol/date-holidays/commit/dab1169ae3bf7e35ebcfdda4e10f7dcebaaeacdb)
+
+## [3.26.11](https://github.com/commenthol/date-holidays/compare/3.26.10...3.26.11) (2026-03-15)
+
+- fix(US-FL,#576): Add Commemoration of America's 250th Birthday holiday for Florida in 2026 [5638e72f](https://github.com/commenthol/date-holidays/commit/5638e72f355d0ca6dcc3282e7af7298297eac41b)
+- test(KR): fixtures [c156bbd8](https://github.com/commenthol/date-holidays/commit/c156bbd8199562933fc41b565ec9de867624a054)
+- fix(KR): Constitution Day becomes public holiday from 2026 [e39fbf4f](https://github.com/commenthol/date-holidays/commit/e39fbf4f643f956e670af1b0e3de267263a8765a)
+
+## [3.26.10](https://github.com/commenthol/date-holidays/compare/3.26.9...3.26.10) (2026-03-15)
+
+- fix(GB): license attribution [c029431d](https://github.com/commenthol/date-holidays/commit/c029431def8c3f74c9cb27747bde34d9430ebbb1)
+- chore: github discontinue support for node@20, node@22 [1638b010](https://github.com/commenthol/date-holidays/commit/1638b0101d30c569759f3551f2b8c767107441ba)
+- fix(GB-SCT): easter not an holiday [25fa9331](https://github.com/commenthol/date-holidays/commit/25fa93311be9f0fcd7b4baf451d0a23db4ac034f)
+- fix(RU): Make international women's day in russia be observed on the monday after sunday. [e8762534](https://github.com/commenthol/date-holidays/commit/e8762534e2a0f6f09f047a144fe206c26a2105a8)
+
+## [3.26.9](https://github.com/commenthol/date-holidays/compare/3.26.8...3.26.9) (2026-03-07)
+
+- fix(MY,SG): Update holiday dates and details for 2026 [4cdfca64](https://github.com/commenthol/date-holidays/commit/4cdfca642bad58ddd8712697def6244e29fc13b0)
+
+## [3.26.8](https://github.com/commenthol/date-holidays/compare/3.26.7...3.26.8) (2026-01-31)
+
+- fix(AU): Corrects ANZAC Day for ACT. [08b1c173](https://github.com/commenthol/date-holidays/commit/08b1c17356a1a8a7c9c20ff107ac9b81f6697bd2)
+- fix(GP MQ): Fix Victor Schoelcher Day is not public holiday [2b2ea2be](https://github.com/commenthol/date-holidays/commit/2b2ea2be976e981ec44594b2231cae901fef8de6)
+- fix(PH,#572): correct EDSA Revolution Anniversary holiday type and notes [3e0809b6](https://github.com/commenthol/date-holidays/commit/3e0809b6749f29ff4482570d03a7437ece30485c)
+
+## [3.26.7](https://github.com/commenthol/date-holidays/compare/3.26.6...3.26.7) (2026-01-25)
+
+- fix(SK): update License attributions [a840072a](https://github.com/commenthol/date-holidays/commit/a840072ab8cabf6ce5ca1c80b88da49b7961d010)
+- fix(SK): Slovakia public holidays aligned with the legislation changes from 2025 [2a755261](https://github.com/commenthol/date-holidays/commit/2a755261d87a21e3f4a4b685d0daedd07a8d02ee)
+
+## [3.26.6](https://github.com/commenthol/date-holidays/compare/3.26.5...3.26.6) (2025-12-24)
+
+- fix(SE,#565): Correct Marie Bebådelsedag and Sveriges nationaldag dates [15ddbccb](https://github.com/commenthol/date-holidays/commit/15ddbccbf688a88f783b38efc8e12e85d23c9620)
+- fix(HK): correct "The day following Easter Monday" for 2026 [05111066](https://github.com/commenthol/date-holidays/commit/05111066d0357d53123acd0d6c6dc8e706427cdb)
+
+## [3.26.5](https://github.com/commenthol/date-holidays/compare/3.26.4...3.26.5) (2025-10-28)
+
+- fix(SE): Change Påskdagen from observance to public holiday [338b5a96](https://github.com/commenthol/date-holidays/commit/338b5a966aa22bc5641fa90ffdc00096a1b1c889)
+
+## [3.26.4](https://github.com/commenthol/date-holidays/compare/3.26.3...3.26.4) (2025-10-26)
+
+- fix(KR): fixtures for Korean Thanksgiving [8f594246](https://github.com/commenthol/date-holidays/commit/8f5942460e4f3f087e3e337c277c66a527385fc7)
+- fix(KR): Change start date of Korean ThanksGiving Day [9c4cd143](https://github.com/commenthol/date-holidays/commit/9c4cd14320247f7d1a4140ddd20cba52a2b7d403)
+
+## [3.26.3](https://github.com/commenthol/date-holidays/compare/3.26.2...3.26.3) (2025-10-26)
+
+- test(AX,SE): fix fixtures for Kristi himmelfärdsdag name update [5771e2cf](https://github.com/commenthol/date-holidays/commit/5771e2cfaa4a2ae0fcc55a0bb351fdffca5bf30a)
+- docs(IT): add new states [abcbbaeb](https://github.com/commenthol/date-holidays/commit/abcbbaeb5fdc1db12e23ac28f46e68b5e18b3b44)
+- fix(SK): easter has never been observance [9dcd7ab5](https://github.com/commenthol/date-holidays/commit/9dcd7ab50029e2c4d3c830d419a55d0ff25aaa5d)
+- fix(IT): add Santa Rosalia and San Giovanni [7d1fbac8](https://github.com/commenthol/date-holidays/commit/7d1fbac80ecf78a9a39ebbf0c6f0c97edab0c272)
+- fix(AX,SE): Update names.yaml: replaced `sv: Kristi himmelfärds dag` with `sv: Kristi himmelfärdsdag` [d4c6cc9a](https://github.com/commenthol/date-holidays/commit/d4c6cc9a4ea981b51744035fbf66588fad629a08)
+
+## [3.26.2](https://github.com/commenthol/date-holidays/compare/3.26.1...3.26.2) (2025-10-17)
+
+- fix(IT): add San Francesco holiday [20f8342c](https://github.com/commenthol/date-holidays/commit/20f8342c92ffbbaf63e9d00238e46973cc00a5c8)
+- fix(SK): update Slovakia's timezone and holiday observances (new legislation) [e8b4c6f5](https://github.com/commenthol/date-holidays/commit/e8b4c6f56a85d79ee71f397e8bceae845fe78978)
+
+## [3.26.1](https://github.com/commenthol/date-holidays/compare/3.26.0...3.26.1) (2025-09-10)
+
+- fix(ID): move Maulid Nabi Muhammad date [ccbb54d3](https://github.com/commenthol/date-holidays/commit/ccbb54d3016ca3ab78c368d8178062dfdc42e00c)
+
+## [3.26.0](https://github.com/commenthol/date-holidays/compare/3.25.2...3.26.0) (2025-09-10)
+
+- docs: add license attribution [cec9f31c](https://github.com/commenthol/date-holidays/commit/cec9f31ce9bc2c075248360093ffce0fefee99ce)
+- feat(IN): Added Nation Wide Holidays in India as per Greporian Calendar [5c8c5d23](https://github.com/commenthol/date-holidays/commit/5c8c5d230f4833d8b1a0a416c004fcc4aa763266)
+- fix(VA): Improved Vatican holidays. [37d10568](https://github.com/commenthol/date-holidays/commit/37d1056825c9dd26c5d43f3c7bd107f70e1af8c0)
+
+## [3.25.2](https://github.com/commenthol/date-holidays/compare/3.25.1...3.25.2) (2025-08-30)
+
+- fix(CA): add Terry Fox Day for MB, use matching date patterns for all Civic Holidays [4f0ef9af](https://github.com/commenthol/date-holidays/commit/4f0ef9af42e29acf20e71f9e4861b4e5cd80fdd3)
+- fix(CA): date for SK day [cb201501](https://github.com/commenthol/date-holidays/commit/cb2015011f658bd52a696b77edfe8058fabb0dba)
+
+## [3.25.1](https://github.com/commenthol/date-holidays/compare/3.25.0...3.25.1) (2025-08-14)
+
+- fix(CA): add nipd for yukon, add start year for both yt and nt [283c99a2](https://github.com/commenthol/date-holidays/commit/283c99a258d455982c8d60a51ed396649f1056cf)
+
+## [3.25.0](https://github.com/commenthol/date-holidays/compare/3.24.4...3.25.0) (2025-08-06)
+
+- fix: added missing spanish translations for some holidays and fixed syntax for spanish labor day. [3919ae32](https://github.com/commenthol/date-holidays/commit/3919ae32cc68953a343b8171c5a97db60cb51887)
+- chore: generated required files. [038477f3](https://github.com/commenthol/date-holidays/commit/038477f3203c7025ff511645877726625bafad8c)
+- fix: syntax [1009ebec](https://github.com/commenthol/date-holidays/commit/1009ebec243411e5f5e758fdc98ec01b00cc7454)
+- feat: added other types of holidays [058958ce](https://github.com/commenthol/date-holidays/commit/058958ce299a05375565c50bd984738586b60fcc)
+- fix: added sources, correct information and holidays of the Guatemalan state [d4e7e990](https://github.com/commenthol/date-holidays/commit/d4e7e990d7979efbcb6a4556b513fd9e75c245f4)
+- fix: added missing holiday for the Guatemala city state and updated source links [895cdcb4](https://github.com/commenthol/date-holidays/commit/895cdcb441dc5362c82574a37159af361bb0da9f)
+- update npmignore [2457ecea](https://github.com/commenthol/date-holidays/commit/2457eceaf4be081f301c02173ca2b44404b0ee27)
+- clean up [e4e0f98e](https://github.com/commenthol/date-holidays/commit/e4e0f98e4e14b70ba23665b0c745a74ceac93b02)
+- fix npmignore [baf9465c](https://github.com/commenthol/date-holidays/commit/baf9465c17d1c7f89be28a1ff4400c72405cb14e)
+- update [6d96748c](https://github.com/commenthol/date-holidays/commit/6d96748c68bd55177491f22d879126e08c3d2d7e)
+- clean up [2aef53c0](https://github.com/commenthol/date-holidays/commit/2aef53c0ed1cff600aeaff380b7de1fee38f2250)
+- chore: use TSTyche to test types [e51f93b4](https://github.com/commenthol/date-holidays/commit/e51f93b456819851f8f1d59e848f5985cd7195f6)
+- ci: add node 24 to ci workflow [49128891](https://github.com/commenthol/date-holidays/commit/49128891c747b9099e8bd937bd414f75b0b542c3)
+
+## [3.24.4](https://github.com/commenthol/date-holidays/compare/3.24.3...3.24.4) (2025-06-12)
+
+- fix(HK): yaml liniting [22b41c15](https://github.com/commenthol/date-holidays/commit/22b41c15a6c9fc603c9360f21c7a8ec6ceab162d)
+- fix(SA): Correct Eid al-Fitr dates and update test fixtures [5aca765d](https://github.com/commenthol/date-holidays/commit/5aca765dab6bf20c2ae337223dcde6ec829a69e2)
+- feat(AR): Add one-off holidays [8cbd51b3](https://github.com/commenthol/date-holidays/commit/8cbd51b3a687f53badd4a96165af437ce1d425b9)
+- fix(JP):Changed from Noel to Christmas [116d3dcf](https://github.com/commenthol/date-holidays/commit/116d3dcf9bc97c5e5fccc63c68a85541d1a114f4)
+- fix(HK): Fix Hong Kong holidays [9ec080c4](https://github.com/commenthol/date-holidays/commit/9ec080c4ce68e0d6b77e53b6444345bcc0cdc70d)
+
+## [3.24.3](https://github.com/commenthol/date-holidays/compare/3.24.2...3.24.3) (2025-05-12)
+
+- fix(VA): new pope leo xiv [c01eb7d3](https://github.com/commenthol/date-holidays/commit/c01eb7d3123d52080f877fb986b3f2832609a383)
+- fix(SG): Vesak Day 2025 [046f571d](https://github.com/commenthol/date-holidays/commit/046f571d4d992261f86cbd380235f082fa36749d)
+- fix(DE-HE): Remove Easter and Pentecost Sundays from DE-HE [0ec41ec5](https://github.com/commenthol/date-holidays/commit/0ec41ec567ae1183907e5a6fcabec9106feae38e)
+
+## [3.24.2](https://github.com/commenthol/date-holidays/compare/3.24.1...3.24.2) (2025-04-18)
+
+- Merge branch 'sk-constitution-day' [58bdda13](https://github.com/commenthol/date-holidays/commit/58bdda1372073b71fafbebf833d94f05524612de)
+- fix(SK): constitution day is not public holiday [0230bc64](https://github.com/commenthol/date-holidays/commit/0230bc64596e69041e1f6582e9361d8244e80426)
+- fix(CA-NB, #506): family day [c5f95f30](https://github.com/commenthol/date-holidays/commit/c5f95f30f0b1dea140678e3bdd3e9494c65bd29d)
+
+## [3.24.1](https://github.com/commenthol/date-holidays/compare/3.24.0...3.24.1) (2025-03-16)
+
+- fix(LI): correct spelling of Liechtenstein [a4631b7e](https://github.com/commenthol/date-holidays/commit/a4631b7e5e8f540e13120a5c40d3e08f83ea488e)
+
+## [3.24.0](https://github.com/commenthol/date-holidays/compare/3.23.22...3.24.0) (2025-03-08)
+
+- feat(SA): Add Saudi Arabia holidays [494349f3](https://github.com/commenthol/date-holidays/commit/494349f387f08d387e63251c007fcb8b46605338)
+- feat(AR): Update Argentine holiday data comprehensively (1976-2025) [419cfcca](https://github.com/commenthol/date-holidays/commit/419cfcca1a2ae2cea2f5389924fd12f7997c6697)
+- feat(IT): Added holiday data for RM Lazio Saints Peter and Paul [212fa34d](https://github.com/commenthol/date-holidays/commit/212fa34dac5a9f8cee55e6f3d2aa78955138214b)
+- ci: add workflow_dispatch trigger to run CI on any commit [22859900](https://github.com/commenthol/date-holidays/commit/2285990094adbc632be918d04869e996bafb2eb5)
+
+## [3.23.22](https://github.com/commenthol/date-holidays/compare/3.23.21...3.23.22) (2025-02-16)
+
+- fix(MX): correct Mexican holiday definitions, prevent duplicate occurrences. [ce467d88](https://github.com/commenthol/date-holidays/commit/ce467d888ea0e822c57e1fd4918937b9cb8453a9)
+
+## [3.23.21](https://github.com/commenthol/date-holidays/compare/3.23.20...3.23.21) (2025-02-09)
+
+- fix(SG): Public holidays 2025 update [f240bce6](https://github.com/commenthol/date-holidays/commit/f240bce69381f39cf1600f23b92f8ea776b799a4)
+- fix(SG): Update dates of SG public holidays hari raya [7fee91d3](https://github.com/commenthol/date-holidays/commit/7fee91d343e67c7d39e545a9f9444f038bdb595d)
+- fix(PL): yaml whitespace [32acb999](https://github.com/commenthol/date-holidays/commit/32acb99952f986fbaa364273b29eef2f49751da0)
+
+## [3.24.0](https://github.com/commenthol/date-holidays/compare/3.23.19...3.24.0) (2025-02-01)
+
+- feat(PL, #512): add non-public holidays [2282059c](https://github.com/commenthol/date-holidays/commit/2282059c5e1ef2a2c3f7279913e7cc6bb081f729)
+- test: extend fixtures to 2028, 2029 [81a2fabe](https://github.com/commenthol/date-holidays/commit/81a2fabe47bc994644148ed38292c1e0be652846)
+- fix(DE-BE): 75th anniversary of the GDR uprising [89481547](https://github.com/commenthol/date-holidays/commit/89481547590369632bb46b368641d6700db59a48)
+
+## [3.23.19](https://github.com/commenthol/date-holidays/compare/3.23.18...3.23.19) (2025-02-01)
+
+- test(ID): Apply test for ID Holiday 2025 until 2027 [f271b3f2](https://github.com/commenthol/date-holidays/commit/f271b3f2b13424d0e9c27b0c404debb6d9d9126f)
+- fix(ID): Update Nyepi Holiday 2027 [0b6f5ffd](https://github.com/commenthol/date-holidays/commit/0b6f5ffd2ef1c165adba38452d1e311fc0f4b8da)
+- fix(ID): Add Nyepi Holiday dates until 2027 [129d3ecd](https://github.com/commenthol/date-holidays/commit/129d3ecd0e9351d0cc4edd17e2aaa673335627c5)
+- fix(ID): Add Waisak holiday dates until 2027 [947c37ce](https://github.com/commenthol/date-holidays/commit/947c37ce28aa5e5dde8bacbaf290062cb48fbdea)
+- fix(PL, #507): add Christmas Eve as public holiday since 2025 [737ef6ff](https://github.com/commenthol/date-holidays/commit/737ef6ffb0cd2e869d05b6467626600be3f142fd)
+- fix(DE-BE): add liberation day 2025 for DE-BE [c480c86f](https://github.com/commenthol/date-holidays/commit/c480c86f48b7b37d6f17622cba4ee03b0c2dffe5)
+
+## [3.23.18](https://github.com/commenthol/date-holidays/compare/3.23.17...3.23.18) (2025-01-08)
+
+- fix(NL): state and region names [246cd650](https://github.com/commenthol/date-holidays/commit/246cd650f98060a84e9dd585b408b4287165ed28)
+- fix(IE): remove bank holiday and update test fixtures [efc0475d](https://github.com/commenthol/date-holidays/commit/efc0475d666b0849424b23028ed382b83bbc9d19)
+- fix(NL): additional fix and translations Dutch [2fe1276d](https://github.com/commenthol/date-holidays/commit/2fe1276d85ee82661d17d61a87e0c790d30426ad)
+- fix(NL): Dutch states [d26b9b5e](https://github.com/commenthol/date-holidays/commit/d26b9b5e93d7453f535ffedfd2844fd3fd72c1dc)
+
 ## [3.23.17](https://github.com/commenthol/date-holidays/compare/3.23.16...3.23.17) (2025-01-02)
 
 - chore: update github actions to v4; deprecate node@18 [936662ff](https://github.com/commenthol/date-holidays/commit/936662ff8f25fd15d20dee7b579bf7d256ca7d57)

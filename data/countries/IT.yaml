@@ -1,5 +1,6 @@
 holidays:
-  # @attrib https://de.m.wikipedia.org/wiki/Feiertage_in_Italien
+  # @source https://presidenza.governo.it/ufficio_cerimoniale/cerimoniale/giornate.html
+  # @attrib https://de.wikipedia.org/wiki/Feiertage_in_Italien
   IT:
     names:
       it: Italia
@@ -20,8 +21,8 @@ holidays:
         _name: easter 1
       04-25:
         name:
-          it: Anniversario della Liberazione
-          en: Liberation Day
+          it: Liberazione dal nazifascismo (1945)
+          en: Liberation from Nazi-Fascism (1945)
       05-01:
         _name: 05-01
       2nd sunday in May:
@@ -33,6 +34,11 @@ holidays:
           en: Republic Day
       08-15:
         _name: 08-15
+      10-04 since 2026:
+        # @source https://www.quirinale.it/elementi/141022
+        name:
+          it: Festa nazionale di San Francesco d'Assisi
+          en: National Day of Saint Francis of Assisi
       11-01:
         _name: 11-01
       12-08:
@@ -46,9 +52,20 @@ holidays:
           it: Festa Nazionale 2011
           en: National Day 2011
     states:
-      # '21':
-      #   name: Piedmont
-      #   regions:
+      "21":
+        name: Piedmont
+        regions:
+          TO:
+            names:
+              # @source https://en.wikipedia.org/wiki/Turin
+              it: Torino
+              en: Turin
+            days:
+              06-24:
+                name:
+                  it: San Giovanni
+                  en: Saint John
+                note: patron saint of Turin
       #     AL:
       #       name: Alessandria
       #     AT:
@@ -94,6 +111,7 @@ holidays:
                 name:
                   it: Sant'Ambrogio
                   en: Saint Ambrose
+                note: patron saint of Milan
           # MN:
           #   name: Mantua
           # PV:
@@ -228,17 +246,25 @@ holidays:
       #       name: Macerata
       #     PU:
       #       name: Pesaro and Urbino
-      # '62':
-      #   name: Lazio
-      #   regions:
-      #     FR:
-      #       name: Frosinone
-      #     LT:
-      #       name: Latina
-      #     RI:
-      #       name: Rieti
-      #     RM:
-      #       name: Rome
+      "62":
+        name: Lazio
+        regions:
+          #     FR:
+          #       name: Frosinone
+          #     LT:
+          #       name: Latina
+          #     RI:
+          #       name: Rieti
+          RM:
+            names:
+              it: Roma
+              en: Rome
+            days:
+              06-29:
+                name:
+                  it: Santi Pietro e Paolo
+                  en: Saints Peter and Paul
+                note: patron saints of Rome
       #     VT:
       #       name: Viterbo
       # '65':
@@ -307,9 +333,20 @@ holidays:
       #       name: Reggio Calabria
       #     VV:
       #       name: Vibo Valentia
-      # '82':
-      #   name: Sicily
-      #   regions:
+      "82":
+        name: Sicily
+        regions:
+          PA:
+            names:
+              it: Palermo
+              en: Palermo
+            days:
+              07-15:
+                name:
+                  # @source https://it.wikipedia.org/wiki/Festa_di_santa_Rosalia
+                  it: Santa Rosalia
+                  en: Saint Rosalia
+                note: patron saint of Palermo
       #     AG:
       #       name: Agrigento
       #     CL:
@@ -320,8 +357,6 @@ holidays:
       #       name: Enna
       #     ME:
       #       name: Messina
-      #     PA:
-      #       name: Palermo
       #     RG:
       #       name: Ragusa
       #     SR:

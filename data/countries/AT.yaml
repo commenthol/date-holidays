@@ -1,5 +1,5 @@
 holidays:
-  # @attrib https://de.m.wikipedia.org/wiki/Feiertage_in_%C3%96sterreich
+  # @attrib https://de.wikipedia.org/wiki/Feiertage_in_%C3%96sterreich
   AT:
     names:
       de-at: Österreich
@@ -25,6 +25,7 @@ holidays:
         type: observance
       easter:
         _name: easter
+        type: observance
       easter 1:
         _name: easter 1
       05-01:
@@ -37,6 +38,7 @@ holidays:
         _name: easter 39
       easter 49:
         _name: easter 49
+        type: observance
       easter 50:
         _name: easter 50
       easter 60:
@@ -66,6 +68,7 @@ holidays:
           11-11:
             name:
               de-at: Martinstag
+            type: observance
       "2":
         names:
           de: Kärnten
@@ -77,6 +80,7 @@ holidays:
           10-10:
             name:
               de-at: Tag der Volksabstimmung
+            type: observance
       "3":
         names:
           de: Niederösterreich
@@ -96,6 +100,8 @@ holidays:
           05-04:
             name:
               de-at: Florian
+            type: observance
+            note: Da der St. Florian aber in Oberösterreich eine besondere Bedeutung als Patron einhält, gilt er dort als Landesfeiertag und ist offiziell schulfrei. Für Arbeitnehmer:innen gilt er jedoch als normaler Arbeitstag.
       "5":
         names:
           de: Land Salzburg
@@ -104,6 +110,7 @@ holidays:
           09-24:
             name:
               de-at: Rupert
+            type: observance
       "6":
         names:
           de: Steiermark

@@ -21,7 +21,7 @@
     "date": "2024-03-29 00:00:00",
     "start": "2024-03-28T23:00:00.000Z",
     "end": "2024-03-29T23:00:00.000Z",
-    "name": "Veľkonočný piatok",
+    "name": "Veľký piatok",
     "type": "public",
     "rule": "easter -2",
     "_weekday": "Fri"
@@ -59,14 +59,14 @@
     "end": "2024-05-08T22:00:00.000Z",
     "name": "Deň víťazstva nad fašizmom",
     "type": "public",
-    "rule": "05-08",
+    "rule": "05-08 prior to 2026",
     "_weekday": "Wed"
   },
   {
     "date": "2024-05-12 00:00:00",
     "start": "2024-05-11T22:00:00.000Z",
     "end": "2024-05-12T22:00:00.000Z",
-    "name": "Mother's Day",
+    "name": "Mother’s Day",
     "type": "observance",
     "rule": "2nd sunday in May",
     "_weekday": "Sun"
@@ -94,8 +94,8 @@
     "start": "2024-08-31T22:00:00.000Z",
     "end": "2024-09-01T22:00:00.000Z",
     "name": "Deň Ústavy",
-    "type": "public",
-    "rule": "09-01",
+    "type": "observance",
+    "rule": "09-01 since 2024",
     "_weekday": "Sun"
   },
   {
@@ -104,7 +104,7 @@
     "end": "2024-09-15T22:00:00.000Z",
     "name": "Sviatok Panny Márie Sedembolestnej",
     "type": "public",
-    "rule": "09-15",
+    "rule": "09-15 prior to 2026",
     "_weekday": "Sun"
   },
   {
@@ -122,7 +122,7 @@
     "end": "2024-11-17T23:00:00.000Z",
     "name": "Deň boja za slobodu a demokraciu",
     "type": "public",
-    "rule": "11-17",
+    "rule": "11-17 prior to 2025",
     "_weekday": "Sun"
   },
   {

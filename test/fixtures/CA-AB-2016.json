@@ -3,7 +3,7 @@
     "date": "2016-01-01 00:00:00",
     "start": "2016-01-01T07:00:00.000Z",
     "end": "2016-01-02T07:00:00.000Z",
-    "name": "New Year's Day",
+    "name": "New Year’s Day",
     "type": "public",
     "rule": "01-01",
     "_weekday": "Fri"
@@ -21,7 +21,7 @@
     "date": "2016-02-14 00:00:00",
     "start": "2016-02-14T07:00:00.000Z",
     "end": "2016-02-15T07:00:00.000Z",
-    "name": "Valentine's Day",
+    "name": "Valentine’s Day",
     "type": "observance",
     "rule": "02-14",
     "_weekday": "Sun"
@@ -54,15 +54,6 @@
     "_weekday": "Fri"
   },
   {
-    "date": "2016-03-27 00:00:00",
-    "start": "2016-03-27T06:00:00.000Z",
-    "end": "2016-03-28T06:00:00.000Z",
-    "name": "Easter Sunday",
-    "type": "public",
-    "rule": "easter",
-    "_weekday": "Sun"
-  },
-  {
     "date": "2016-03-28 00:00:00",
     "start": "2016-03-28T06:00:00.000Z",
     "end": "2016-03-29T06:00:00.000Z",
@@ -75,7 +66,7 @@
     "date": "2016-05-08 00:00:00",
     "start": "2016-05-08T06:00:00.000Z",
     "end": "2016-05-09T06:00:00.000Z",
-    "name": "Mother's Day",
+    "name": "Mother’s Day",
     "type": "observance",
     "rule": "2nd sunday after 05-01",
     "_weekday": "Sun"
@@ -93,7 +84,7 @@
     "date": "2016-06-19 00:00:00",
     "start": "2016-06-19T06:00:00.000Z",
     "end": "2016-06-20T06:00:00.000Z",
-    "name": "Father's Day",
+    "name": "Father’s Day",
     "type": "observance",
     "rule": "3rd sunday after 06-01",
     "_weekday": "Sun"
@@ -113,7 +104,7 @@
     "end": "2016-08-02T06:00:00.000Z",
     "name": "Heritage Day",
     "type": "optional",
-    "rule": "monday after 08-01",
+    "rule": "1st monday in August",
     "_weekday": "Mon"
   },
   {
@@ -160,14 +151,5 @@
     "type": "public",
     "rule": "12-25",
     "_weekday": "Sun"
-  },
-  {
-    "date": "2016-12-26 00:00:00",
-    "start": "2016-12-26T07:00:00.000Z",
-    "end": "2016-12-27T07:00:00.000Z",
-    "name": "Boxing Day",
-    "type": "public",
-    "rule": "12-26",
-    "_weekday": "Mon"
   }
 ]

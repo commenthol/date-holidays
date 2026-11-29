@@ -4,6 +4,13 @@
 
 [![NPM version](https://badge.fury.io/js/date-holidays.svg)](https://www.npmjs.com/package/date-holidays/)
 [![Build Status](https://github.com/commenthol/date-holidays/actions/workflows/ci.yml/badge.svg)](https://github.com/commenthol/date-holidays/actions/workflows/ci.yml)
+[![listed on awesome-europe](https://img.shields.io/badge/listed%20on-awesome--europe-ffcc00?style=flat-square&logo=europeanunion&logoColor=ffcc00&labelColor=003399)](https://github.com/GeiserX/awesome-europe#readme)
+
+> **Note:** Version 4 uses [`Temporal`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal),
+> for browser bundles, which is supported by Chrome, Edge and Firefox but not yet by Safari.
+> For Safari, load a Temporal polyfill (e.g. [`temporal-polyfill`](https://www.npmjs.com/package/temporal-polyfill))
+> before the bundle.
+
 
 This module provides dates of holidays for various countries, states and regions
 by type while considering the applicable timezone.
@@ -56,8 +63,9 @@ If you are missing holidays from your country, state, region please consider
 <!-- !tree -->
 
 ```
-Countries: 197
+Countries: 207
 ├── AD: Andorra
+│   ├── 03: Encamp
 │   └── 07: Andorra la Vella
 ├── AE: دولة الإمارات العربية المتحدة
 ├── AG: Antigua & Barbuda
@@ -132,6 +140,9 @@ Countries: 197
 │   ├── BA: Bahia
 │   ├── CE: Ceará
 │   ├── DF: Distrito Federal
+│   ├── ES: Espírito Santo
+│   ├── GO: Goiás
+│   │   └── GOIANIA: Goiânia
 │   ├── MA: Maranhão
 │   ├── MG: Minas Gerais
 │   │   └── BH: Belo Horizonte
@@ -204,18 +215,18 @@ Countries: 197
 │   ├── NE: Canton de Neuchâtel
 │   ├── GE: Canton de Genève
 │   └── JU: Canton du Jura
-├── CI: République de Côte d'Ivoire
+├── CI: République de Côte d’Ivoire
 ├── CK: Cook Islands
-│   ├── Aitutaki: Aitutaki
-│   ├── Atiu: Atiu
-│   ├── Mangaia: Mangaia
-│   ├── Manihiki: Manihiki
-│   ├── Mitiaro: Mitiaro
-│   ├── Palmerston: Palmerston
-│   ├── Penrhyn: Penrhyn
-│   ├── Pukapuka: Pukapuka
-│   ├── Rakahanga: Rakahanga
-│   └── Rarotonga: Rarotonga
+│   ├── AITUTAKI: Aitutaki
+│   ├── ATIU: Atiu
+│   ├── MANGAIA: Mangaia
+│   ├── MANIHIKI: Manihiki
+│   ├── MITIARO: Mitiaro
+│   ├── PALMERSTON: Palmerston
+│   ├── PENRHYN: Penrhyn
+│   ├── PUKAPUKA: Pukapuka
+│   ├── RAKAHANGA: Rakahanga
+│   └── RAROTONGA: Rarotonga
 ├── CL: Chile
 │   ├── AP: Arica y Parinacota
 │   ├── BI: Biobío
@@ -241,11 +252,12 @@ Countries: 197
 │   ├── BW: Baden-Württemberg
 │   ├── BY: Bayern
 │   │   ├── A: Stadt Augsburg
+│   │   ├── KATH: Überwiegend katholische Gemeinden
 │   │   └── EVANG: Überwiegend evangelische Gemeinden
 │   ├── HB: Hansestadt Bremen
 │   ├── HE: Hessen
 │   ├── HH: Hansestadt Hamburg
-│   ├── MV: Mecklenburg Vorpommern
+│   ├── MV: Mecklenburg-Vorpommern
 │   ├── NI: Niedersachsen
 │   ├── NW: Nordrhein-Westfalen
 │   ├── RP: Rheinland-Pfalz
@@ -264,8 +276,12 @@ Countries: 197
 ├── DO: República Dominicana
 ├── DZ: الجمهورية الجزائرية الديمقراطية الشعبية
 ├── EC: Ecuador
-│   └── P: Pichincha
-│       └── QU: Quito
+│   ├── P: Pichincha
+│   │   └── QU: Quito
+│   ├── A: Azuay
+│   │   └── CU: Cuenca
+│   └── G: Guayas
+│       └── GU: Guayaquil
 ├── EE: Eesti
 ├── EG: جمهورية مصر العربية
 ├── EH: الجمهورية العربية الصحراوية الديمقراطية
@@ -287,6 +303,7 @@ Countries: 197
 │   │   ├── LA: Lanzarote
 │   │   └── TE: Tenerife
 │   ├── CT: Cataluña
+│   │   └── B: Barcelona
 │   ├── EX: Extremadura
 │   ├── GA: Galicia
 │   ├── IB: Illes Balears
@@ -332,6 +349,24 @@ Countries: 197
 ├── GQ: República de Guinea Ecuatorial
 ├── GR: Ελλάδα
 ├── GT: Guatemala
+│   └── 1: Guatemala
+│       ├── 101: Guatemala
+│       ├── 102: Santa Catarina Pinula
+│       ├── 103: San José Pinula
+│       ├── 104: San José del Golfo
+│       ├── 105: Palencia
+│       ├── 106: Chinautla
+│       ├── 107: San Pedro Ayampuc
+│       ├── 108: Mixco
+│       ├── 109: San Pedro Sacatepéquez
+│       ├── 110: San Juan Sacatepéquez
+│       ├── 111: San Raimundo
+│       ├── 112: San Pedro y San Pablo
+│       ├── 113: Fraijanes
+│       ├── 114: Amatitlán
+│       ├── 115: Villa Nueva
+│       ├── 116: Villa Canales
+│       └── 117: San Miguel Petapa
 ├── GU: Guam
 ├── GW: Guiné-Bissau
 ├── GY: Guyana
@@ -354,14 +389,56 @@ Countries: 197
 ├── IE: Ireland
 ├── IL: מְדִינַת יִשְׂרָאֵל
 ├── IM: Isle of Man
+├── IN: India
+│   ├── AN: Andaman and Nicobar Islands
+│   ├── AP: Andhra Pradesh
+│   ├── AR: Arunachal Pradesh
+│   ├── AS: Assam
+│   ├── BR: Bihar
+│   ├── CH: Chandigarh
+│   ├── CT: Chhattisgarh
+│   ├── DD: Daman and Diu
+│   ├── DL: Delhi
+│   ├── DN: Dadra and Nagar Haveli
+│   ├── GA: Goa
+│   ├── GJ: Gujarat
+│   ├── HP: Himachal Pradesh
+│   ├── HR: Haryana
+│   ├── JK: Jammu and Kashmir
+│   ├── KA: Karnataka
+│   ├── KL: Kerala
+│   ├── LD: Lakshadweep
+│   ├── MH: Maharashtra
+│   ├── ML: Meghalaya
+│   ├── MN: Manipur
+│   ├── MP: Madhya Pradesh
+│   ├── MZ: Mizoram
+│   ├── NL: Nagaland
+│   ├── OR: Odisha
+│   ├── PB: Punjab
+│   ├── PY: Puducherry
+│   ├── RJ: Rajasthan
+│   ├── SK: Sikkim
+│   ├── TG: Telangana
+│   ├── TN: Tamil Nadu
+│   ├── TR: Tripura
+│   ├── UP: Uttar Pradesh
+│   ├── UT: Uttarakhand
+│   └── WB: West Bengal
 ├── IR: جمهوری اسلامی ایران
 ├── IS: Ísland
 ├── IT: Italia
+│   ├── 21: Piedmont
+│   │   └── TO: Torino
 │   ├── 25: Lombardy
 │   │   └── MI: Milan
 │   ├── 32: Alto Adige
-│   └── 52: Toscana
-│       └── FI: Firenze
+│   ├── 52: Toscana
+│   │   └── FI: Firenze
+│   ├── 62: Lazio
+│   │   └── RM: Roma
+│   └── 82: Sicily
+│       └── PA: Palermo
 ├── JE: Jersey
 ├── JM: Jamaica
 ├── JP: 日本
@@ -370,8 +447,10 @@ Countries: 197
 ├── KN: St. Kitts & Nevis
 ├── KR: 대한민국
 ├── KY: Cayman Islands
+├── KZ: Қазақстан
 ├── LC: St. Lucia
-├── LI: Lichtenstein
+├── LI: Liechtenstein
+├── LK: ශ්‍රී ලංකාව
 ├── LR: Liberia
 ├── LS: \'Muso oa Lesotho
 ├── LT: Lietuva
@@ -392,6 +471,7 @@ Countries: 197
 ├── MR: الجمهورية الإسلامية الموريتانية
 ├── MS: Montserrat
 ├── MT: Malta
+├── MU: Mauritius
 ├── MW: Malawi
 ├── MX: México
 ├── MY: Malaysia
@@ -415,18 +495,28 @@ Countries: 197
 ├── NA: Namibia
 ├── NC: Nouvelle-Calédonie
 ├── NE: République du Niger
+├── NF: Norfolk Island
 ├── NG: Nigeria
 ├── NI: Nicaragua
 ├── NL: Nederland
+│   ├── GR: Groningen
+│   │   └── GRN: Groningen
+│   ├── LI: Limburg
+│   ├── NB: Noord-Brabant
+│   ├── NH: Noord-Holland
+│   │   └── ALK: Alkmaar
+│   └── ZH: Zuid-Holland
+│       ├── BRL: Brielle
+│       └── LDN: Leiden
 ├── NO: Norge
 ├── NZ: New Zealand
 │   ├── AUK: Auckland Province
 │   ├── BOP: Bay of Plenty
 │   ├── CAN: Canterbury
-│   │   └── Timaru: Timaru District
+│   │   └── TIMARU: Timaru District
 │   ├── CIT: Chatham Islands
 │   ├── GIS: Gisborne
-│   ├── HKB: Hawke's Bay
+│   ├── HKB: Hawke’s Bay
 │   ├── MBH: Marlborough
 │   ├── MWT: Manawatu-Wanganui
 │   ├── NSN: Nelson
@@ -438,11 +528,20 @@ Countries: 197
 │   ├── WKO: Waikato
 │   ├── WGN: Wellington Province
 │   └── WTC: Westland
-│       └── Buller: Buller district
+│       └── BULLER: Buller district
 ├── PA: Panamá
 ├── PE: Perú
 │   └── CUS: Cuzco
+├── PF: Polynésie française
 ├── PH: Philippines
+├── PK: پاکستان
+│   ├── BA: Balochistan
+│   ├── GB: Gilgit-Baltistan
+│   ├── IS: Islamabad
+│   ├── JK: Azad Kashmir
+│   ├── KP: Khyber Pakhtunkhwa
+│   ├── PB: Punjab
+│   └── SD: Sindh
 ├── PL: Polska
 ├── PM: St. Pierre & Miquelon
 ├── PR: Puerto Rico
@@ -452,7 +551,37 @@ Countries: 197
 ├── RO: Romania
 ├── RS: Република Србија
 ├── RU: Россия
+│   ├── AD: Республика Адыгея
+│   ├── AL: Республика Алтай
+│   ├── BA: Республика Башкортостан
+│   ├── BEL: Белгородская область
+│   ├── BRY: Брянская область
+│   ├── BU: Республика Бурятия
+│   ├── CE: Чеченская Республика
+│   ├── CR: Республика Крым
+│   ├── CU: Чувашская Республика
+│   ├── DA: Республика Дагестан
+│   ├── IN: Республика Ингушетия
+│   ├── IRK: Иркутская область
+│   ├── KB: Кабардино-Балкарская Республика
+│   ├── KC: Карачаево-Черкесская Республика
+│   ├── KDA: Краснодарский край
+│   ├── KL: Республика Калмыкия
+│   ├── KO: Республика Коми
+│   ├── KR: Республика Карелия
+│   ├── MR: Республика Мордовия
+│   ├── NO: Республика Северная Осетия - Алания
+│   ├── OMS: Омская область
+│   ├── PNZ: Пензенская область
+│   ├── SA: Республика Саха (Якутия)
+│   ├── SAR: Саратовская область
+│   ├── SEV: город Севастополь
+│   ├── STA: Ставропольский край
+│   ├── TA: Республика Татарстан
+│   ├── TY: Республика Тыва
+│   └── ZAB: Забайкальский край
 ├── RW: Rwanda
+├── SA: المملكة العربية السعودية
 ├── SC: Seychelles
 ├── SD: جمهورية السودان
 ├── SE: Sverige
@@ -547,6 +676,7 @@ Countries: 197
 │   ├── WI: Wisconsin
 │   └── WY: Wyoming
 ├── UY: Uruguay
+├── UZ: Oʻzbekiston
 ├── VA: Stato della Città del Vaticano
 ├── VC: St. Vincent & Grenadines
 ├── VE: Venezuela
@@ -562,6 +692,7 @@ Countries: 197
 ├── VI: U.S. Virgin Islands
 ├── VN: Cộng hòa Xã hội chủ nghĩa Việt Nam
 ├── VU: République de Vanuatu
+├── WF: Wallis-et-Futuna
 ├── XK: Republika e Kosovës
 ├── YT: Mayotte
 ├── ZA: South Africa
@@ -697,11 +828,10 @@ See [Holidays API][] for further information.
 
 ## Data
 
-All data for the holidays of the different countries is contained in
-[`./data/holidays.json`](./data/holidays.json). For changing holiday data edit the appropriate country in `./data/countries`.
-Any details on structure and
-available grammar for holiday attribution is described in
-[holidays.yaml specification][].
+All data for the holidays of the different countries is contained in [`./data`](./data). For
+changing holiday data edit the appropriate country in [`./data/countries`](./data/countries). Any
+details on structure and available grammar for holiday attribution is described in [holidays.yaml
+specification][].
 
 <a name="custom"></a>
 
@@ -724,7 +854,7 @@ Alternatively you may use the `--omit` option.
 Manually use
 
 ```bash
-./scripts/holidays2json --pick US,CA,MX
+node ./scripts/holidays2json.js --pick US,CA,MX
 ```
 
 > **NOTE:** There are some countries which depend on data of others which
@@ -756,15 +886,19 @@ Please take a look at `./webpack.config.js`. To further reduce size consider cus
 
 ## Browser
 
-This project also runs in all modern browsers. See `./examples/browser`
+This project also runs in all modern browsers. See `./examples/browser`. The browser export uses the Temporal timezone adapter, so browsers must support `Temporal` or load a polyfill before the bundle.
 
-| Browser | Version | Notes                        |
-| ------- | :-----: | ---------------------------- |
-| Chrome  | >=45    |                              |
-| Firefox | >=45    |                              |
-| Safari  | >=10    |                              |
-| Edge    | >=13    |                              |
-| IE      | >=11    | needs polyfill `core-js/es6` |
+> **Note:** Version 4 uses [`Temporal`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal),
+> for browser bundles, which is supported by Chrome, Edge and Firefox but not yet by Safari.
+> For Safari, load a Temporal polyfill (e.g. [`temporal-polyfill`](https://www.npmjs.com/package/temporal-polyfill))
+> before the bundle.
+
+| Browser | Version |
+| ------- | :-----: |
+| Chrome  | >=144   |
+| Firefox | >=139   |
+| Safari  | polyfill required |
+| Edge    | >=144   |
 
 Please do not forget to set the correct charset!
 

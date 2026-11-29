@@ -3,7 +3,7 @@
     "date": "2025-01-01 00:00:00",
     "start": "2025-01-01T04:00:00.000Z",
     "end": "2025-01-02T04:00:00.000Z",
-    "name": "New Year's Day",
+    "name": "New Year’s Day",
     "type": "public",
     "rule": "01-01",
     "_weekday": "Wed"
@@ -21,10 +21,19 @@
     "date": "2025-02-14 00:00:00",
     "start": "2025-02-14T04:00:00.000Z",
     "end": "2025-02-15T04:00:00.000Z",
-    "name": "Valentine's Day",
+    "name": "Valentine’s Day",
     "type": "observance",
     "rule": "02-14",
     "_weekday": "Fri"
+  },
+  {
+    "date": "2025-02-17 00:00:00",
+    "start": "2025-02-17T04:00:00.000Z",
+    "end": "2025-02-18T04:00:00.000Z",
+    "name": "Family Day",
+    "type": "public",
+    "rule": "3rd monday after 02-01",
+    "_weekday": "Mon"
   },
   {
     "date": "2025-03-17 00:00:00",
@@ -45,37 +54,19 @@
     "_weekday": "Fri"
   },
   {
-    "date": "2025-04-20 00:00:00",
-    "start": "2025-04-20T03:00:00.000Z",
-    "end": "2025-04-21T03:00:00.000Z",
-    "name": "Easter Sunday",
-    "type": "public",
-    "rule": "easter",
-    "_weekday": "Sun"
-  },
-  {
     "date": "2025-05-11 00:00:00",
     "start": "2025-05-11T03:00:00.000Z",
     "end": "2025-05-12T03:00:00.000Z",
-    "name": "Mother's Day",
+    "name": "Mother’s Day",
     "type": "observance",
     "rule": "2nd sunday after 05-01",
     "_weekday": "Sun"
   },
   {
-    "date": "2025-05-19 00:00:00",
-    "start": "2025-05-19T03:00:00.000Z",
-    "end": "2025-05-20T03:00:00.000Z",
-    "name": "Victoria Day",
-    "type": "public",
-    "rule": "monday before 05-25",
-    "_weekday": "Mon"
-  },
-  {
     "date": "2025-06-15 00:00:00",
     "start": "2025-06-15T03:00:00.000Z",
     "end": "2025-06-16T03:00:00.000Z",
-    "name": "Father's Day",
+    "name": "Father’s Day",
     "type": "observance",
     "rule": "3rd sunday after 06-01",
     "_weekday": "Sun"
@@ -95,7 +86,7 @@
     "end": "2025-08-05T03:00:00.000Z",
     "name": "New Brunswick Day",
     "type": "public",
-    "rule": "monday after 08-01",
+    "rule": "1st monday in August",
     "_weekday": "Mon"
   },
   {
@@ -105,24 +96,6 @@
     "name": "Labour Day",
     "type": "public",
     "rule": "1st monday in September",
-    "_weekday": "Mon"
-  },
-  {
-    "date": "2025-09-30 00:00:00",
-    "start": "2025-09-30T03:00:00.000Z",
-    "end": "2025-10-01T03:00:00.000Z",
-    "name": "National Day for Truth and Reconciliation",
-    "type": "public",
-    "rule": "09-30 since 2021",
-    "_weekday": "Tue"
-  },
-  {
-    "date": "2025-10-13 00:00:00",
-    "start": "2025-10-13T03:00:00.000Z",
-    "end": "2025-10-14T03:00:00.000Z",
-    "name": "Thanksgiving",
-    "type": "public",
-    "rule": "2nd monday after 10-01",
     "_weekday": "Mon"
   },
   {
@@ -151,14 +124,5 @@
     "type": "public",
     "rule": "12-25",
     "_weekday": "Thu"
-  },
-  {
-    "date": "2025-12-26 00:00:00",
-    "start": "2025-12-26T04:00:00.000Z",
-    "end": "2025-12-27T04:00:00.000Z",
-    "name": "Boxing Day",
-    "type": "public",
-    "rule": "12-26",
-    "_weekday": "Fri"
   }
 ]

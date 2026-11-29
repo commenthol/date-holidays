@@ -3,19 +3,10 @@
     "date": "2020-01-01 00:00:00",
     "start": "2020-01-01T00:00:00.000Z",
     "end": "2020-01-02T00:00:00.000Z",
-    "name": "New Year's Day",
+    "name": "New Year’s Day",
     "type": "public",
     "rule": "01-01",
     "_weekday": "Wed"
-  },
-  {
-    "date": "2020-01-06 00:00:00",
-    "start": "2020-01-06T00:00:00.000Z",
-    "end": "2020-01-07T00:00:00.000Z",
-    "name": "Bank Holiday",
-    "type": "bank",
-    "rule": "1st monday in January",
-    "_weekday": "Mon"
   },
   {
     "date": "2020-03-17 00:00:00",
@@ -30,7 +21,7 @@
     "date": "2020-03-22 00:00:00",
     "start": "2020-03-22T00:00:00.000Z",
     "end": "2020-03-23T00:00:00.000Z",
-    "name": "Mother's Day",
+    "name": "Mother’s Day",
     "type": "observance",
     "rule": "easter -21",
     "_weekday": "Sun"
@@ -49,7 +40,7 @@
     "start": "2020-04-11T23:00:00.000Z",
     "end": "2020-04-12T23:00:00.000Z",
     "name": "Easter Sunday",
-    "type": "public",
+    "type": "observance",
     "rule": "easter",
     "_weekday": "Sun"
   },
@@ -66,7 +57,7 @@
     "date": "2020-05-04 00:00:00",
     "start": "2020-05-03T23:00:00.000Z",
     "end": "2020-05-04T23:00:00.000Z",
-    "name": "May Day",
+    "name": "First Monday in May",
     "type": "public",
     "rule": "1st monday in May",
     "_weekday": "Mon"
@@ -84,7 +75,7 @@
     "date": "2020-06-21 00:00:00",
     "start": "2020-06-20T23:00:00.000Z",
     "end": "2020-06-21T23:00:00.000Z",
-    "name": "Father's Day",
+    "name": "Father’s Day",
     "type": "observance",
     "rule": "3rd sunday in June",
     "_weekday": "Sun"
@@ -102,7 +93,7 @@
     "date": "2020-10-26 00:00:00",
     "start": "2020-10-26T00:00:00.000Z",
     "end": "2020-10-27T00:00:00.000Z",
-    "name": "October Bank Holiday",
+    "name": "Last Monday in October",
     "type": "public",
     "rule": "1st Monday before 11-01",
     "_weekday": "Mon"
@@ -120,7 +111,7 @@
     "date": "2020-12-26 00:00:00",
     "start": "2020-12-26T00:00:00.000Z",
     "end": "2020-12-27T00:00:00.000Z",
-    "name": "St. Stephen's Day",
+    "name": "St. Stephen’s Day",
     "type": "public",
     "rule": "12-26",
     "_weekday": "Sat"
@@ -129,7 +120,7 @@
     "date": "2020-12-28 00:00:00",
     "start": "2020-12-28T00:00:00.000Z",
     "end": "2020-12-29T00:00:00.000Z",
-    "name": "St. Stephen's Day (substitute day)",
+    "name": "St. Stephen’s Day (substitute day)",
     "type": "bank",
     "substitute": true,
     "rule": "12-26 and if saturday then next monday if sunday then next monday",

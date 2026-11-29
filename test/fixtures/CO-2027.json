@@ -66,7 +66,7 @@
     "date": "2027-05-01 00:00:00",
     "start": "2027-05-01T05:00:00.000Z",
     "end": "2027-05-02T05:00:00.000Z",
-    "name": "Día del trabajador",
+    "name": "Día del Trabajador",
     "type": "public",
     "rule": "05-01",
     "_weekday": "Sat"
@@ -75,7 +75,7 @@
     "date": "2027-05-10 00:00:00",
     "start": "2027-05-10T05:00:00.000Z",
     "end": "2027-05-11T05:00:00.000Z",
-    "name": "La Asunción",
+    "name": "Ascensión del Señor",
     "type": "public",
     "rule": "easter 43",
     "_weekday": "Mon"
@@ -105,6 +105,15 @@
     "name": "San Pedro y San Pablo",
     "type": "public",
     "rule": "monday after 06-29",
+    "_weekday": "Mon"
+  },
+  {
+    "date": "2027-07-12 00:00:00",
+    "start": "2027-07-12T05:00:00.000Z",
+    "end": "2027-07-13T05:00:00.000Z",
+    "name": "La virgen de Chiquinquirá",
+    "type": "public",
+    "rule": "monday after 07-09 since 2026",
     "_weekday": "Mon"
   },
   {

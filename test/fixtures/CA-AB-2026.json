@@ -3,7 +3,7 @@
     "date": "2026-01-01 00:00:00",
     "start": "2026-01-01T07:00:00.000Z",
     "end": "2026-01-02T07:00:00.000Z",
-    "name": "New Year's Day",
+    "name": "New Year’s Day",
     "type": "public",
     "rule": "01-01",
     "_weekday": "Thu"
@@ -21,7 +21,7 @@
     "date": "2026-02-14 00:00:00",
     "start": "2026-02-14T07:00:00.000Z",
     "end": "2026-02-15T07:00:00.000Z",
-    "name": "Valentine's Day",
+    "name": "Valentine’s Day",
     "type": "observance",
     "rule": "02-14",
     "_weekday": "Sat"
@@ -54,15 +54,6 @@
     "_weekday": "Fri"
   },
   {
-    "date": "2026-04-05 00:00:00",
-    "start": "2026-04-05T06:00:00.000Z",
-    "end": "2026-04-06T06:00:00.000Z",
-    "name": "Easter Sunday",
-    "type": "public",
-    "rule": "easter",
-    "_weekday": "Sun"
-  },
-  {
     "date": "2026-04-06 00:00:00",
     "start": "2026-04-06T06:00:00.000Z",
     "end": "2026-04-07T06:00:00.000Z",
@@ -75,7 +66,7 @@
     "date": "2026-05-10 00:00:00",
     "start": "2026-05-10T06:00:00.000Z",
     "end": "2026-05-11T06:00:00.000Z",
-    "name": "Mother's Day",
+    "name": "Mother’s Day",
     "type": "observance",
     "rule": "2nd sunday after 05-01",
     "_weekday": "Sun"
@@ -93,7 +84,7 @@
     "date": "2026-06-21 00:00:00",
     "start": "2026-06-21T06:00:00.000Z",
     "end": "2026-06-22T06:00:00.000Z",
-    "name": "Father's Day",
+    "name": "Father’s Day",
     "type": "observance",
     "rule": "3rd sunday after 06-01",
     "_weekday": "Sun"
@@ -113,7 +104,7 @@
     "end": "2026-08-04T06:00:00.000Z",
     "name": "Heritage Day",
     "type": "optional",
-    "rule": "monday after 08-01",
+    "rule": "1st monday in August",
     "_weekday": "Mon"
   },
   {
@@ -124,15 +115,6 @@
     "type": "public",
     "rule": "1st monday in September",
     "_weekday": "Mon"
-  },
-  {
-    "date": "2026-09-30 00:00:00",
-    "start": "2026-09-30T06:00:00.000Z",
-    "end": "2026-10-01T06:00:00.000Z",
-    "name": "National Day for Truth and Reconciliation",
-    "type": "public",
-    "rule": "09-30 since 2021",
-    "_weekday": "Wed"
   },
   {
     "date": "2026-10-12 00:00:00",
@@ -154,8 +136,8 @@
   },
   {
     "date": "2026-11-11 00:00:00",
-    "start": "2026-11-11T07:00:00.000Z",
-    "end": "2026-11-12T07:00:00.000Z",
+    "start": "2026-11-11T06:00:00.000Z",
+    "end": "2026-11-12T06:00:00.000Z",
     "name": "Remembrance Day",
     "type": "public",
     "rule": "11-11",
@@ -163,20 +145,11 @@
   },
   {
     "date": "2026-12-25 00:00:00",
-    "start": "2026-12-25T07:00:00.000Z",
-    "end": "2026-12-26T07:00:00.000Z",
+    "start": "2026-12-25T06:00:00.000Z",
+    "end": "2026-12-26T06:00:00.000Z",
     "name": "Christmas Day",
     "type": "public",
     "rule": "12-25",
     "_weekday": "Fri"
-  },
-  {
-    "date": "2026-12-26 00:00:00",
-    "start": "2026-12-26T07:00:00.000Z",
-    "end": "2026-12-27T07:00:00.000Z",
-    "name": "Boxing Day",
-    "type": "public",
-    "rule": "12-26",
-    "_weekday": "Sat"
   }
 ]

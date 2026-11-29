@@ -3,7 +3,7 @@
     "date": "2024-01-01 00:00:00",
     "start": "2024-01-01T05:00:00.000Z",
     "end": "2024-01-02T05:00:00.000Z",
-    "name": "New Year's Day",
+    "name": "New Year’s Day",
     "type": "public",
     "rule": "01-01",
     "_weekday": "Mon"
@@ -21,7 +21,7 @@
     "date": "2024-02-14 00:00:00",
     "start": "2024-02-14T05:00:00.000Z",
     "end": "2024-02-15T05:00:00.000Z",
-    "name": "Valentine's Day",
+    "name": "Valentine’s Day",
     "type": "observance",
     "rule": "02-14",
     "_weekday": "Wed"
@@ -54,15 +54,6 @@
     "_weekday": "Fri"
   },
   {
-    "date": "2024-03-31 00:00:00",
-    "start": "2024-03-31T04:00:00.000Z",
-    "end": "2024-04-01T04:00:00.000Z",
-    "name": "Easter Sunday",
-    "type": "public",
-    "rule": "easter",
-    "_weekday": "Sun"
-  },
-  {
     "date": "2024-04-01 00:00:00",
     "start": "2024-04-01T04:00:00.000Z",
     "end": "2024-04-02T04:00:00.000Z",
@@ -75,7 +66,7 @@
     "date": "2024-05-12 00:00:00",
     "start": "2024-05-12T04:00:00.000Z",
     "end": "2024-05-13T04:00:00.000Z",
-    "name": "Mother's Day",
+    "name": "Mother’s Day",
     "type": "observance",
     "rule": "2nd sunday after 05-01",
     "_weekday": "Sun"
@@ -93,7 +84,7 @@
     "date": "2024-06-16 00:00:00",
     "start": "2024-06-16T04:00:00.000Z",
     "end": "2024-06-17T04:00:00.000Z",
-    "name": "Father's Day",
+    "name": "Father’s Day",
     "type": "observance",
     "rule": "3rd sunday after 06-01",
     "_weekday": "Sun"
@@ -112,8 +103,8 @@
     "start": "2024-08-05T04:00:00.000Z",
     "end": "2024-08-06T04:00:00.000Z",
     "name": "Civic Holiday",
-    "type": "public",
-    "rule": "monday after 08-01",
+    "type": "optional",
+    "rule": "1st monday in August",
     "_weekday": "Mon"
   },
   {
@@ -123,15 +114,6 @@
     "name": "Labour Day",
     "type": "public",
     "rule": "1st monday in September",
-    "_weekday": "Mon"
-  },
-  {
-    "date": "2024-09-30 00:00:00",
-    "start": "2024-09-30T04:00:00.000Z",
-    "end": "2024-10-01T04:00:00.000Z",
-    "name": "National Day for Truth and Reconciliation",
-    "type": "public",
-    "rule": "09-30 since 2021",
     "_weekday": "Mon"
   },
   {
@@ -157,7 +139,7 @@
     "start": "2024-11-11T05:00:00.000Z",
     "end": "2024-11-12T05:00:00.000Z",
     "name": "Remembrance Day",
-    "type": "public",
+    "type": "optional",
     "rule": "11-11",
     "_weekday": "Mon"
   },

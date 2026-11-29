@@ -57,7 +57,7 @@
     "date": "2026-05-01 00:00:00",
     "start": "2026-04-30T22:00:00.000Z",
     "end": "2026-05-01T22:00:00.000Z",
-    "name": "Día del trabajador",
+    "name": "Día del Trabajador",
     "type": "public",
     "rule": "05-01",
     "_weekday": "Fri"
@@ -90,16 +90,6 @@
     "_weekday": "Sun"
   },
   {
-    "date": "2026-06-01 00:00:00",
-    "start": "2026-05-31T22:00:00.000Z",
-    "end": "2026-06-01T22:00:00.000Z",
-    "name": "Día de Castilla-La Mancha",
-    "type": "public",
-    "substitute": true,
-    "rule": "substitutes 05-31 if Sunday then next Monday since 2020",
-    "_weekday": "Mon"
-  },
-  {
     "date": "2026-06-04 00:00:00",
     "start": "2026-06-03T22:00:00.000Z",
     "end": "2026-06-04T22:00:00.000Z",
@@ -107,16 +97,6 @@
     "type": "public",
     "rule": "easter 60",
     "_weekday": "Thu"
-  },
-  {
-    "date": "2026-07-25 00:00:00",
-    "start": "2026-07-24T22:00:00.000Z",
-    "end": "2026-07-25T22:00:00.000Z",
-    "name": "Santiago Apostol",
-    "type": "observance",
-    "note": "regional",
-    "rule": "07-25",
-    "_weekday": "Sat"
   },
   {
     "date": "2026-08-15 00:00:00",
@@ -150,7 +130,7 @@
     "start": "2026-11-01T23:00:00.000Z",
     "end": "2026-11-02T23:00:00.000Z",
     "name": "Todos los Santos (día sustituto)",
-    "type": "observance",
+    "type": "public",
     "substitute": true,
     "rule": "substitutes 11-01 if sunday then next monday",
     "_weekday": "Mon"
@@ -163,16 +143,6 @@
     "type": "public",
     "rule": "12-06",
     "_weekday": "Sun"
-  },
-  {
-    "date": "2026-12-07 00:00:00",
-    "start": "2026-12-06T23:00:00.000Z",
-    "end": "2026-12-07T23:00:00.000Z",
-    "name": "Día de la Constitución Española (día sustituto)",
-    "type": "observance",
-    "substitute": true,
-    "rule": "substitutes 12-06 if sunday then next monday",
-    "_weekday": "Mon"
   },
   {
     "date": "2026-12-08 00:00:00",

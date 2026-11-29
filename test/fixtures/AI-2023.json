@@ -3,7 +3,7 @@
     "date": "2023-01-01 00:00:00",
     "start": "2023-01-01T04:00:00.000Z",
     "end": "2023-01-02T04:00:00.000Z",
-    "name": "New Year's Day",
+    "name": "New Year’s Day",
     "type": "public",
     "rule": "01-01",
     "_weekday": "Sun"
@@ -90,24 +90,6 @@
     "_weekday": "Mon"
   },
   {
-    "date": "2023-08-03 00:00:00",
-    "start": "2023-08-03T04:00:00.000Z",
-    "end": "2023-08-04T04:00:00.000Z",
-    "name": "August Thursday",
-    "type": "public",
-    "rule": "1st thursday in August",
-    "_weekday": "Thu"
-  },
-  {
-    "date": "2023-08-04 00:00:00",
-    "start": "2023-08-04T04:00:00.000Z",
-    "end": "2023-08-05T04:00:00.000Z",
-    "name": "Constitution Day",
-    "type": "public",
-    "rule": "1st friday in August",
-    "_weekday": "Fri"
-  },
-  {
     "date": "2023-08-07 00:00:00",
     "start": "2023-08-07T04:00:00.000Z",
     "end": "2023-08-08T04:00:00.000Z",
@@ -115,6 +97,24 @@
     "type": "public",
     "rule": "1st monday in August",
     "_weekday": "Mon"
+  },
+  {
+    "date": "2023-08-10 00:00:00",
+    "start": "2023-08-10T04:00:00.000Z",
+    "end": "2023-08-11T04:00:00.000Z",
+    "name": "August Thursday",
+    "type": "public",
+    "rule": "thursday after 1st monday in August",
+    "_weekday": "Thu"
+  },
+  {
+    "date": "2023-08-11 00:00:00",
+    "start": "2023-08-11T04:00:00.000Z",
+    "end": "2023-08-12T04:00:00.000Z",
+    "name": "Constitution Day",
+    "type": "public",
+    "rule": "friday after 1st monday in August",
+    "_weekday": "Fri"
   },
   {
     "date": "2023-12-19 00:00:00",

@@ -76,7 +76,7 @@
     "date": "2023-05-01 00:00:00",
     "start": "2023-04-30T22:00:00.000Z",
     "end": "2023-05-01T22:00:00.000Z",
-    "name": "Día del trabajador",
+    "name": "Día del Trabajador",
     "type": "public",
     "rule": "05-01",
     "_weekday": "Mon"
@@ -100,15 +100,6 @@
     "_weekday": "Sun"
   },
   {
-    "date": "2023-05-29 00:00:00",
-    "start": "2023-05-28T22:00:00.000Z",
-    "end": "2023-05-29T22:00:00.000Z",
-    "name": "Lunes de Pentecostés",
-    "type": "public",
-    "rule": "easter 50",
-    "_weekday": "Mon"
-  },
-  {
     "date": "2023-06-24 00:00:00",
     "start": "2023-06-23T22:00:00.000Z",
     "end": "2023-06-24T22:00:00.000Z",
@@ -116,16 +107,6 @@
     "type": "public",
     "rule": "06-24",
     "_weekday": "Sat"
-  },
-  {
-    "date": "2023-07-25 00:00:00",
-    "start": "2023-07-24T22:00:00.000Z",
-    "end": "2023-07-25T22:00:00.000Z",
-    "name": "Santiago Apostol",
-    "type": "observance",
-    "note": "regional",
-    "rule": "07-25",
-    "_weekday": "Tue"
   },
   {
     "date": "2023-08-15 00:00:00",
@@ -143,15 +124,6 @@
     "name": "Dia de Cataluña",
     "type": "public",
     "rule": "09-11",
-    "_weekday": "Mon"
-  },
-  {
-    "date": "2023-09-25 00:00:00",
-    "start": "2023-09-24T22:00:00.000Z",
-    "end": "2023-09-25T22:00:00.000Z",
-    "name": "Mare de Déu de la Mercè",
-    "type": "public",
-    "rule": "09-24 if sunday then next monday",
     "_weekday": "Mon"
   },
   {
@@ -204,7 +176,7 @@
     "start": "2023-12-25T23:00:00.000Z",
     "end": "2023-12-26T23:00:00.000Z",
     "name": "San Esteban",
-    "type": "observance",
+    "type": "public",
     "rule": "12-26",
     "_weekday": "Tue"
   }

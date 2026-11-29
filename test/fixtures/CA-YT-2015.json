@@ -3,7 +3,7 @@
     "date": "2015-01-01 00:00:00",
     "start": "2015-01-01T08:00:00.000Z",
     "end": "2015-01-02T08:00:00.000Z",
-    "name": "New Year's Day",
+    "name": "New Year’s Day",
     "type": "public",
     "rule": "01-01",
     "_weekday": "Thu"
@@ -21,7 +21,7 @@
     "date": "2015-02-14 00:00:00",
     "start": "2015-02-14T08:00:00.000Z",
     "end": "2015-02-15T08:00:00.000Z",
-    "name": "Valentine's Day",
+    "name": "Valentine’s Day",
     "type": "observance",
     "rule": "02-14",
     "_weekday": "Sat"
@@ -45,15 +45,6 @@
     "_weekday": "Fri"
   },
   {
-    "date": "2015-04-05 00:00:00",
-    "start": "2015-04-05T07:00:00.000Z",
-    "end": "2015-04-06T07:00:00.000Z",
-    "name": "Easter Sunday",
-    "type": "public",
-    "rule": "easter",
-    "_weekday": "Sun"
-  },
-  {
     "date": "2015-04-06 00:00:00",
     "start": "2015-04-06T07:00:00.000Z",
     "end": "2015-04-07T07:00:00.000Z",
@@ -66,7 +57,7 @@
     "date": "2015-05-10 00:00:00",
     "start": "2015-05-10T07:00:00.000Z",
     "end": "2015-05-11T07:00:00.000Z",
-    "name": "Mother's Day",
+    "name": "Mother’s Day",
     "type": "observance",
     "rule": "2nd sunday after 05-01",
     "_weekday": "Sun"
@@ -84,7 +75,7 @@
     "date": "2015-06-21 00:00:00",
     "start": "2015-06-21T07:00:00.000Z",
     "end": "2015-06-22T07:00:00.000Z",
-    "name": "Father's Day",
+    "name": "Father’s Day",
     "type": "observance",
     "rule": "3rd sunday after 06-01",
     "_weekday": "Sun"
@@ -99,21 +90,12 @@
     "_weekday": "Wed"
   },
   {
-    "date": "2015-08-03 00:00:00",
-    "start": "2015-08-03T07:00:00.000Z",
-    "end": "2015-08-04T07:00:00.000Z",
-    "name": "Civic Holiday",
-    "type": "public",
-    "rule": "monday after 08-01",
-    "_weekday": "Mon"
-  },
-  {
     "date": "2015-08-17 00:00:00",
     "start": "2015-08-17T07:00:00.000Z",
     "end": "2015-08-18T07:00:00.000Z",
     "name": "Discovery Day",
     "type": "public",
-    "rule": "3rd monday after 08-01",
+    "rule": "3rd monday in August",
     "_weekday": "Mon"
   },
   {
@@ -160,14 +142,5 @@
     "type": "public",
     "rule": "12-25",
     "_weekday": "Fri"
-  },
-  {
-    "date": "2015-12-26 00:00:00",
-    "start": "2015-12-26T08:00:00.000Z",
-    "end": "2015-12-27T08:00:00.000Z",
-    "name": "Boxing Day",
-    "type": "public",
-    "rule": "12-26",
-    "_weekday": "Sat"
   }
 ]

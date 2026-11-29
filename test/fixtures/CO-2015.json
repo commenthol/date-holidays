@@ -66,7 +66,7 @@
     "date": "2015-05-01 00:00:00",
     "start": "2015-05-01T05:00:00.000Z",
     "end": "2015-05-02T05:00:00.000Z",
-    "name": "Día del trabajador",
+    "name": "Día del Trabajador",
     "type": "public",
     "rule": "05-01",
     "_weekday": "Fri"
@@ -75,7 +75,7 @@
     "date": "2015-05-18 00:00:00",
     "start": "2015-05-18T05:00:00.000Z",
     "end": "2015-05-19T05:00:00.000Z",
-    "name": "La Asunción",
+    "name": "Ascensión del Señor",
     "type": "public",
     "rule": "easter 43",
     "_weekday": "Mon"

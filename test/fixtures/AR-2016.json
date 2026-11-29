@@ -30,7 +30,7 @@
     "date": "2016-03-24 00:00:00",
     "start": "2016-03-24T03:00:00.000Z",
     "end": "2016-03-25T03:00:00.000Z",
-    "name": "Día de la Memoria por la Verdad y la Justicia",
+    "name": "Día Nacional de la Memoria por la Verdad y la Justicia",
     "type": "public",
     "rule": "03-24",
     "_weekday": "Thu"
@@ -40,18 +40,9 @@
     "start": "2016-03-24T03:00:00.000Z",
     "end": "2016-03-25T03:00:00.000Z",
     "name": "Jueves Santo",
-    "type": "public",
+    "type": "bank",
     "rule": "easter -3",
     "_weekday": "Thu"
-  },
-  {
-    "date": "2016-03-25 00:00:00",
-    "start": "2016-03-25T03:00:00.000Z",
-    "end": "2016-03-26T03:00:00.000Z",
-    "name": "Feriado Puente Turístico",
-    "type": "public",
-    "rule": "substitutes 03-24 if tuesday then previous monday if thursday then next friday",
-    "_weekday": "Fri"
   },
   {
     "date": "2016-03-25 00:00:00",
@@ -75,7 +66,7 @@
     "date": "2016-05-01 00:00:00",
     "start": "2016-05-01T03:00:00.000Z",
     "end": "2016-05-02T03:00:00.000Z",
-    "name": "Día del trabajador",
+    "name": "Día del Trabajador",
     "type": "public",
     "rule": "05-01",
     "_weekday": "Sun"
@@ -84,7 +75,7 @@
     "date": "2016-05-25 00:00:00",
     "start": "2016-05-25T03:00:00.000Z",
     "end": "2016-05-26T03:00:00.000Z",
-    "name": "Primer Gobierno Patrio",
+    "name": "Día de la Revolución de Mayo",
     "type": "public",
     "rule": "05-25",
     "_weekday": "Wed"
@@ -93,9 +84,18 @@
     "date": "2016-06-20 00:00:00",
     "start": "2016-06-20T03:00:00.000Z",
     "end": "2016-06-21T03:00:00.000Z",
-    "name": "Día de la Bandera",
+    "name": "Paso a la Inmortalidad del General D. Manuel Belgrano",
     "type": "public",
-    "rule": "06-20",
+    "rule": "06-20 #2",
+    "_weekday": "Mon"
+  },
+  {
+    "date": "2016-06-20 00:00:00",
+    "start": "2016-06-20T03:00:00.000Z",
+    "end": "2016-06-21T03:00:00.000Z",
+    "name": "Paso a la Inmortalidad del General Don Martín Miguel de Güemes",
+    "type": "public",
+    "rule": "06-17 if tuesday,wednesday then previous monday if thursday,friday then next monday",
     "_weekday": "Mon"
   },
   {
@@ -104,7 +104,7 @@
     "end": "2016-07-09T03:00:00.000Z",
     "name": "Feriado Puente Turístico",
     "type": "public",
-    "rule": "substitutes 07-09 if tuesday then previous monday if thursday then next friday if saturday then previous friday",
+    "rule": "2016-07-08",
     "_weekday": "Fri"
   },
   {
@@ -120,7 +120,7 @@
     "date": "2016-08-15 00:00:00",
     "start": "2016-08-15T03:00:00.000Z",
     "end": "2016-08-16T03:00:00.000Z",
-    "name": "Día del Libertador José de San Martín",
+    "name": "Paso a la Inmortalidad del General José de San Martín",
     "type": "public",
     "rule": "3rd monday in August",
     "_weekday": "Mon"
@@ -131,23 +131,23 @@
     "end": "2016-10-11T03:00:00.000Z",
     "name": "Día del Respeto a la Diversidad Cultural",
     "type": "public",
-    "rule": "10-12 if tuesday,wednesday then previous monday if thursday,friday,saturday,sunday then next monday",
+    "rule": "2nd monday in October",
     "_weekday": "Mon"
   },
   {
-    "date": "2016-11-20 00:00:00",
-    "start": "2016-11-20T03:00:00.000Z",
-    "end": "2016-11-21T03:00:00.000Z",
-    "name": "Día de la Soberanía nacional",
+    "date": "2016-11-28 00:00:00",
+    "start": "2016-11-28T03:00:00.000Z",
+    "end": "2016-11-29T03:00:00.000Z",
+    "name": "Día de la Soberanía Nacional",
     "type": "public",
-    "rule": "11-20 if tuesday,wednesday then previous monday if friday then next monday",
-    "_weekday": "Sun"
+    "rule": "4th monday in November",
+    "_weekday": "Mon"
   },
   {
     "date": "2016-12-08 00:00:00",
     "start": "2016-12-08T03:00:00.000Z",
     "end": "2016-12-09T03:00:00.000Z",
-    "name": "La inmaculada concepción",
+    "name": "Inmaculada Concepción de María",
     "type": "public",
     "rule": "12-08",
     "_weekday": "Thu"
@@ -158,7 +158,7 @@
     "end": "2016-12-10T03:00:00.000Z",
     "name": "Feriado Puente Turístico",
     "type": "public",
-    "rule": "substitutes 12-08 if tuesday then previous monday if thursday then next friday",
+    "rule": "2016-12-09",
     "_weekday": "Fri"
   },
   {

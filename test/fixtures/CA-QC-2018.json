@@ -3,7 +3,7 @@
     "date": "2018-01-01 00:00:00",
     "start": "2018-01-01T04:00:00.000Z",
     "end": "2018-01-02T04:00:00.000Z",
-    "name": "New Year's Day",
+    "name": "New Year’s Day",
     "type": "public",
     "rule": "01-01",
     "_weekday": "Mon"
@@ -21,7 +21,7 @@
     "date": "2018-02-14 00:00:00",
     "start": "2018-02-14T04:00:00.000Z",
     "end": "2018-02-15T04:00:00.000Z",
-    "name": "Valentine's Day",
+    "name": "Valentine’s Day",
     "type": "observance",
     "rule": "02-14",
     "_weekday": "Wed"
@@ -46,20 +46,11 @@
     "_weekday": "Fri"
   },
   {
-    "date": "2018-04-01 00:00:00",
-    "start": "2018-04-01T04:00:00.000Z",
-    "end": "2018-04-02T04:00:00.000Z",
-    "name": "Easter Sunday",
-    "type": "public",
-    "rule": "easter",
-    "_weekday": "Sun"
-  },
-  {
     "date": "2018-04-02 00:00:00",
     "start": "2018-04-02T04:00:00.000Z",
     "end": "2018-04-03T04:00:00.000Z",
     "name": "Easter Monday",
-    "type": "public",
+    "type": "optional",
     "note": "Either Good Friday or Easter Monday, at the employer’s option",
     "rule": "easter 1",
     "_weekday": "Mon"
@@ -68,7 +59,7 @@
     "date": "2018-05-13 00:00:00",
     "start": "2018-05-13T04:00:00.000Z",
     "end": "2018-05-14T04:00:00.000Z",
-    "name": "Mother's Day",
+    "name": "Mother’s Day",
     "type": "observance",
     "rule": "2nd sunday after 05-01",
     "_weekday": "Sun"
@@ -77,7 +68,7 @@
     "date": "2018-05-21 00:00:00",
     "start": "2018-05-21T04:00:00.000Z",
     "end": "2018-05-22T04:00:00.000Z",
-    "name": "National Patriots' Day",
+    "name": "National Patriots’ Day",
     "type": "public",
     "rule": "monday before 05-25",
     "_weekday": "Mon"
@@ -86,7 +77,7 @@
     "date": "2018-06-17 00:00:00",
     "start": "2018-06-17T04:00:00.000Z",
     "end": "2018-06-18T04:00:00.000Z",
-    "name": "Father's Day",
+    "name": "Father’s Day",
     "type": "observance",
     "rule": "3rd sunday after 06-01",
     "_weekday": "Sun"
@@ -137,15 +128,6 @@
     "_weekday": "Wed"
   },
   {
-    "date": "2018-11-11 00:00:00",
-    "start": "2018-11-11T04:00:00.000Z",
-    "end": "2018-11-12T04:00:00.000Z",
-    "name": "Remembrance Day",
-    "type": "public",
-    "rule": "11-11",
-    "_weekday": "Sun"
-  },
-  {
     "date": "2018-12-25 00:00:00",
     "start": "2018-12-25T04:00:00.000Z",
     "end": "2018-12-26T04:00:00.000Z",
@@ -153,14 +135,5 @@
     "type": "public",
     "rule": "12-25",
     "_weekday": "Tue"
-  },
-  {
-    "date": "2018-12-26 00:00:00",
-    "start": "2018-12-26T04:00:00.000Z",
-    "end": "2018-12-27T04:00:00.000Z",
-    "name": "Boxing Day",
-    "type": "public",
-    "rule": "12-26",
-    "_weekday": "Wed"
   }
 ]

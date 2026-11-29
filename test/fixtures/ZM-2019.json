@@ -3,7 +3,7 @@
     "date": "2019-01-01 00:00:00",
     "start": "2018-12-31T22:00:00.000Z",
     "end": "2019-01-01T22:00:00.000Z",
-    "name": "New Year's Day",
+    "name": "New Year’s Day",
     "type": "public",
     "rule": "01-01 and if sunday then next monday",
     "_weekday": "Tue"
@@ -66,7 +66,7 @@
     "date": "2019-07-01 00:00:00",
     "start": "2019-06-30T22:00:00.000Z",
     "end": "2019-07-01T22:00:00.000Z",
-    "name": "Heroes' Day",
+    "name": "Heroes’ Day",
     "type": "public",
     "rule": "1st monday in July",
     "_weekday": "Mon"
@@ -84,10 +84,19 @@
     "date": "2019-08-05 00:00:00",
     "start": "2019-08-04T22:00:00.000Z",
     "end": "2019-08-05T22:00:00.000Z",
-    "name": "Farmers' Day",
+    "name": "Farmers’ Day",
     "type": "public",
     "rule": "1st monday in August",
     "_weekday": "Mon"
+  },
+  {
+    "date": "2019-10-18 00:00:00",
+    "start": "2019-10-17T22:00:00.000Z",
+    "end": "2019-10-18T22:00:00.000Z",
+    "name": "National Day of Prayers",
+    "type": "public",
+    "rule": "10-18 and if sunday then next monday",
+    "_weekday": "Fri"
   },
   {
     "date": "2019-10-24 00:00:00",

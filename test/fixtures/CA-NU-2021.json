@@ -3,7 +3,7 @@
     "date": "2021-01-01 00:00:00",
     "start": "2021-01-01T05:00:00.000Z",
     "end": "2021-01-02T05:00:00.000Z",
-    "name": "New Year's Day",
+    "name": "New Year’s Day",
     "type": "public",
     "rule": "01-01",
     "_weekday": "Fri"
@@ -21,7 +21,7 @@
     "date": "2021-02-14 00:00:00",
     "start": "2021-02-14T05:00:00.000Z",
     "end": "2021-02-15T05:00:00.000Z",
-    "name": "Valentine's Day",
+    "name": "Valentine’s Day",
     "type": "observance",
     "rule": "02-14",
     "_weekday": "Sun"
@@ -45,19 +45,10 @@
     "_weekday": "Fri"
   },
   {
-    "date": "2021-04-04 00:00:00",
-    "start": "2021-04-04T04:00:00.000Z",
-    "end": "2021-04-05T04:00:00.000Z",
-    "name": "Easter Sunday",
-    "type": "public",
-    "rule": "easter",
-    "_weekday": "Sun"
-  },
-  {
     "date": "2021-05-09 00:00:00",
     "start": "2021-05-09T04:00:00.000Z",
     "end": "2021-05-10T04:00:00.000Z",
-    "name": "Mother's Day",
+    "name": "Mother’s Day",
     "type": "observance",
     "rule": "2nd sunday after 05-01",
     "_weekday": "Sun"
@@ -75,7 +66,7 @@
     "date": "2021-06-20 00:00:00",
     "start": "2021-06-20T04:00:00.000Z",
     "end": "2021-06-21T04:00:00.000Z",
-    "name": "Father's Day",
+    "name": "Father’s Day",
     "type": "observance",
     "rule": "3rd sunday after 06-01",
     "_weekday": "Sun"
@@ -104,7 +95,7 @@
     "end": "2021-08-03T04:00:00.000Z",
     "name": "Civic Holiday",
     "type": "public",
-    "rule": "monday after 08-01",
+    "rule": "1st monday in August",
     "_weekday": "Mon"
   },
   {
@@ -115,15 +106,6 @@
     "type": "public",
     "rule": "1st monday in September",
     "_weekday": "Mon"
-  },
-  {
-    "date": "2021-09-30 00:00:00",
-    "start": "2021-09-30T04:00:00.000Z",
-    "end": "2021-10-01T04:00:00.000Z",
-    "name": "National Day for Truth and Reconciliation",
-    "type": "public",
-    "rule": "09-30 since 2021",
-    "_weekday": "Thu"
   },
   {
     "date": "2021-10-11 00:00:00",
@@ -160,14 +142,5 @@
     "type": "public",
     "rule": "12-25",
     "_weekday": "Sat"
-  },
-  {
-    "date": "2021-12-26 00:00:00",
-    "start": "2021-12-26T05:00:00.000Z",
-    "end": "2021-12-27T05:00:00.000Z",
-    "name": "Boxing Day",
-    "type": "public",
-    "rule": "12-26",
-    "_weekday": "Sun"
   }
 ]

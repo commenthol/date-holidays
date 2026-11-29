@@ -10,7 +10,7 @@ names:
   # fix day names
   01-01:
     name:
-      en: New Year's Day
+      en: New Year’s Day
       am: እንቁጣጣሽ
       ar: عيد رأس السنة
       az: Yeni il
@@ -19,24 +19,25 @@ names:
       bs: Novogodisnji dan
       ca: Any nou
       cz: Nový rok
-      da: Nytår
+      da: Nytårsdag
       de: Neujahr
       el: Πρωτοχρονιά
       es: Año Nuevo
       et: uusaasta
-      fi: Uudenvuodenpäivä
+      fi: uudenvuodenpäivä
       fil: Araw ng Bagong Taon
       fo: Nýggjársdagur
       # fr: Jour de l'An
       fr: Nouvel An
       ge: ახალი წელი
       hr: Nova godina
-      hu: Újév
+      hu: újév
       hy: Ամանոր
       id: Hari tahun baru
       it: Capodanno
       is: Nýársdagur
       jp: 元日
+      kk: Жаңа жыл
       kl: ukiortaaq
       ko: 신정
       lb: Neijoerschdag
@@ -53,10 +54,10 @@ names:
       pt: Ano Novo
       ro: Anul nou
       ru: Новый год
-      sl: Novo leto
+      sl: novo leto
       sq: Viti i Ri
       sr: Нова година
-      sv: Nyårsdagen
+      sv: nyårsdagen
       sw: Mwaka mpya
       th: วันขึ้นปีใหม่
       ti: ሓዲሽ ዓመት
@@ -75,13 +76,13 @@ names:
       es: Día de los Reyes Magos
       # es: Epifanía del Señor
       et: kolmekuningapäev
-      fi: Loppiainen
-      fr: l'Épiphanie
+      fi: loppiainen
+      fr: l’Épiphanie
       el: Θεοφάνεια
-      hr: Bogojavljenje, Sveta tri kralja
-      hu: Vízkereszt
-      it: Befana
-      # it: Epifania
+      # @source https://narodne-novine.nn.hr/eli/sluzbeni/2019/110/2212
+      hr: Bogojavljenje ili Sveta tri kralja
+      hu: vízkereszt
+      it: Epifania
       is: Þrettándinn
       lb: Dräikinneksdag
       nl: Driekoningen
@@ -89,7 +90,7 @@ names:
       pl: Święto Trzech Króli
       pt: Epifania do Senhor
       sk: Zjavenie Pána
-      sv: Trettondedag jul
+      sv: trettondedag jul
       ti: ጥምቀት
       vi: Lễ Hiển Linh
   02-02:
@@ -102,29 +103,32 @@ names:
       vi: Lễ Đức Mẹ dâng Chúa Giêsu trong đền thánh
   02-14:
     name:
-      en: Valentine's Day
+      en: Valentine’s Day
       de: Valentinstag
       fr: Saint-Valentin
-      hu: Valentin nap
+      hu: Valentin-nap
       lb: Vältesdag
       nl: Valentijnsdag
       no: Valentinsdag
+      pl: Walentynki
       pt: Dia dos Namorados
       vi: Lễ tình nhân
   03-08:
     name:
-      en: International Women's Day
+      en: International Women’s Day
       az: Qadınlar günü
       be: Мiжнародны жаночы дзень
       bg: Ден на жената
       de: Internationaler Frauentag
       fr: Journée internationale des femmes
       ge: ქალთა საერთაშორისო დღე
-      hu: Nemzetközi nőnap
+      hu: nemzetközi nőnap
       hy: Կանանց տոն
+      kk: Халықаралық әйелдер күні
       lb: Internationale Fraendag
       nl: Internationale Vrouwendag
       no: Kvinnedagen
+      pl: Dzień Kobiet
       pt: Dia Internacional da Mulher
       ro: Ziua Internationala a Femeii
       ru: Международный женский день
@@ -133,6 +137,7 @@ names:
       vi: Quốc tế Phụ nữ
       zh: 国际妇女节
       ti: መዓልቲ ኣነስቲ
+      es: Día de la Mujer
   03-19:
     name:
       en: Saint Joseph
@@ -145,9 +150,9 @@ names:
       vi: Kính Thánh Giuse
   04-01:
     name:
-      en: April Fools' Day
+      en: April Fools’ Day
       de: 1. April
-      hu: Bolondok napja
+      hu: bolondok napja
       nl: 1 April
       no: Aprilsnarr
       sq: Dita e Gënjeshtrave
@@ -164,16 +169,16 @@ names:
       da: 1. maj
       de: Tag der Arbeit
       el: Εργατική Πρωτομαγιά
-      es: Día del trabajador
+      es: Día del Trabajador
       et: kevadpüha
-      fi: Vappu
+      fi: vappu
       fil: Araw ng mga Manggagawa
       fr: Fête du travail
       hr: Praznik rada
-      hu: A munka ünnepe
+      hu: a munka ünnepe
       hy: Աշխատանքի օր
       id: Hari Buruh Internasional
-      it: Festa del Lavoro
+      it: Festa del lavoro
       is: Hátíðisdagur Verkamanna
       lb: Éischte Mee
       lt: Tarptautinė darbo diena
@@ -189,10 +194,10 @@ names:
       pt: Dia do trabalhador
       ro: Ziua muncii
       sk: Sviatok práce
-      sl: Praznik dela
+      sl: praznik dela
       sq: Dita Ndërkombëtare e Punonjësve
       sr: Празник рада
-      sv: Första Maj
+      sv: första maj
       ti: የላብ አደሮች ቀን
       uk: День міжнародної солідарності трудящих
       vi: Quốc tế Lao động
@@ -209,7 +214,7 @@ names:
       es: Día de Europa
       et: Euroopa päev
       fi: Eurooppa-päivä
-      fr: Journée de l'Europe
+      fr: Journée de l’Europe
       ga: Lá na hEorpa
       hr: Dan Europe
       hu: Európa-nap
@@ -244,8 +249,7 @@ names:
       fr: Assomption
       el: Κοίμηση της Θεοτόκου
       hr: Velika Gospa
-      it: Ferragosto
-      # it: Assunzione di Maria Virgine
+      it: Assunzione di Maria
       lb: Léiffrawëschdag
       lt: Žolinė
       mg: Asompsiona
@@ -260,15 +264,15 @@ names:
       vi: Đức Mẹ Lên Trời
   11-01:
     name:
-      en: All Saints' Day
+      en: All Saints’ Day
       bs: Dita e të gjithë Shenjtorëve
       de: Allerheiligen
       es: Todos los Santos
-      fi: Pyhäinpäivä
+      fi: pyhäinpäivä
       fil: Undás; Todos los Santos; Araw ng mga Santo
       fr: Toussaint
       hr: Svi sveti
-      hu: Mindenszentek
+      hu: mindenszentek
       it: Ognissanti
       # it: Tutti i Santi
       lb: Allerhellegen
@@ -281,18 +285,19 @@ names:
       sk: Sviatok všetkých svätých
       sq: Të gjitha Saints
       sr: Сви Свети
-      sv: Alla Helgons dag
+      sv: alla helgons dag
       vi: Lễ Các Thánh
   11-02:
     name:
-      en: All Souls' Day
+      en: All Souls’ Day
       de: Allerseelen
       es: Día de los Difuntos
       et: hingedepäev
       fil: Araw ng mga Kaluluwa
       fr: Fête des morts
       hr: Dušni dan
-      hu: Halottak napja
+      hu: halottak napja
+      it: Commemorazione dei defunti
       lb: Allerséilen
       nl: Allerzielen
       pt: Dia de Finados
@@ -310,7 +315,7 @@ names:
     name:
       en: Saint Martin
       de: Sankt Martin (Faschingsbeginn)
-      hu: Márton nap
+      hu: Márton-nap
       nl: Sint-Maarten
       vi: Lễ thánh Martin
   12-06:
@@ -321,6 +326,7 @@ names:
       hu: Mikulás
       lb: Niklosdag
       nl: Sinterklaas
+      pl: Mikołajki
       vi: Thánh Saint Nicholas
   12-07:
     name:
@@ -344,16 +350,16 @@ names:
       bg: Бъдни вечер
       bs: Badnji dan
       cz: Štědrý den
-      da: Juleaften
+      da: Juleaftensdag
       de: Heiliger Abend
       es: Nochebuena
       et: jõululaupäev
       fo: Jólaaftan
-      fi: Jouluaatto
+      fi: jouluaatto
       fil: Bisperas ng Pasko
       fr: Veille de Noël
       hr: Badnji dan
-      hu: Szenteste
+      hu: szenteste
       is: Aðfangadagur
       kl: juulliaraq
       lb: Hellegowend
@@ -362,11 +368,12 @@ names:
       ms: Hari Sebelum Krismas
       nl: Kerstavond
       no: Julaften
+      pl: Wigilia Bożego Narodzenia
       pt: Noite de Natal
       sk: Štedrý deň
       sq: Nata e Krishtlindjes
       sr: Бадњи дан
-      sv: Julafton
+      sv: julafton
       vi: Đêm Giáng Sinh
   12-25:
     name:
@@ -385,17 +392,17 @@ names:
       el: Χριστούγεννα
       es: Navidad
       et: esimene jõulupüha
-      fi: Joulupäivä
+      fi: joulupäivä
       fil: Araw ng Pasko
       fo: Fyrsti jóladagur
       fr: Noël
       hr: Božić
-      hu: Karácsony
+      hu: karácsony
       hy: Սուրբ Ծնունդ
       id: Hari Raya Natal
-      it: Natale
+      it: Natale di Gesù
       is: Jóladagur
-      jp: ノエル
+      jp: クリスマス
       kl: juullerujussuaq
       ko: 기독탄신일
       lb: Chrëschtdag
@@ -406,17 +413,17 @@ names:
       ms: Hari Krismas
       mt: Il-Milied
       nl: Kerstmis
-      no: Første Juledag
+      no: Første juledag
       pap: Dia Pasco di Nascimento
-      pl: Pierwszy dzień Bożego Narodzenia
+      pl: pierwszy dzień Bożego Narodzenia
       pt: Natal
       ro: Crăciunul
       ru: Рождество Христово
       sk: Prvý sviatok vianočný
-      sl: Božič
+      sl: božič
       sq: Krishtlindja
       sr: Католички Божић
-      sv: Juldagen
+      sv: juldagen
       sw: Krismasi
       ti: ልደት
       uk: Різдво Христове
@@ -434,12 +441,13 @@ names:
       el: Δεύτερη μέρα των Χριστουγέννων
       es: San Esteban
       et: teine jõulupüha
-      fi: 2. joulupäivä
+      fi: tapaninpäivä
       fo: Fyrsti gerandisdagur eftir jóladag
       fr: Lendemain de Noël
       # fr: Saint Etienne
-      hr: Svetog Stjepana
-      hu: Karácsony másnapja
+      # @source https://narodne-novine.nn.hr/eli/sluzbeni/2019/110/2212
+      hr: Sveti Stjepan
+      hu: karácsony másnapja
       it: Santo Stefano
       is: Annar í jólum
       kl: juullip aappaa
@@ -449,14 +457,14 @@ names:
       nl: Tweede kerstdag
       no: Andre juledag
       pap: Di dos Dia Pasco di Nascimento
-      pl: Drugi dzień Bożego Narodzenia
+      pl: drugi dzień Bożego Narodzenia
       ro: A doua zi de Crăciun
       sk: Druhý sviatok vianočný
-      sv: Annandag jul
+      sv: annandag jul
       vi: Ngày tặng quà
   12-31:
     name:
-      en: New Year's Eve
+      en: New Year’s Eve
       da: Nytårsaften
       de: Silvester
       es: Fin del Año
@@ -474,8 +482,9 @@ names:
       lv: Vecgada vakars
       nl: Oudejaarsavond
       no: Nyttårsaften
+      pl: Sylwester
       pt: Véspera de Ano Novo
-      sv: Nyårsafton
+      sv: nyårsafton
       th: วันสิ้นปี
       vi: Đêm giao thừa
 
@@ -498,8 +507,9 @@ names:
       de: Faschingsdienstag
       # de: Fastnacht
       hr: Pokladni utorak
-      hu: Húshagyó kedd
+      hu: húshagyó kedd
       nl: Vastenavond
+      pl: Ostatki
       pt: Carnaval
       vi: Thứ ba mập béo
   easter -46: # Ash Wednesday
@@ -508,12 +518,13 @@ names:
       de: Aschermittwoch
       es: Miercoles de Ceniza
       fr: Mercredi des Cendres
-      hu: Hamvazószerda
+      hu: hamvazószerda
       it: Ceneri
       is: Öskudagur
       lb: Äschermëttwoch
       nl: Aswoensdag
       no: Askeonsdag
+      pl: Środa Popielcowa
       pt: Quarta-feira de Cinzas
       sw: Jumatano ya Majivu
       vi: Thứ tư Lễ Tro
@@ -522,12 +533,13 @@ names:
       en: Palm Sunday
       de: Palmsonntag
       es: Domingo de Ramos
-      hu: Virágvasárnap
+      hu: virágvasárnap
       it: Domenica delle Palme
       is: Pálmasunnudagur
       lb: Pällemsonndeg
       nl: Palmzondag
       no: Palmesøndag
+      pl: Niedziela Palmowa
       vi: Chúa nhật Lễ Lá
   easter -3: # Maundy Thursday
     name:
@@ -545,7 +557,8 @@ names:
       lb: Gréngen Donneschdeg
       nl: Witte Donderdag
       no: Skjærtorsdag
-      sv: Skärtorsdagen
+      pl: Wielki Czwartek
+      sv: skärtorsdagen
       vi: Thứ năm Tuần Thánh
   easter -2: # Good Friday
     name:
@@ -557,15 +570,16 @@ names:
       da: Langfredag
       de: Karfreitag
       es: Viernes Santo
-      fi: Pitkäperjantai
+      fi: pitkäperjantai
       fil: Biyernes Santo
       fo: Langafríggjadagur
       fr: Vendredi saint
       el: Μεγάλη Παρασκευή
       et: suur reede
       ge: წითელი პარასკევი
+      hi: गुड फ्राइडे
       hr: Veliki petak
-      hu: Nagypéntek
+      hu: nagypéntek
       id: Wafat Yesus Kristus
       it: Venerdì santo
       is: Föstudagurinn langi
@@ -577,13 +591,15 @@ names:
       nl: Goede Vrijdag
       no: Langfredag
       pap: Diabierna Santo
+      pl: Wielki Piątek
       pt: Sexta-Feira Santa
       ro: Vinerea Mare
-      sk: Veľkonočný piatok
+      sk: Veľký piatok
       sq: E Premtja e Madhe
       sr: Католички Велики петак
-      sv: Långfredagen
+      sv: långfredagen
       sw: Ijumaa Kuu
+      ta: புனித வெள்ளி
       vi: Thứ sáu Tuần Thánh
       zh: 耶穌受難節
   easter -1: # Holy Saturday
@@ -595,12 +611,13 @@ names:
       fil: Sabado de Gloria
       fr: Samedi saint
       ge: დიდი შაბათი
-      hu: Nagyszombat
-      it: Sabado santo
+      hu: nagyszombat
+      it: Sabato santo
       lb: Karsamschdeg
       nl: Dag voor Pasen
       no: Påskeaften
-      sv: Påskafton
+      pl: Wielka Sobota
+      sv: påskafton
       vi: Thứ bảy Tuần Thánh
       zh: 耶穌受難節翌日
   easter: # Easter
@@ -610,18 +627,18 @@ names:
       bg: Великден
       bs: Vaskrs
       cz: Velikonoční neděle
-      da: Påskesøndag
+      da: Påskedag
       de: Ostersonntag
       el: Πάσχα
       es: Pascua
       et: lihavõtted
-      fi: Pääsiäispäivä
+      fi: pääsiäispäivä
       fil: Pasko ng Pagkabuhay
       fo: Páskadagur
       fr: Pâques
       ge: აღდგომა
       hr: Uskrs
-      hu: Húsvétvasárnap
+      hu: húsvétvasárnap
       it: Domenica di Pasqua
       is: Páskadagur
       kl: poorskip-ullua
@@ -631,14 +648,14 @@ names:
       nl: Pasen
       no: Første påskedag
       pap: Dia Pasco di Resureccion
-      pl: Niedziela Wielkanocna
+      pl: pierwszy dzień Wielkiej Nocy
       pt: Páscoa
       ro: Paștele
       sk: Veľká noc
-      sl: Velika noč
+      sl: velikonočna nedelja
       sq: Pashkët Katolike
       sr: Католички Васкрс
-      sv: Påskdagen
+      sv: påskdagen
       sw: Pasaka
       vi: Lễ Phục Sinh
       zh: 复活节
@@ -652,12 +669,12 @@ names:
       de: Ostermontag
       el: Δευτέρα του Πάσχα
       es: Lunes de Pascua
-      fi: 2. pääsiäispäivä
+      fi: toinen pääsiäispäivä
       fo: Annar páskadagur
       fr: Lundi de Pâques
       ge: აღდგომის ორშაბათი
       hr: Uskršnji ponedjeljak
-      hu: Húsvéthétfő
+      hu: húsvéthétfő
       it: Lunedì dell’Angelo
       is: Annar í páskum
       kl: poorskip-aappaa
@@ -669,12 +686,12 @@ names:
       nl: Tweede paasdag
       no: Andre påskedag
       pap: Di dos Dia Pasco di Resureccion
-      pl: Drugi dzień Wielkanocy
-      ro: A doua zi de Pasti
+      pl: drugi dzień Wielkiej Nocy
+      ro: A doua zi de Paști
       sk: Veľkonočný pondelok
-      sl: Velikonočni ponedeljek
+      sl: velikonočni ponedeljek
       sr: Католички Васкрсни понедељак
-      sv: Annandag påsk
+      sv: annandag påsk
       sw: Jumatatu ya Pasaka
       vi: Thứ hai phục sinh
       zh: 復活節星期一
@@ -683,8 +700,8 @@ names:
       en: Ascension Day
       da: Kristi Himmelfartsdag
       de: Christi Himmelfahrt
-      es: La Asunción
-      fi: Helatorstai
+      es: Ascensión del Señor
+      fi: helatorstai
       fo: Kristi Himmalsferðardagur
       fr: Ascension
       id: Kenaikan Yesus Kristus
@@ -697,7 +714,7 @@ names:
       no: Kristi himmelfartsdag
       pap: Dia di Asuncion
       ro: Ziua Eroilor
-      sv: Kristi himmelfärds dag
+      sv: Kristi himmelsfärdsdag
       vi: Lễ Thăng Thiên
   easter 49: # Pentecost / Whit Sunday
     name:
@@ -707,10 +724,10 @@ names:
       el: Πεντηκοστή
       es: Pentecostés
       et: nelipühade 1. püha
-      fi: Helluntaipäivä
+      fi: helluntaipäivä
       fo: Hvítusunnudagur
       fr: Pentecôte
-      hu: Pünkösdvasárnap
+      hu: pünkösdvasárnap
       it: Pentecoste
       is: Hvítasunnudagur
       kl: piinsip ullua
@@ -718,10 +735,10 @@ names:
       nl: Pinksteren
       no: Første pinsedag
       mk: Духовден
-      pl: Zielone Świątki
+      pl: pierwszy dzień Zielonych Świątek
       ro: Rusaliile
-      sl: Binkošti
-      sv: Pingstdagen
+      sl: binkošti
+      sv: pingstdagen
       uk: Трійця
       vi: Lễ Chúa Thánh Thần Hiện Xuống
   easter 50: # Whit Monday
@@ -733,7 +750,7 @@ names:
       es: Lunes de Pentecostés
       fo: Annar hvítusunnudagur
       fr: Lundi de Pentecôte
-      hu: Pünkösdhétfő
+      hu: pünkösdhétfő
       is: Annar í hvítasunnu
       it: Lunedì di Pentecoste
       kl: piinsip aappaa
@@ -742,7 +759,7 @@ names:
       nl: Tweede pinksterdag
       no: Andre pinsedag
       ro: A doua zi de Rusalii
-      sv: Annandag pingst
+      sv: annandag pingst
   easter 60: # Corpus Christi
     name:
       en: Corpus Christi
@@ -752,7 +769,7 @@ names:
       it: Corpus Domini
       hr: Tijelovo
       nl: Sacramentsdag
-      pl: Dzień Bożego Ciała
+      pl: dzień Bożego Ciała
       pt: Corpo de Deus
       vi: Lễ Mình và Máu Thánh Chúa Kitô
   julian 01-01:
@@ -838,17 +855,17 @@ names:
       sq: Mevludi
   27 Rajab: # Laylat al-Mi'raj (Muhammad's Ascension to Heaven)
     name:
-      en: Laylat al-Mi'raj
+      en: Laylat al-Miʿraj
       ar: الإسراء والمعراج
       bs: Lejletul Mi'radž
-      id: Maulid Nabi Muhammad
+      id: Isra Mikraj Nabi Muhammad
       ms: Israk dan Mikraj
       nl: Hemelvaart Mohammed (Lailat-ul-Meraj)
       sq: Nata e Miraxhit
       tr: Miraç Gecesi
   15 Shaban: # Laylat al-Bara'at (Bara'at Night)
     name:
-      en: Laylat al-Bara'at
+      en: Laylat al-Baraʾat
       ar: ليلة البراءة
       bs: Lejletul berat
       nl: Nacht van de Lotsbezegeling (Lailat-ul-Baraat)
@@ -1005,6 +1022,17 @@ names:
       de: Buß- und Bettag
       en: Day of Prayer and Repentance
       nl: Dag van gebed en bekering
+  Carnival:
+    name:
+      en: Carnival
+      de: Karneval
+      es: Carnaval
+      fr: Carnaval
+      it: Carnevale
+      nl: Carnaval
+      no: Fastelavn
+      pt: Carnaval
+      sl: Pust
   Constitution Day:
     name:
       en: Constitution Day
@@ -1027,16 +1055,18 @@ names:
       vi: Ngày pháp luật
   Fathers Day:
     name:
-      en: Father's Day
+      en: Father’s Day
       et: isadepäev
       fi: Isänpäivä
       fr: Fête des Pères
       lt: Tėvo diena
       nl: Vaderdag
+      pl: Dzień Ojca
       pt: Dia dos Pais
       no: Farsdag
       sv: Fars dag
       vi: Ngày của cha
+      es: Día del Padre
   Independence Day:
     name:
       en: Independence Day
@@ -1047,9 +1077,9 @@ names:
       de: Unabhängigkeitstag
       es: Día de la Independencia
       et: iseseisvuspäev
-      fi: Itsenäisyyspäivä
+      fi: itsenäisyyspäivä
       fil: Araw ng Kalayaan
-      fr: Jour de l'Indépendance
+      fr: Jour de l’Indépendance
       hr: Dan neovisnosti
       hy: Անկախության օր
       id: Hari Ulang Tahun Kemerdekaan Republik Indonesia
@@ -1062,7 +1092,7 @@ names:
       ro: Ziua Independentei
       sq: Dita e Pavarësisë
       sr: Дан независности
-      sv: Självständighetsdagen
+      sv: självständighetsdagen
       sw: Siku ya uhuru
       ti: መዓልቲ ናጽነት
       uk: День Незалежності
@@ -1077,7 +1107,7 @@ names:
       vi: Ngày Thống nhất
   Mothers Day:
     name:
-      en: Mother's Day
+      en: Mother’s Day
       cz: Den matek
       da: Mors Dag
       de: Muttertag
@@ -1087,7 +1117,7 @@ names:
       fi: Äitienpäivä
       fr: Fête des Mères
       hr: Majčin dan
-      hu: Anyák napja
+      hu: anyák napja
       hy: Ցեղասպանության զոհերի հիշատակի օր
       is: Mæðradagurinn
       it: Festa della mamma
@@ -1107,7 +1137,7 @@ names:
       de: Nationalfeiertag
       es: Fiesta Nacional
       fr: Fête nationale
-      hu: Nemzeti ünnep
+      hu: nemzeti ünnep
       el: εθνική επέτειος
       lb: Nationalfeierdag
       nl: Nationale feestdag
@@ -1150,11 +1180,13 @@ names:
       fr: jour substitut
       hr: zamjena dan
       jp: 振替休日
+      ko: 대체공휴일
       lv: aizstājējs diena
       mk: заменет ден
       nl: substituut
       sq: ditë zëvendësuese
       sr: замена дан
       uk: замінити день
+      uz: koʻchirilgan kun
       vi: ngày thay thế
       zh: 更换日

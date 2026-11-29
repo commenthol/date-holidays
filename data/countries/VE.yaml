@@ -20,16 +20,14 @@ holidays:
       01-15:
         name:
           es: Día del Maestro
-          en: Teacher's Day
+          en: Teacher’s Day
         type: optional
         note: teachers only
       03-19:
         _name: 03-19
         type: observance
       easter -48:
-        name:
-          en: Carnival
-          es: Carnaval
+        _name: Carnival
       easter -47:
         _name: easter -47
       easter -6 P7D:

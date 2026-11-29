@@ -57,7 +57,7 @@
     "date": "2027-05-01 00:00:00",
     "start": "2027-04-30T23:00:00.000Z",
     "end": "2027-05-01T23:00:00.000Z",
-    "name": "Día del trabajador",
+    "name": "Día del Trabajador",
     "type": "public",
     "rule": "05-01",
     "_weekday": "Sat"
@@ -98,16 +98,6 @@
     "substitute": true,
     "rule": "substitutes 05-30 if Sunday then next Monday",
     "_weekday": "Mon"
-  },
-  {
-    "date": "2027-07-25 00:00:00",
-    "start": "2027-07-24T23:00:00.000Z",
-    "end": "2027-07-25T23:00:00.000Z",
-    "name": "Santiago Apostol",
-    "type": "observance",
-    "note": "regional",
-    "rule": "07-25",
-    "_weekday": "Sun"
   },
   {
     "date": "2027-08-15 00:00:00",

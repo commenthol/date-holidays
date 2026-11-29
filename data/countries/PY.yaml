@@ -21,7 +21,7 @@ holidays:
         enable:
           - "2017-02-27"
         name:
-          en: Heroes' Day
+          en: Heroes’ Day
           es: Dia de los héroes
       easter -3:
         _name: easter -3
@@ -29,7 +29,7 @@ holidays:
         _name: easter -2
       04-30:
         name:
-          en: Teacher's Day
+          en: Teacher’s Day
           es: Día del Maestro
         type: optional
         note: Affects educational institutions
@@ -72,3 +72,8 @@ holidays:
       12-31:
         _name: 12-31
         type: bank
+      # @source https://as.com/futbol/mundial/festivo-nacional-en-paraguay-tras-eliminar-a-alemania-f202606-n/
+      2026-06-30:
+        name:
+          en: Recognition of the historic victory of the Paraguayan national football team over Germany
+          es: Reconocimiento al histórico triunfo de la Selección Paraguaya de Fútbol frente a Alemania

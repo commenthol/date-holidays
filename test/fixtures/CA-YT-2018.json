@@ -3,7 +3,7 @@
     "date": "2018-01-01 00:00:00",
     "start": "2018-01-01T08:00:00.000Z",
     "end": "2018-01-02T08:00:00.000Z",
-    "name": "New Year's Day",
+    "name": "New Year’s Day",
     "type": "public",
     "rule": "01-01",
     "_weekday": "Mon"
@@ -21,7 +21,7 @@
     "date": "2018-02-14 00:00:00",
     "start": "2018-02-14T08:00:00.000Z",
     "end": "2018-02-15T08:00:00.000Z",
-    "name": "Valentine's Day",
+    "name": "Valentine’s Day",
     "type": "observance",
     "rule": "02-14",
     "_weekday": "Wed"
@@ -45,15 +45,6 @@
     "_weekday": "Fri"
   },
   {
-    "date": "2018-04-01 00:00:00",
-    "start": "2018-04-01T07:00:00.000Z",
-    "end": "2018-04-02T07:00:00.000Z",
-    "name": "Easter Sunday",
-    "type": "public",
-    "rule": "easter",
-    "_weekday": "Sun"
-  },
-  {
     "date": "2018-04-02 00:00:00",
     "start": "2018-04-02T07:00:00.000Z",
     "end": "2018-04-03T07:00:00.000Z",
@@ -66,7 +57,7 @@
     "date": "2018-05-13 00:00:00",
     "start": "2018-05-13T07:00:00.000Z",
     "end": "2018-05-14T07:00:00.000Z",
-    "name": "Mother's Day",
+    "name": "Mother’s Day",
     "type": "observance",
     "rule": "2nd sunday after 05-01",
     "_weekday": "Sun"
@@ -84,10 +75,19 @@
     "date": "2018-06-17 00:00:00",
     "start": "2018-06-17T07:00:00.000Z",
     "end": "2018-06-18T07:00:00.000Z",
-    "name": "Father's Day",
+    "name": "Father’s Day",
     "type": "observance",
     "rule": "3rd sunday after 06-01",
     "_weekday": "Sun"
+  },
+  {
+    "date": "2018-06-21 00:00:00",
+    "start": "2018-06-21T07:00:00.000Z",
+    "end": "2018-06-22T07:00:00.000Z",
+    "name": "National Indigenous Peoples Day",
+    "type": "public",
+    "rule": "06-21 since 2017",
+    "_weekday": "Thu"
   },
   {
     "date": "2018-07-01 00:00:00",
@@ -99,21 +99,12 @@
     "_weekday": "Sun"
   },
   {
-    "date": "2018-08-06 00:00:00",
-    "start": "2018-08-06T07:00:00.000Z",
-    "end": "2018-08-07T07:00:00.000Z",
-    "name": "Civic Holiday",
-    "type": "public",
-    "rule": "monday after 08-01",
-    "_weekday": "Mon"
-  },
-  {
     "date": "2018-08-20 00:00:00",
     "start": "2018-08-20T07:00:00.000Z",
     "end": "2018-08-21T07:00:00.000Z",
     "name": "Discovery Day",
     "type": "public",
-    "rule": "3rd monday after 08-01",
+    "rule": "3rd monday in August",
     "_weekday": "Mon"
   },
   {
@@ -160,14 +151,5 @@
     "type": "public",
     "rule": "12-25",
     "_weekday": "Tue"
-  },
-  {
-    "date": "2018-12-26 00:00:00",
-    "start": "2018-12-26T08:00:00.000Z",
-    "end": "2018-12-27T08:00:00.000Z",
-    "name": "Boxing Day",
-    "type": "public",
-    "rule": "12-26",
-    "_weekday": "Wed"
   }
 ]

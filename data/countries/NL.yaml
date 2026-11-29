@@ -21,6 +21,22 @@ holidays:
     days:
       01-01:
         _name: 01-01
+      # @attrib https://nl.wikipedia.org/wiki/Valentijnsdag
+      02-14:
+        _name: 02-14
+        type: observance
+      # @attrib https://nl.wikipedia.org/wiki/Internationale_Vrouwendag
+      03-08:
+        _name: 03-08
+        type: observance
+      # @attrib https://nl.wikipedia.org/wiki/Aswoensdag
+      easter -46:
+        _name: easter -46
+        type: observance
+      # @attrib https://nl.wikipedia.org/wiki/Witte_Donderdag
+      easter -3:
+        _name: easter -3
+        type: observance
       # @source https://www.rijksoverheid.nl/onderwerpen/arbeidsovereenkomst-en-cao/vraag-en-antwoord/goede-vrijdag-vrije-dag
       easter -2:
         _name: easter -2
@@ -34,7 +50,7 @@ holidays:
       04-27 if sunday then previous saturday since 2014:
         name:
           nl: Koningsdag
-          en: King's Day
+          en: King’s Day
           de: Königstag
           fr: Fête du Roi
           es: Día del Rey
@@ -44,7 +60,7 @@ holidays:
       04-30 if sunday then next monday since 1949 and prior to 1980:
         name:
           nl: Koninginnedag
-          en: Queen's Day
+          en: Queen’s Day
           de: Königinnentag
           fr: Fête de la Reine
           es: Día de la Reina
@@ -54,12 +70,16 @@ holidays:
       04-30 if sunday then previous saturday since 1980 and prior to 2014:
         name:
           nl: Koninginnedag
-          en: Queen's Day
+          en: Queen’s Day
           de: Königinnentag
           fr: Fête de la Reine
           es: Día de la Reina
           it: Giorno della Regina
           pt: Dia da Rainha
+      # @attrib https://nl.wikipedia.org/wiki/Dag_van_de_Arbeid
+      05-01:
+        _name: 05-01
+        type: observance
       # @attrib https://nl.wikipedia.org/wiki/Nationale_Dodenherdenking
       05-04:
         name:
@@ -69,6 +89,7 @@ holidays:
           fr: Journée nationale du Souvenir
           es: Día Nacional del Recuerdo
           it: Giorno della Memoria Nazionale
+          pt: Dia Nacional da Memória
         type: observance
       # @source https://www.rijksoverheid.nl/onderwerpen/arbeidsovereenkomst-en-cao/vraag-en-antwoord/bevrijdingsdag-5-mei-vrije-dag
       # @attrib https://nl.wikipedia.org/wiki/Bevrijdingsdag
@@ -80,6 +101,7 @@ holidays:
           fr: Jour de la Libération
           es: Día de la liberacion
           it: Giorno della Liberazione
+          pt: Dia da Libertação
         type: school
       # @attrib https://nl.wikipedia.org/wiki/Moederdag
       2nd sunday in May:
@@ -108,6 +130,38 @@ holidays:
       3rd sunday in June:
         _name: Fathers Day
         type: observance
+      # @attrib https://nl.wikipedia.org/wiki/Nederlandse_Veteranendag
+      06-29 since 2005 and prior to 2009:
+        name:
+          nl: Veteranendag
+          en: Veterans’ Day
+          de: Veteranentag
+          fr: Journée des anciens combattants
+          es: Día de los veteranos
+          it: Giornata dei veterani
+          pt: Dia dos Veteranos
+        type: observance
+      saturday before 07-01 since 2009:
+        name:
+          nl: Veteranendag
+          en: Veterans’ Day
+          de: Veteranentag
+          fr: Journée des anciens combattants
+          es: Día de los veteranos
+          it: Giornata dei veterani
+          pt: Dia dos Veteranos
+        type: observance
+      # @attrib https://nl.wikipedia.org/wiki/Ketikoti
+      07-01:
+        name:
+          nl: Ketikoti
+          en: Ketikoti – Abolition of slavery
+          de: Ketikoti – Abschaffung der Sklaverei
+          fr: Ketikoti – Abolition de l’esclavage
+          es: Ketikoti – Abolición de la esclavitud
+          it: Ketikoti – abolizione della schiavitù
+          pt: Ketikoti – Abolição da escravatura
+        type: observance
       # @attrib https://nl.wikipedia.org/wiki/Prinsessedag
       08-31 since 1885 and prior to 1891:
         name:
@@ -117,11 +171,12 @@ holidays:
           fr: Journée de la princesse
           es: Día de la princesa
           it: Giorno della principessa
+          pt: Dia da Princesa
       # @attrib https://nl.wikipedia.org/wiki/Koninginnedag
       08-31 since 1891 and prior to 1949:
         name:
           nl: Koninginnedag
-          en: Queen's Day
+          en: Queen’s Day
           de: Königinnentag
           fr: Fête de la Reine
           es: Día de la Reina
@@ -131,13 +186,35 @@ holidays:
       3rd tuesday in September:
         name:
           nl: Prinsjesdag
-          en: Prince's Day
+          en: Prince’s Day
           de: Prinzentag
           fr: Journée budgétaire
           es: Día del presupuesto
           it: Giornata del bilancio
           pt: Dia do Príncipe
-        note: Scholen in Den Haag geven meestal 1 dag vrij
+        type: observance
+      # @attrib https://nl.wikipedia.org/wiki/Dierendag
+      10-04:
+        _name: 10-04
+        type: observance
+      # @attrib https://nl.wikipedia.org/wiki/Halloween
+      10-31:
+        name:
+          nl: Halloween
+          en: Halloween
+          de: Halloween
+          fr: Halloween
+          es: Halloween
+          it: Halloween
+          pt: Halloween
+        type: observance
+      # @attrib https://nl.wikipedia.org/wiki/Allerheiligen
+      11-01:
+        _name: 11-01
+        type: observance
+      # @attrib https://nl.wikipedia.org/wiki/Allerzielen
+      11-02:
+        _name: 11-02
         type: observance
       11-11:
         _name: 11-11
@@ -146,11 +223,12 @@ holidays:
       12-05:
         name:
           nl: Sinterklaasavond
-          en: St Nicholas' Eve
+          en: St Nicholas’ Eve
           de: Nikolausabend
           fr: Soirée Saint-Nicolas
           es: Noche de Sinterklaas
           it: Serata di Sinterklaas
+          pt: Noite de Sinterklaas
         type: observance
       # @attrib https://nl.wikipedia.org/wiki/Koninkrijksdag
       12-15:
@@ -161,6 +239,18 @@ holidays:
           fr: Jour du Royaume
           es: Día del Reino
           it: Giorno del Regno
+          pt: Dia do Reino
+        type: observance
+      # @attrib https://nl.wikipedia.org/wiki/Naturalisatiedag
+      12-15 if sunday then next monday since 2008:
+        name:
+          nl: Naturalisatiedag
+          en: Naturalisation Day
+          de: Einbürgerungstag
+          fr: Journée de la naturalisation
+          es: Día de la naturalización
+          it: Giorno della naturalizzazione
+          pt: Dia da Naturalização
         type: observance
       12-25:
         _name: 12-25
@@ -169,3 +259,129 @@ holidays:
       12-31:
         _name: 12-31
         type: bank
+    states:
+      GR:
+        names:
+          nl: Groningen
+          en: Groningen
+          de: Groningen
+          fr: Groningue
+          es: Groninga
+          it: Groninga
+        regions:
+          GRN:
+            names:
+              nl: Groningen
+              en: Groningen
+              de: Groningen
+              fr: Groningue
+              es: Groninga
+              it: Groninga
+            days:
+              # @attrib https://nl.wikipedia.org/wiki/Gronings_Ontzet
+              08-28:
+                name:
+                  nl: Gronings Ontzet
+                  en: Relief of Groningen
+                  de: Groninger Entsatz
+                  fr: Levée de siège de Groningue
+                  es: Alivio del asedio de Groninga
+                  it: Assedio revocato di Groninga
+                type: observance
+      LI:
+        names:
+          nl: Limburg
+          en: Limburg
+          de: Limburg
+          fr: Limbourg
+          es: Limburgo
+          it: Limburgo
+        days:
+          # @attrib https://nl.wikipedia.org/wiki/Driekoningen
+          01-06:
+            _name: 01-06
+            type: observance
+          # @attrib https://nl.wikipedia.org/wiki/Carnaval
+          easter -49 P3D:
+            _name: Carnival
+            type: observance
+      NB:
+        names:
+          nl: Noord-Brabant
+          en: North Brabant
+          de: Nordbrabant
+          fr: Brabant-Septentrional
+          es: Brabante Septentrional
+          it: Brabante Settentrionale
+        days:
+          # @attrib https://nl.wikipedia.org/wiki/Driekoningen
+          01-06:
+            _name: 01-06
+            type: observance
+          # @attrib https://nl.wikipedia.org/wiki/Carnaval
+          easter -49 P3D:
+            _name: Carnival
+            type: observance
+      NH:
+        names:
+          nl: Noord-Holland
+          en: North Holland
+          de: Noord-Holland
+          fr: Hollande-Septentrionale
+          es: Holanda Septentrional
+          it: Olanda Settentrionale
+        regions:
+          ALK:
+            name: Alkmaar
+            days:
+              # @attrib https://nl.wikipedia.org/wiki/Alkmaars_Ontzet
+              10-08:
+                name:
+                  nl: Alkmaars Ontzet
+                  en: Relief of Alkmaar
+                  de: Alkmaarder Entsatz
+                  fr: Levée de siège d’Alkmaar
+                  es: Alivio del asedio de Alkmaar
+                  it: Assedio revocato di Alkmaar
+                type: observance
+      ZH:
+        names:
+          nl: Zuid-Holland
+          en: South Holland
+          de: Zuid-Holland
+          fr: Hollande-Méridionale
+          es: Holanda Meridional
+          it: Olanda Meridionale
+        regions:
+          BRL:
+            name: Brielle
+            days:
+              # @attrib https://nl.wikipedia.org/wiki/Inname_van_Den_Briel
+              04-01:
+                name:
+                  nl: Inname van Den Briel
+                  en: Capture of Brielle
+                  de: Einname van Den Briel
+                  fr: Prise de La Brielle
+                  es: Toma de Brielle
+                  it: Presa di Brielle
+                type: observance
+          LDN:
+            names:
+              nl: Leiden
+              en: Leiden
+              de: Leiden
+              fr: Leyde
+              es: Leiden
+              it: Leida
+            days:
+              # @attrib https://nl.wikipedia.org/wiki/Leids_Ontzet
+              10-03:
+                name:
+                  nl: Leids Ontzet
+                  en: Relief of Leiden
+                  de: Leidener Entsatz
+                  fr: Levée de siège de Leyde
+                  es: Alivio del asedio de Leiden
+                  it: Assedio revocato di Leida
+                type: observance

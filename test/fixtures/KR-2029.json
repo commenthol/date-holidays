@@ -1,0 +1,149 @@
+[
+  {
+    "date": "2029-01-01 00:00:00",
+    "start": "2028-12-31T15:00:00.000Z",
+    "end": "2029-01-01T15:00:00.000Z",
+    "name": "신정",
+    "type": "public",
+    "rule": "01-01",
+    "_weekday": "Mon"
+  },
+  {
+    "date": "2029-02-12 00:00:00",
+    "start": "2029-02-11T15:00:00.000Z",
+    "end": "2029-02-14T15:00:00.000Z",
+    "name": "설날",
+    "type": "public",
+    "rule": "1 day before korean 01-0-01 P3D",
+    "_weekday": "Mon"
+  },
+  {
+    "date": "2029-03-01 00:00:00",
+    "start": "2029-02-28T15:00:00.000Z",
+    "end": "2029-03-01T15:00:00.000Z",
+    "name": "3·1절",
+    "type": "public",
+    "rule": "03-01",
+    "_weekday": "Thu"
+  },
+  {
+    "date": "2029-05-01 00:00:00",
+    "start": "2029-04-30T15:00:00.000Z",
+    "end": "2029-05-01T15:00:00.000Z",
+    "name": "노동절",
+    "type": "public",
+    "rule": "05-01 since 2026",
+    "_weekday": "Tue"
+  },
+  {
+    "date": "2029-05-05 00:00:00",
+    "start": "2029-05-04T15:00:00.000Z",
+    "end": "2029-05-05T15:00:00.000Z",
+    "name": "어린이날",
+    "type": "public",
+    "rule": "05-05",
+    "_weekday": "Sat"
+  },
+  {
+    "date": "2029-05-07 00:00:00",
+    "start": "2029-05-06T15:00:00.000Z",
+    "end": "2029-05-07T15:00:00.000Z",
+    "name": "어린이날 (대체공휴일)",
+    "type": "public",
+    "substitute": true,
+    "rule": "substitutes 05-05 if Saturday,Sunday then next Monday",
+    "_weekday": "Mon"
+  },
+  {
+    "date": "2029-05-20 00:00:00",
+    "start": "2029-05-19T15:00:00.000Z",
+    "end": "2029-05-20T15:00:00.000Z",
+    "name": "석가탄신일",
+    "type": "public",
+    "rule": "korean 4-0-8",
+    "_weekday": "Sun"
+  },
+  {
+    "date": "2029-05-21 00:00:00",
+    "start": "2029-05-20T15:00:00.000Z",
+    "end": "2029-05-21T15:00:00.000Z",
+    "name": "석가탄신일 (대체공휴일)",
+    "type": "public",
+    "substitute": true,
+    "rule": "substitutes korean 4-0-8 if Saturday,Sunday then next Monday",
+    "_weekday": "Mon"
+  },
+  {
+    "date": "2029-06-06 00:00:00",
+    "start": "2029-06-05T15:00:00.000Z",
+    "end": "2029-06-06T15:00:00.000Z",
+    "name": "현충일",
+    "type": "public",
+    "rule": "06-06",
+    "_weekday": "Wed"
+  },
+  {
+    "date": "2029-07-17 00:00:00",
+    "start": "2029-07-16T15:00:00.000Z",
+    "end": "2029-07-17T15:00:00.000Z",
+    "name": "제헌절",
+    "type": "public",
+    "rule": "07-17 since 2026",
+    "_weekday": "Tue"
+  },
+  {
+    "date": "2029-08-15 00:00:00",
+    "start": "2029-08-14T15:00:00.000Z",
+    "end": "2029-08-15T15:00:00.000Z",
+    "name": "광복절",
+    "type": "public",
+    "rule": "08-15",
+    "_weekday": "Wed"
+  },
+  {
+    "date": "2029-09-21 00:00:00",
+    "start": "2029-09-20T15:00:00.000Z",
+    "end": "2029-09-23T15:00:00.000Z",
+    "name": "추석",
+    "type": "public",
+    "rule": "korean 8-0-14 P3D",
+    "_weekday": "Fri"
+  },
+  {
+    "date": "2029-09-24 00:00:00",
+    "start": "2029-09-23T15:00:00.000Z",
+    "end": "2029-09-24T15:00:00.000Z",
+    "name": "추석 (대체공휴일)",
+    "type": "public",
+    "substitute": true,
+    "rule": "substitutes 2029-09-23 if Sunday then next Monday",
+    "_weekday": "Mon"
+  },
+  {
+    "date": "2029-10-03 00:00:00",
+    "start": "2029-10-02T15:00:00.000Z",
+    "end": "2029-10-03T15:00:00.000Z",
+    "name": "개천절",
+    "type": "public",
+    "rule": "10-03",
+    "_weekday": "Wed"
+  },
+  {
+    "date": "2029-10-09 00:00:00",
+    "start": "2029-10-08T15:00:00.000Z",
+    "end": "2029-10-09T15:00:00.000Z",
+    "name": "한글날",
+    "type": "public",
+    "rule": "10-09",
+    "_weekday": "Tue"
+  },
+  {
+    "date": "2029-12-25 00:00:00",
+    "start": "2029-12-24T15:00:00.000Z",
+    "end": "2029-12-25T15:00:00.000Z",
+    "name": "기독탄신일",
+    "type": "public",
+    "rule": "12-25",
+    "_weekday": "Tue"
+  }
+]

@@ -25,16 +25,26 @@ holidays:
           it: Anniversario della istituzione dello Stato della Città del Vaticano
       03-19:
         _name: 03-19
+      easter -3:
+        _name: easter -3
+      easter -2:
+        _name: easter -2
+      easter -1:
+        _name: easter -1
+      easter:
+        _name: easter
       easter 1:
         _name: easter 1
+      easter 2:
+        name:
+          en: In Albis Tuesday
+          it: Martedì in Albis
       easter 39:
         _name: easter 39
-        active:
-          - to: 2009
+      easter 49:
+        _name: easter 49
       easter 60:
         _name: easter 60
-        active:
-          - to: 2009
       05-01:
         _name: 05-01
         name:
@@ -42,23 +52,38 @@ holidays:
           it: San Giuseppe lavoratore
       06-29:
         _name: 06-29
+      08-14:
+        name:
+          en: Summer holiday
+          it: Pausa estiva
       08-15:
         _name: 08-15
         name:
           it: Assunzione di Maria in Cielo
-      09-08:
+      08-16:
         name:
-          en: Nativity of Mary
-          it: Festa della natività della madonna
+          en: Summer holiday
+          it: Pausa estiva
       11-01:
         _name: 11-01
+      11-02:
+        # _name: 11-02 # TODO allow language specific overrides in parser
+        name:
+          it: Commemorazione dei fedeli defunti
+          en: All Souls’ Day
       12-08:
         _name: 12-08
       12-25:
         _name: 12-25
       12-26:
         _name: 12-26
-
+      12-27:
+        name:
+          en: St. John
+          it: San Giovanni
+      12-31:
+        _name: 12-31
+      # Pope John Paul II
       10-16:
         name:
           en: Anniversary of the election of Pope John Paul II
@@ -74,33 +99,33 @@ holidays:
         active:
           - from: 1978
             to: 2005
-
-      04-19:
+      # Pope Benedict XVI
+      04-19 since 2005 and prior to 2013:
         name:
           en: Anniversary of the election of Pope Benedict XVI
           it: Anniversario dell'Elezione del Santo Padre
-        active:
-          - from: 2005
-            to: 2013
-      "03-19#1":
+      03-19 since 2005 and prior to 2013:
         name:
           en: Saint Joseph - Name day of the Holy Father
           it: San Giuseppe - Onomastico del Santo Padre
         note: Name day of Pope Benedict XVI (Josef Ratzinger)
-        active:
-          - from: 2005
-            to: 2013
-
-      03-13:
+      # Pope Francis
+      03-13 since 2013 and prior to 2026:
         name:
           en: Anniversary of the election of Pope Francis
           it: Anniversario dell'Elezione del Santo Padre
-        active:
-          - from: 2013
-      04-23:
+      04-23 since 2013 and prior to 2026:
         name:
           en: Saint George - Name day of the Holy Father
           it: San Giorgio - Onomastico del Santo Padre
         note: Name day of Pope Francis (Jorge Mario Bergoglio)
-        active:
-          - from: 2013
+      # Pope Leo XIV
+      05-08 since 2026:
+        name:
+          en: Anniversary of the election of Pope Leo XIV
+          it: Anniversario dell'Elezione del Santo Padre
+      09-17 since 2025:
+        name:
+          en: Saint Robert Bellarmine - Name day of the Holy Father
+          it: San Roberto Bellarmino - Onomastico del Santo Padre
+        note: Name day of Pope Leo XIV (Robert Francis Prevost)

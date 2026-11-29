@@ -21,6 +21,10 @@ declare module 'date-holidays' {
        * default ['observance', 'optional', 'school', 'bank', 'public']
        */
       types?: HolidayType[];
+      /** Calendar plugins enabled for this instance; omitted enables all built-ins. */
+      plugins?: import('date-holidays-parser').CalendarPlugin<unknown>[];
+      /** Timezone conversion implementation; defaults to moment-timezone in Node and Temporal in browsers. */
+      timezoneAdapter?: import('caldate').TimezoneAdapter;
     }
 
     export interface ActiveRange {
@@ -65,7 +69,7 @@ declare module 'date-holidays' {
       type: HolidayType;
       /** the holiday rule - use for references */
       rule: string;
-      /** holiday is a substritute day */
+      /** holiday is a substitute day */
       substitute?: boolean;
     }
   }
@@ -102,8 +106,8 @@ declare module 'date-holidays' {
      */
     setHoliday(rule: string, opts: HolidaysTypes.HolidayOptions | string): boolean;
     /**
-     * get all holidays for `year` with names using prefered `language`
-     * @param [year] - if omitted current year is choosen
+     * get all holidays for `year` with names using preferred `language`
+     * @param [year] - if omitted current year is chosen
      * @param [language] - ISO 639-1 code for language
      * @returns of found holidays in given year sorted by Date:
      */

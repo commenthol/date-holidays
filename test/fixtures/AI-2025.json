@@ -3,7 +3,7 @@
     "date": "2025-01-01 00:00:00",
     "start": "2025-01-01T04:00:00.000Z",
     "end": "2025-01-02T04:00:00.000Z",
-    "name": "New Year's Day",
+    "name": "New Year’s Day",
     "type": "public",
     "rule": "01-01",
     "_weekday": "Wed"
@@ -90,15 +90,6 @@
     "_weekday": "Mon"
   },
   {
-    "date": "2025-08-01 00:00:00",
-    "start": "2025-08-01T04:00:00.000Z",
-    "end": "2025-08-02T04:00:00.000Z",
-    "name": "Constitution Day",
-    "type": "public",
-    "rule": "1st friday in August",
-    "_weekday": "Fri"
-  },
-  {
     "date": "2025-08-04 00:00:00",
     "start": "2025-08-04T04:00:00.000Z",
     "end": "2025-08-05T04:00:00.000Z",
@@ -113,8 +104,17 @@
     "end": "2025-08-08T04:00:00.000Z",
     "name": "August Thursday",
     "type": "public",
-    "rule": "1st thursday in August",
+    "rule": "thursday after 1st monday in August",
     "_weekday": "Thu"
+  },
+  {
+    "date": "2025-08-08 00:00:00",
+    "start": "2025-08-08T04:00:00.000Z",
+    "end": "2025-08-09T04:00:00.000Z",
+    "name": "Constitution Day",
+    "type": "public",
+    "rule": "friday after 1st monday in August",
+    "_weekday": "Fri"
   },
   {
     "date": "2025-12-19 00:00:00",

@@ -60,10 +60,14 @@ holidays:
           - "2022-05-02"
           - "2023-04-21"
           - "2024-04-09"
+          - "2025-03-30"
+          - "2026-03-20"
         enable:
           - "2022-05-03"
           - "2023-04-22"
           - "2024-04-10"
+          - "2025-03-31"
+          - "2026-03-21"
       10 Dhu al-Hijjah:
         _name: 10 Dhu al-Hijjah
         name:
@@ -74,11 +78,13 @@ holidays:
         disable:
           - "2022-07-09"
           - "2023-06-28"
-          - "2024-06-29"
+          - "2024-06-16"
+          - "2025-06-06"
         enable:
           - "2022-07-10"
           - "2023-06-29"
           - "2024-06-17"
+          - "2025-06-07"
       # @attrib https://en.wikipedia.org/wiki/Vesak
       # date if sunday then next monday
       "2001-05-07":
@@ -137,6 +143,14 @@ holidays:
         _name: Vesak
       # https://www.mom.gov.sg/employment-practices/public-holidays
       "2024-05-22":
+        _name: Vesak
+      # https://www.mom.gov.sg/employment-practices/public-holidays#Year-2025
+      "2025-05-12":
+        _name: Vesak
+      "2026-05-31":
+        _name: Vesak
+      "2026-06-01":
+        substitute: true
         _name: Vesak
       # Deepavali
       # date if sunday then next monday
@@ -201,7 +215,10 @@ holidays:
         _name: Deepavali
       "2025-10-20":
         _name: Deepavali
+      "2026-11-08":
+        _name: Deepavali
       "2026-11-09":
+        substitute: true
         _name: Deepavali
       "2027-10-28":
         _name: Deepavali

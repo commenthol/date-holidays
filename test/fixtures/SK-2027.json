@@ -21,7 +21,7 @@
     "date": "2027-03-26 00:00:00",
     "start": "2027-03-25T23:00:00.000Z",
     "end": "2027-03-26T23:00:00.000Z",
-    "name": "Veľkonočný piatok",
+    "name": "Veľký piatok",
     "type": "public",
     "rule": "easter -2",
     "_weekday": "Fri"
@@ -58,15 +58,15 @@
     "start": "2027-05-07T22:00:00.000Z",
     "end": "2027-05-08T22:00:00.000Z",
     "name": "Deň víťazstva nad fašizmom",
-    "type": "public",
-    "rule": "05-08",
+    "type": "observance",
+    "rule": "05-08 since 2026",
     "_weekday": "Sat"
   },
   {
     "date": "2027-05-09 00:00:00",
     "start": "2027-05-08T22:00:00.000Z",
     "end": "2027-05-09T22:00:00.000Z",
-    "name": "Mother's Day",
+    "name": "Mother’s Day",
     "type": "observance",
     "rule": "2nd sunday in May",
     "_weekday": "Sun"
@@ -94,8 +94,8 @@
     "start": "2027-08-31T22:00:00.000Z",
     "end": "2027-09-01T22:00:00.000Z",
     "name": "Deň Ústavy",
-    "type": "public",
-    "rule": "09-01",
+    "type": "observance",
+    "rule": "09-01 since 2024",
     "_weekday": "Wed"
   },
   {
@@ -103,8 +103,8 @@
     "start": "2027-09-14T22:00:00.000Z",
     "end": "2027-09-15T22:00:00.000Z",
     "name": "Sviatok Panny Márie Sedembolestnej",
-    "type": "public",
-    "rule": "09-15",
+    "type": "observance",
+    "rule": "09-15 since 2026",
     "_weekday": "Wed"
   },
   {
@@ -121,8 +121,8 @@
     "start": "2027-11-16T23:00:00.000Z",
     "end": "2027-11-17T23:00:00.000Z",
     "name": "Deň boja za slobodu a demokraciu",
-    "type": "public",
-    "rule": "11-17",
+    "type": "observance",
+    "rule": "11-17 since 2025",
     "_weekday": "Wed"
   },
   {

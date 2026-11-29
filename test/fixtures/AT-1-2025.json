@@ -31,7 +31,7 @@
     "start": "2025-04-19T22:00:00.000Z",
     "end": "2025-04-20T22:00:00.000Z",
     "name": "Ostersonntag",
-    "type": "public",
+    "type": "observance",
     "rule": "easter",
     "_weekday": "Sun"
   },
@@ -76,7 +76,7 @@
     "start": "2025-06-07T22:00:00.000Z",
     "end": "2025-06-08T22:00:00.000Z",
     "name": "Pfingstsonntag",
-    "type": "public",
+    "type": "observance",
     "rule": "easter 49",
     "_weekday": "Sun"
   },
@@ -130,7 +130,7 @@
     "start": "2025-11-10T23:00:00.000Z",
     "end": "2025-11-11T23:00:00.000Z",
     "name": "Martinstag",
-    "type": "public",
+    "type": "observance",
     "rule": "11-11",
     "_weekday": "Tue"
   },
