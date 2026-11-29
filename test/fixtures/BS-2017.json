@@ -99,13 +99,13 @@
     "_weekday": "Mon"
   },
   {
-    "date": "2017-10-12 00:00:00",
-    "start": "2017-10-12T04:00:00.000Z",
-    "end": "2017-10-13T04:00:00.000Z",
+    "date": "2017-10-09 00:00:00",
+    "start": "2017-10-09T04:00:00.000Z",
+    "end": "2017-10-10T04:00:00.000Z",
     "name": "National Heroes’ Day",
     "type": "public",
-    "rule": "10-12 and if saturday,sunday then next monday",
-    "_weekday": "Thu"
+    "rule": "2nd monday in October since 2013",
+    "_weekday": "Mon"
   },
   {
     "date": "2017-12-25 00:00:00",
