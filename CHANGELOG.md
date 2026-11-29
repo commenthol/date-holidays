@@ -1,5 +1,25 @@
 # Changelog
 
+## [3.40.0](https://github.com/commenthol/date-holidays/compare/3.39.2...3.40.0) (2026-11-29)
+
+- fix(BS): National Heroes' Day on the second Monday in October [0bd181d3](https://github.com/commenthol/date-holidays/commit/0bd181d30529be89719b5b592f7c628939e58da3)
+- fix(AI): August Thursday and Constitution Day after August Monday [a30e661c](https://github.com/commenthol/date-holidays/commit/a30e661c6e9d23d3131c48e8c0d4446590afa1d3)
+- fix(ZW): Defence Forces Day on the Tuesday after Heroes' Day [bebd6ae4](https://github.com/commenthol/date-holidays/commit/bebd6ae4d3b46c14272bae706629d06a28f4e63c)
+- fix(TZ): move Zanzibar Revolution Day to January 12 [cfe4ba1d](https://github.com/commenthol/date-holidays/commit/cfe4ba1d34d2b53195a12ee0391e1e6a400819d5)
+- fix(ID): Isra Mikraj name, Easter Sunday since 2024, Islamic dates per SKB 2026 and 2027 [e8f6ce6f](https://github.com/commenthol/date-holidays/commit/e8f6ce6f2a9650e83b9a844b44687085b36bbd46)
+- fix(TW): substitute days, Children's Day and the 2025 holidays act [09df87fd](https://github.com/commenthol/date-holidays/commit/09df87fd02892b90cf5817621b822e08ee360847)
+- fix(TR): holiday times and start years per Law No. 2429 [7d85bf21](https://github.com/commenthol/date-holidays/commit/7d85bf213c0f401014c456eac822d289fd4cf985)
+- fix(GB-SCT): add 2026 World Cup holiday [da59b907](https://github.com/commenthol/date-holidays/commit/da59b90723a74efeda4692e68bfbab5e3fb7e9b5)
+- feat(CN): add observance days, traditional festivals and solar terms [300a1c56](https://github.com/commenthol/date-holidays/commit/300a1c563d456a936620dedfb92037cd2898bba8)
+- fix(KR): add Labour Day as a public holiday from 2026 [6539fe08](https://github.com/commenthol/date-holidays/commit/6539fe08853aa774951a2bbc6b94a147a3d2230f)
+- fix(JP): mark December 29 and 30 as year-end holidays [50bee612](https://github.com/commenthol/date-holidays/commit/50bee6127218af8a04bf001f46e600ae3a447297)
+- fix(DO): move Constitution Day like the other Law 139-97 holidays [3b576772](https://github.com/commenthol/date-holidays/commit/3b5767720e05f7f085e8ab659dd5b40f3e069031)
+- fix(BD): Language Martyrs' Day, Victory Day and Christmas on their Gregorian dates [4ec209f7](https://github.com/commenthol/date-holidays/commit/4ec209f75e383d837b8ea8020bed062080c8f7bd)
+- fix(CN): update Spring Festival and Labour Day [1b788f87](https://github.com/commenthol/date-holidays/commit/1b788f87099c5bcafa839b75e14c03e0281cb833)
+- fix(SG,VC): correct disable dates so the moved holidays apply [fd4b4dd3](https://github.com/commenthol/date-holidays/commit/fd4b4dd38ab52bc267a26f21a86cd4f0817e677f)
+- feat(EC): add local holidays for Quito, Guayaquil and Cuenca [351b83f6](https://github.com/commenthol/date-holidays/commit/351b83f69c8540d849e7dc4dc0f48131c37e7270)
+- feat(EC): move holidays with the 2016 holiday law [81848433](https://github.com/commenthol/date-holidays/commit/81848433d117093a7f43fc2d3518aa97c67332d6)
+
 ## [3.39.2](https://github.com/commenthol/date-holidays/compare/3.39.1...3.39.2) (2026-11-14)
 
 - fix(KY,MX): Constitution Day on first Monday in July; Oct 1 transfer of power since 2024 [bab03d7b](https://github.com/commenthol/date-holidays/commit/bab03d7bdffc51cd90344003d3e9a596327efec1)
