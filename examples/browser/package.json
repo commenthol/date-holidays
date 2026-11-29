@@ -5,14 +5,12 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "hs -p 8080",
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "browserify -o index.js test.js"
+    "start": "http-server -p 8080",
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "commenthol <commenthol@gmail.com>",
   "license": "ISC",
   "devDependencies": {
-    "browserify": "^17.0.0",
-    "date-holidays-ical": "2.1.0"
+    "http-server": "*"
   }
 }
