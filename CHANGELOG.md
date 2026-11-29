@@ -1,5 +1,9 @@
 # Changelog
 
+## [4.0.0](https://github.com/commenthol/date-holidays/compare/3.40.0...4.0.0) (2026-11-29)
+
+- feat!: new parser using calendar plugins [1fd4775d](https://github.com/commenthol/date-holidays/commit/1fd4775d8fa2bc7211de9f63bc4a0cb40a9293e0)
+
 ## [3.40.0](https://github.com/commenthol/date-holidays/compare/3.39.2...3.40.0) (2026-11-29)
 
 - fix(BS): National Heroes' Day on the second Monday in October [0bd181d3](https://github.com/commenthol/date-holidays/commit/0bd181d30529be89719b5b592f7c628939e58da3)
