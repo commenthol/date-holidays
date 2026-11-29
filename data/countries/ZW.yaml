@@ -1,4 +1,5 @@
 holidays:
+  # @source https://web.archive.org/web/20261111132554/https://www.veritaszim.net/sites/veritas_d/files/GN%202016-244%20Public%20Holidays%202017.pdf
   ZW:
     names:
       sn: Nyika yeZimbabwe
@@ -41,7 +42,7 @@ holidays:
       2nd monday in August:
         name:
           en: Heroes’ Day
-      2nd tuesday in August:
+      tuesday after 2nd monday in August:
         name:
           en: Defence Forces Day
       12-22:
