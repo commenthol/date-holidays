@@ -104,7 +104,7 @@
     "end": "2020-10-13T04:00:00.000Z",
     "name": "National Heroes’ Day",
     "type": "public",
-    "rule": "10-12 and if saturday,sunday then next monday",
+    "rule": "2nd monday in October since 2013",
     "_weekday": "Mon"
   },
   {
