@@ -6,6 +6,12 @@
 [![Build Status](https://github.com/commenthol/date-holidays/actions/workflows/ci.yml/badge.svg)](https://github.com/commenthol/date-holidays/actions/workflows/ci.yml)
 [![listed on awesome-europe](https://img.shields.io/badge/listed%20on-awesome--europe-ffcc00?style=flat-square&logo=europeanunion&logoColor=ffcc00&labelColor=003399)](https://github.com/GeiserX/awesome-europe#readme)
 
+> **Note:** Version 4 uses [`Temporal`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal),
+> for browser bundles, which is supported by Chrome, Edge and Firefox but not yet by Safari.
+> For Safari, load a Temporal polyfill (e.g. [`temporal-polyfill`](https://www.npmjs.com/package/temporal-polyfill))
+> before the bundle.
+
+
 This module provides dates of holidays for various countries, states and regions
 by type while considering the applicable timezone.
 
@@ -882,12 +888,17 @@ Please take a look at `./webpack.config.js`. To further reduce size consider cus
 
 This project also runs in all modern browsers. See `./examples/browser`. The browser export uses the Temporal timezone adapter, so browsers must support `Temporal` or load a polyfill before the bundle.
 
+> **Note:** Version 4 uses [`Temporal`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal),
+> for browser bundles, which is supported by Chrome, Edge and Firefox but not yet by Safari.
+> For Safari, load a Temporal polyfill (e.g. [`temporal-polyfill`](https://www.npmjs.com/package/temporal-polyfill))
+> before the bundle.
+
 | Browser | Version |
 | ------- | :-----: |
-| Chrome  | >=45    |
-| Firefox | >=45    |
-| Safari  | >=10    |
-| Edge    | >=13    |
+| Chrome  | >=144   |
+| Firefox | >=139   |
+| Safari  | polyfill required |
+| Edge    | >=144   |
 
 Please do not forget to set the correct charset!
 
