@@ -1,5 +1,6 @@
 holidays:
   # @source http://www.ilo.org/dyn/travail/docs/2234/Public%20Holidays%20Ordinance%20-%201966%20Amendment.pdf
+  # @source https://web.archive.org/web/20250726035253/https://www.nps.go.tz/uploads/documents/sw-1751397436-THE%20PUBLIC%20HOLIDAYS%20ACT.pdf
   # @attrib https://en.wikipedia.org/wiki/Public_holidays_in_Tanzania
   TZ:
     names:
@@ -14,7 +15,7 @@ holidays:
     days:
       01-01:
         _name: 01-01
-      01-02:
+      01-12:
         name:
           en: Zanzibar Revolution Day
       easter -2:
@@ -46,7 +47,7 @@ holidays:
       12-25:
         _name: 12-25
       12-26:
-        _name: 12-25
+        _name: 12-26
       1 Shawwal P2D:
         _name: 1 Shawwal
       10 Dhu al-Hijjah:
