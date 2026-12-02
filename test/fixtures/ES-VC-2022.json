@@ -27,6 +27,15 @@
     "_weekday": "Sat"
   },
   {
+    "date": "2022-04-14 00:00:00",
+    "start": "2022-04-13T22:00:00.000Z",
+    "end": "2022-04-14T22:00:00.000Z",
+    "name": "Jueves Santo",
+    "type": "public",
+    "rule": "2022-04-14",
+    "_weekday": "Thu"
+  },
+  {
     "date": "2022-04-15 00:00:00",
     "start": "2022-04-14T22:00:00.000Z",
     "end": "2022-04-15T22:00:00.000Z",
@@ -99,6 +108,15 @@
     "_weekday": "Mon"
   },
   {
+    "date": "2022-10-09 00:00:00",
+    "start": "2022-10-08T22:00:00.000Z",
+    "end": "2022-10-09T22:00:00.000Z",
+    "name": "Día de la Comunitat Valenciana",
+    "type": "public",
+    "rule": "10-09",
+    "_weekday": "Sun"
+  },
+  {
     "date": "2022-10-12 00:00:00",
     "start": "2022-10-11T22:00:00.000Z",
     "end": "2022-10-12T22:00:00.000Z",
@@ -142,15 +160,5 @@
     "type": "public",
     "rule": "12-25",
     "_weekday": "Sun"
-  },
-  {
-    "date": "2022-12-26 00:00:00",
-    "start": "2022-12-25T23:00:00.000Z",
-    "end": "2022-12-26T23:00:00.000Z",
-    "name": "Navidad (día sustituto)",
-    "type": "public",
-    "substitute": true,
-    "rule": "substitutes 12-25 if sunday then next monday",
-    "_weekday": "Mon"
   }
 ]
