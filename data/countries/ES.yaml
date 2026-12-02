@@ -157,6 +157,8 @@ holidays:
         days:
           easter -3:
             _name: easter -3
+            disable:
+              - "2018-03-29"
           07-28:
             name: Día de las Instituciones de Cantabria
           09-15:
