@@ -1,5 +1,16 @@
 # Changelog
 
+## [4.0.1](https://github.com/commenthol/date-holidays/compare/4.0.0...4.0.1) (2026-12-05)
+
+- fix(SG): complete future holiday dates [7cbe3b09](https://github.com/commenthol/date-holidays/commit/7cbe3b0941a3620f1930202907d857075243260f)
+- fix(BY,BA): replace Latin letters inside Cyrillic holiday names [9697210c](https://github.com/commenthol/date-holidays/commit/9697210cbc2017854f8f5d11010268332c29d647)
+- fix(HU): include scheduled bridge rest days [8cbfd8ea](https://github.com/commenthol/date-holidays/commit/8cbfd8eaad8aaf0e3e6b03d7734ef19df42f28be)
+- fix(ES-CB): no Maundy Thursday in 2018 [a114cf21](https://github.com/commenthol/date-holidays/commit/a114cf2177b94a75d82ff73ba1e8fbed40fcb9a9)
+- fix(ES): match CB, MC and VC regional days to the BOE tables 2018-2027 [01c11135](https://github.com/commenthol/date-holidays/commit/01c11135550e4f27a6892f64f98cc95e28ca2818)
+- refactor(example/browser): use ESM [14623cf2](https://github.com/commenthol/date-holidays/commit/14623cf2900c85f630fe90028d25251efeb9fea4)
+- docs: Version 4 uses Temporal which may need polyfill [0696ed63](https://github.com/commenthol/date-holidays/commit/0696ed63246ca2facffa1eaa5851be94ebc822ed)
+- fix(KR): name Buddha’s Birthday 부처님오신날 from 2018 [1f03273b](https://github.com/commenthol/date-holidays/commit/1f03273b0b323cde03e5ab788ca4fa2094b77f35)
+
 ## [4.0.0](https://github.com/commenthol/date-holidays/compare/3.40.0...4.0.0) (2026-11-29)
 
 - feat!: new parser using calendar plugins [1fd4775d](https://github.com/commenthol/date-holidays/commit/1fd4775d8fa2bc7211de9f63bc4a0cb40a9293e0)
