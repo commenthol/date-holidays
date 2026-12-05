@@ -8,6 +8,7 @@ holidays:
   # @source https://www.boe.es/boe/dias/2023/10/27/pdfs/BOE-A-2023-22014.pdf (2024)
   # @source https://www.boe.es/boe/dias/2024/10/18/pdfs/BOE-A-2024-21316.pdf (2025)
   # @source https://www.boe.es/boe/dias/2025/10/28/pdfs/BOE-A-2025-21667.pdf (2026)
+  # @source https://www.boe.es/boe/dias/2026/10/13/pdfs/BOE-A-2026-21254.pdf (2027)
   # @source https://www.boe.es/buscar/doc.php?id=BOE-A-2021-17113
   # @source https://www.boe.es/buscar/act.php?id=BOE-A-1983-20906#art45
   # buscar: "la relación de fiestas laborales para el año 20xx"
@@ -156,16 +157,39 @@ holidays:
         days:
           easter -3:
             _name: easter -3
-          06-28:
+            disable:
+              - "2018-03-29"
+          07-28:
             name: Día de las Instituciones de Cantabria
           09-15:
             name: La Bien Aparecida
           substitutes 09-15 if Sunday then next Monday:
             name: La Bien Aparecida
+            disable:
+              - "2019-09-16"
+              - "2024-09-16"
           substitutes 12-06 if sunday then next monday:
             substitute: true
             name:
               es: Día de la Constitución Española
+            disable:
+              - "2020-12-07"
+          # Days chosen in years when other regional days fall on a Sunday
+          2019-04-22:
+            _name: easter 1
+          2020-04-13:
+            _name: easter 1
+          2024-04-01:
+            _name: easter 1
+          2019-07-25:
+            name:
+              es: Santiago Apóstol
+          2024-07-25:
+            name:
+              es: Santiago Apóstol
+          2019-12-09:
+            substitute: true
+            _name: 12-08
       CE:
         name: Ciudad de Ceuta
         days:
@@ -417,6 +441,8 @@ holidays:
         days:
           03-19:
             _name: 03-19
+            disable:
+              - "2022-03-19"
           easter -3:
             _name: easter -3
           substitutes 05-01 if Sunday then next Monday:
@@ -426,6 +452,23 @@ holidays:
             substitute: true
             name:
               es: Día de la Constitución Española
+          06-09:
+            name:
+              es: Día de la Región de Murcia
+            disable:
+              - "2019-06-09"
+            enable:
+              - "2019-06-10"
+          # Days chosen in years when other regional days fall on a Sunday
+          2019-01-07:
+            substitute: true
+            _name: 01-06
+          2023-01-02:
+            substitute: true
+            _name: 01-01
+          2024-12-09:
+            substitute: true
+            _name: 12-08
       MD:
         name: Comunidad de Madrid
         days:
@@ -524,3 +567,16 @@ holidays:
             name:
               es: San Juan
               ca: Sant Joan
+            disable:
+              - "2027-06-24"
+          10-09:
+            name:
+              es: Día de la Comunitat Valenciana
+              ca: Dia de la Comunitat Valenciana
+          substitutes 12-25 if sunday then next monday:
+            substitute: true
+            _name: 12-25
+            disable:
+              - "2022-12-26"
+          2022-04-14:
+            _name: easter -3
