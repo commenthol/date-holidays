@@ -63,6 +63,25 @@
     "_weekday": "Tue"
   },
   {
+    "date": "2029-05-27 00:00:00",
+    "start": "2029-05-26T16:00:00.000Z",
+    "end": "2029-05-27T16:00:00.000Z",
+    "name": "Vesak Day",
+    "type": "public",
+    "rule": "chinese 4-0-15",
+    "_weekday": "Sun"
+  },
+  {
+    "date": "2029-05-28 00:00:00",
+    "start": "2029-05-27T16:00:00.000Z",
+    "end": "2029-05-28T16:00:00.000Z",
+    "name": "Vesak Day (substitute day)",
+    "type": "public",
+    "substitute": true,
+    "rule": "substitutes chinese 4-0-15 if sunday then next monday",
+    "_weekday": "Mon"
+  },
+  {
     "date": "2029-08-09 00:00:00",
     "start": "2029-08-08T16:00:00.000Z",
     "end": "2029-08-09T16:00:00.000Z",
