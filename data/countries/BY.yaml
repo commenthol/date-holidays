@@ -21,17 +21,17 @@ holidays:
       easter:
         _name: easter
         name:
-          be: Вялiкдзень каталiцкi
+          be: Вялікдзень каталіцкі
         type: observance
       orthodox:
         name:
           en: Orthodox Easter
-          be: Вялiкдзень праваслаўны
+          be: Вялікдзень праваслаўны
         type: observance
       orthodox +9:
         name:
           en: Commemoration Day
-          be: Радунiца
+          be: Радуніца
       03-08:
         _name: 03-08
       05-01:
@@ -39,7 +39,7 @@ holidays:
       05-09:
         name:
           en: Victory Day
-          be: Дзень Перамогi
+          be: Дзень Перамогі
       07-03:
         _name: Independence Day
         active:
@@ -51,7 +51,7 @@ holidays:
       12-25:
         _name: 12-25
         name:
-          be: Каляды каталiцкiя
+          be: Каляды каталіцкія
     # states:
     # BR:
     #   name: Brest

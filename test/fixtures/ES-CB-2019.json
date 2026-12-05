@@ -64,6 +64,15 @@
     "_weekday": "Sun"
   },
   {
+    "date": "2019-04-22 00:00:00",
+    "start": "2019-04-21T22:00:00.000Z",
+    "end": "2019-04-22T22:00:00.000Z",
+    "name": "Lunes de Pascua",
+    "type": "public",
+    "rule": "2019-04-22",
+    "_weekday": "Mon"
+  },
+  {
     "date": "2019-05-01 00:00:00",
     "start": "2019-04-30T22:00:00.000Z",
     "end": "2019-05-01T22:00:00.000Z",
@@ -91,13 +100,22 @@
     "_weekday": "Sun"
   },
   {
-    "date": "2019-06-28 00:00:00",
-    "start": "2019-06-27T22:00:00.000Z",
-    "end": "2019-06-28T22:00:00.000Z",
+    "date": "2019-07-25 00:00:00",
+    "start": "2019-07-24T22:00:00.000Z",
+    "end": "2019-07-25T22:00:00.000Z",
+    "name": "Santiago Apóstol",
+    "type": "public",
+    "rule": "2019-07-25",
+    "_weekday": "Thu"
+  },
+  {
+    "date": "2019-07-28 00:00:00",
+    "start": "2019-07-27T22:00:00.000Z",
+    "end": "2019-07-28T22:00:00.000Z",
     "name": "Día de las Instituciones de Cantabria",
     "type": "public",
-    "rule": "06-28",
-    "_weekday": "Fri"
+    "rule": "07-28",
+    "_weekday": "Sun"
   },
   {
     "date": "2019-08-15 00:00:00",
@@ -116,15 +134,6 @@
     "type": "public",
     "rule": "09-15",
     "_weekday": "Sun"
-  },
-  {
-    "date": "2019-09-16 00:00:00",
-    "start": "2019-09-15T22:00:00.000Z",
-    "end": "2019-09-16T22:00:00.000Z",
-    "name": "La Bien Aparecida",
-    "type": "public",
-    "rule": "substitutes 09-15 if Sunday then next Monday",
-    "_weekday": "Mon"
   },
   {
     "date": "2019-10-12 00:00:00",
@@ -161,6 +170,15 @@
     "type": "public",
     "rule": "12-08",
     "_weekday": "Sun"
+  },
+  {
+    "date": "2019-12-09 00:00:00",
+    "start": "2019-12-08T23:00:00.000Z",
+    "end": "2019-12-09T23:00:00.000Z",
+    "name": "La inmaculada concepción",
+    "type": "public",
+    "rule": "2019-12-09",
+    "_weekday": "Mon"
   },
   {
     "date": "2019-12-09 00:00:00",

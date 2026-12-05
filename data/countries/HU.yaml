@@ -100,6 +100,11 @@ holidays:
       12-24:
         _name: 12-24
         type: optional
+        active:
+          - to: "2024-01-01"
+      # @source https://njt.jog.gov.hu/jogszabaly/2026-72-00-00.1
+      12-24 since 2026:
+        _name: 12-24
       12-25:
         _name: 12-25
         type: public
@@ -159,3 +164,53 @@ holidays:
           hu: Téli szünet
           en: Winter school holiday
         type: school
+      # @source https://njt.jog.gov.hu/jogszabaly/2021-23-20-7Q
+      "2022-03-14":
+        _name: Bridge Day
+        name:
+          hu: Pihenőnap
+        type: bank
+      "2022-10-31":
+        _name: Bridge Day
+        name:
+          hu: Pihenőnap
+        type: bank
+      # @source https://njt.jog.gov.hu/jogszabaly/2023-15-20-8P
+      "2024-08-19":
+        _name: Bridge Day
+        name:
+          hu: Pihenőnap
+        type: bank
+      "2024-12-24":
+        _name: 12-24
+        type: bank
+      "2024-12-27":
+        _name: Bridge Day
+        name:
+          hu: Pihenőnap
+        type: bank
+      # @source https://njt.jog.gov.hu/jogszabaly/2024-11-20-2X
+      "2025-05-02":
+        _name: Bridge Day
+        name:
+          hu: Pihenőnap
+        type: bank
+      "2025-10-24":
+        _name: Bridge Day
+        name:
+          hu: Pihenőnap
+        type: bank
+      "2025-12-24":
+        _name: 12-24
+        type: bank
+      # @source https://njt.jog.gov.hu/jogszabaly/2025-10-20-2X
+      "2026-01-02":
+        _name: Bridge Day
+        name:
+          hu: Pihenőnap
+        type: bank
+      "2026-08-21":
+        _name: Bridge Day
+        name:
+          hu: Pihenőnap
+        type: bank

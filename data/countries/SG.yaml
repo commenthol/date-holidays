@@ -62,12 +62,23 @@ holidays:
           - "2024-04-09"
           - "2025-03-30"
           - "2026-03-20"
+          - "2027-03-09"
+          - "2028-02-26"
         enable:
           - "2022-05-03"
           - "2023-04-22"
           - "2024-04-10"
           - "2025-03-31"
           - "2026-03-21"
+          # @source https://www.mom.gov.sg/employment-practices/public-holidays#Year-2027
+          - "2027-03-10"
+          # Forecast; PublicHolidays.sg updates this when MOM releases the official dates.
+          # @source https://publicholidays.sg/
+          - "2028-02-27"
+      "2028-02-28":
+        substitute: true
+        name:
+          en: Hari Raya Puasa
       10 Dhu al-Hijjah:
         _name: 10 Dhu al-Hijjah
         name:
@@ -80,12 +91,17 @@ holidays:
           - "2023-06-28"
           - "2024-06-16"
           - "2025-06-06"
+          - "2027-05-16"
         enable:
           - "2022-07-10"
           - "2023-06-29"
           - "2024-06-17"
           - "2025-06-07"
+          # @source https://www.mom.gov.sg/employment-practices/public-holidays#Year-2027
+          - "2027-05-17"
       # @attrib https://en.wikipedia.org/wiki/Vesak
+      # @source https://www.mom.gov.sg/employment-practices/public-holidays#Year-2027
+      # @source https://publicholidays.sg/vesak-day/
       # date if sunday then next monday
       "2001-05-07":
         _name: Vesak
@@ -152,6 +168,15 @@ holidays:
       "2026-06-01":
         substitute: true
         _name: Vesak
+      chinese 4-0-15:
+        _name: Vesak
+        active:
+          - from: "2027-01-01"
+      substitutes chinese 4-0-15 if sunday then next monday:
+        substitute: true
+        _name: Vesak
+        active:
+          - from: "2027-01-01"
       # Deepavali
       # date if sunday then next monday
       "2000-10-26":
@@ -220,9 +245,13 @@ holidays:
       "2026-11-09":
         substitute: true
         _name: Deepavali
+      # @source https://www.mom.gov.sg/employment-practices/public-holidays#Year-2027
       "2027-10-28":
         _name: Deepavali
-      "2028-11-15":
+      # Forecast; PublicHolidays.sg and CalendarLabs agree on this date.
+      # @source https://publicholidays.sg/
+      # @source https://www.calendarlabs.com/holidays/singapore/2028
+      "2028-10-17":
         _name: Deepavali
       "2029-11-05":
         _name: Deepavali

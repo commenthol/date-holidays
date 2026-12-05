@@ -53,15 +53,21 @@ holidays:
           ko: 어린이날
         active:
           - from: "2014-01-01"
-      korean 4-0-8:
+      # Renamed from 석가탄신일 to 부처님오신날 on 2017-10-17, after that year’s holiday
+      # @source https://ko.wikisource.org/wiki/관공서의_공휴일에_관한_규정_(제28394호)
+      korean 4-0-8 prior to 2018:
         name:
           en: Buddha’s Birthday
           ko: 석가탄신일
+      korean 4-0-8 since 2018:
+        name:
+          en: Buddha’s Birthday
+          ko: 부처님오신날
       substitutes korean 4-0-8 if Saturday,Sunday then next Monday:
         substitute: true
         name:
           en: Buddha’s Birthday
-          ko: 석가탄신일
+          ko: 부처님오신날
         active:
           - from: "2023-01-01"
       06-06:
