@@ -41,7 +41,7 @@
     "end": "2015-05-25T15:00:00.000Z",
     "name": "석가탄신일",
     "type": "public",
-    "rule": "korean 4-0-8",
+    "rule": "korean 4-0-8 prior to 2018",
     "_weekday": "Mon"
   },
   {
