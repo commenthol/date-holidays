@@ -117,9 +117,43 @@ holidays:
         regions:
           W:
             name: Western Herzegovina
+            # 11-25 (Statehood Day) applies here too: the cantonal government declares it non-working every year.
+            # @source https://vladazzh.gov.ba/detaljno.aspx?id=33102
             days:
-              11-25: false
-              # This holiday is celebrated in all counties of the Federation of Bosnia and Herzegovina except in the County of Western Herzegovina
+              # @source https://uip-zzh.com/files/zakoni/rad/9-04.pdf
+              # The cantonal Holidays Act (Narodne novine ŽZH 9/04, art. 2) makes the following days non-working.
+              01-06:
+                _name: 01-06
+                type: public
+              easter 1:
+                _name: easter 1
+                type: public
+              05-30:
+                name:
+                  hr: Dan svehrvatske državnosti
+                  en: All-Croatian Statehood Day
+              easter 60:
+                _name: easter 60
+                type: public
+              08-15:
+                _name: 08-15
+                type: public
+              11-01:
+                _name: 11-01
+                type: public
+              11-02:
+                _name: 11-02
+                type: public
+              11-18:
+                name:
+                  hr: Dan utemeljenja Hrvatske zajednice Herceg-Bosne i Dan Županije Zapadnohercegovačke
+                  en: Herceg-Bosna Foundation Day and Day of the Western Herzegovina Canton
+              12-25:
+                _name: 12-25
+                type: public
+              12-26:
+                _name: 12-26
+                type: public
       BRC:
         name: Brčko District
         days:
