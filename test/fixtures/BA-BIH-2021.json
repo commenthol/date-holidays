@@ -22,7 +22,8 @@
     "start": "2021-01-05T23:00:00.000Z",
     "end": "2021-01-06T23:00:00.000Z",
     "name": "Bogojavljenje ili Sveta tri kralja",
-    "type": "public",
+    "type": "optional",
+    "note": "Catholic believers",
     "rule": "01-06",
     "_weekday": "Wed"
   },
@@ -31,7 +32,8 @@
     "start": "2021-01-06T23:00:00.000Z",
     "end": "2021-01-07T23:00:00.000Z",
     "name": "Pravoslavni Božić",
-    "type": "public",
+    "type": "optional",
+    "note": "Orthodox believers",
     "rule": "julian 12-25",
     "_weekday": "Thu"
   },
@@ -40,7 +42,8 @@
     "start": "2021-01-13T23:00:00.000Z",
     "end": "2021-01-14T23:00:00.000Z",
     "name": "Pravoslavni novogodišnji dan",
-    "type": "public",
+    "type": "optional",
+    "note": "Orthodox believers",
     "rule": "julian 01-01",
     "_weekday": "Thu"
   },
@@ -58,7 +61,8 @@
     "start": "2021-04-03T22:00:00.000Z",
     "end": "2021-04-04T22:00:00.000Z",
     "name": "Vaskrs",
-    "type": "public",
+    "type": "optional",
+    "note": "Catholic believers",
     "rule": "easter",
     "_weekday": "Sun"
   },
@@ -67,7 +71,8 @@
     "start": "2021-04-04T22:00:00.000Z",
     "end": "2021-04-05T22:00:00.000Z",
     "name": "Uskrsni ponedjeljak",
-    "type": "public",
+    "type": "optional",
+    "note": "Catholic believers",
     "rule": "easter 1",
     "_weekday": "Mon"
   },
@@ -94,7 +99,8 @@
     "start": "2021-05-01T22:00:00.000Z",
     "end": "2021-05-02T22:00:00.000Z",
     "name": "Pravoslavni Vaskrs",
-    "type": "public",
+    "type": "optional",
+    "note": "Orthodox believers",
     "rule": "orthodox",
     "_weekday": "Sun"
   },
@@ -113,7 +119,8 @@
     "start": "2021-05-12T16:00:00.000Z",
     "end": "2021-05-15T16:00:00.000Z",
     "name": "Ramazanski bajram",
-    "type": "public",
+    "type": "optional",
+    "note": "Muslim believers",
     "rule": "1 Shawwal P3D",
     "_weekday": "Thu"
   },
@@ -122,7 +129,8 @@
     "start": "2021-06-02T22:00:00.000Z",
     "end": "2021-06-03T22:00:00.000Z",
     "name": "Tijelovo",
-    "type": "public",
+    "type": "optional",
+    "note": "Catholic believers",
     "rule": "easter 60",
     "_weekday": "Thu"
   },
@@ -131,7 +139,8 @@
     "start": "2021-07-19T16:00:00.000Z",
     "end": "2021-07-23T16:00:00.000Z",
     "name": "Kurbanski bajram",
-    "type": "public",
+    "type": "optional",
+    "note": "Muslim believers",
     "rule": "10 Dhu al-Hijjah P4D",
     "_weekday": "Tue"
   },
@@ -140,7 +149,8 @@
     "start": "2021-08-08T16:00:00.000Z",
     "end": "2021-08-09T16:00:00.000Z",
     "name": "Nova hidžretska godina",
-    "type": "public",
+    "type": "optional",
+    "note": "Muslim believers",
     "rule": "1 Muharram",
     "_weekday": "Mon"
   },
@@ -149,7 +159,8 @@
     "start": "2021-08-14T22:00:00.000Z",
     "end": "2021-08-15T22:00:00.000Z",
     "name": "Velika Gospa",
-    "type": "public",
+    "type": "optional",
+    "note": "Catholic believers",
     "rule": "08-15",
     "_weekday": "Sun"
   },
@@ -158,8 +169,8 @@
     "start": "2021-08-27T22:00:00.000Z",
     "end": "2021-08-28T22:00:00.000Z",
     "name": "Velika Gospa",
-    "type": "public",
-    "note": "orthodox",
+    "type": "optional",
+    "note": "Orthodox believers",
     "rule": "julian 08-15",
     "_weekday": "Sat"
   },
@@ -168,7 +179,8 @@
     "start": "2021-10-17T16:00:00.000Z",
     "end": "2021-10-18T16:00:00.000Z",
     "name": "Mevlud",
-    "type": "public",
+    "type": "optional",
+    "note": "Muslim believers",
     "rule": "12 Rabi al-awwal",
     "_weekday": "Mon"
   },
@@ -177,7 +189,8 @@
     "start": "2021-10-31T23:00:00.000Z",
     "end": "2021-11-01T23:00:00.000Z",
     "name": "Dita e të gjithë Shenjtorëve",
-    "type": "public",
+    "type": "optional",
+    "note": "Catholic believers",
     "rule": "11-01",
     "_weekday": "Mon"
   },
@@ -186,7 +199,8 @@
     "start": "2021-11-01T23:00:00.000Z",
     "end": "2021-11-02T23:00:00.000Z",
     "name": "Dušni dan",
-    "type": "public",
+    "type": "optional",
+    "note": "Catholic believers",
     "rule": "11-02",
     "_weekday": "Tue"
   },
@@ -204,7 +218,8 @@
     "start": "2021-12-24T23:00:00.000Z",
     "end": "2021-12-25T23:00:00.000Z",
     "name": "Božić",
-    "type": "public",
+    "type": "optional",
+    "note": "Catholic believers",
     "rule": "12-25",
     "_weekday": "Sat"
   },
@@ -213,7 +228,8 @@
     "start": "2021-12-25T23:00:00.000Z",
     "end": "2021-12-26T23:00:00.000Z",
     "name": "Sveti Stjepan",
-    "type": "public",
+    "type": "optional",
+    "note": "Catholic believers",
     "rule": "12-26",
     "_weekday": "Sun"
   }

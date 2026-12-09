@@ -1,4 +1,7 @@
-# @source http://www.mhrr.gov.ba/PDF/LjudskaPrava/The%20Fourt%20Report%20of%20BH%20on%20implementation%20of%20the%20ESCR.pdf
+# @source https://fbihvlada.gov.ba/bs/fmrsp-postujmo-prava-radnika-na-odsustvo-za-vjerske-praznike
+# @source https://www.paragraf.ba/propisi/republika-srpska/zakon-o-praznicima-republike-srpske.html
+# @source https://www.paragraf.ba/propisi/brcko/zakon-o-praznicima-brcko-distrikta-bosne-i-hercegovine.html
+# @source https://www.paragraf.ba/propisi/brcko/zakon-o-radu-brcko-distrikta-bosne-i-hercegovine.html
 # @attrib https://en.wikipedia.org/wiki/Public_holidays_in_Bosnia_and_Herzegovina
 holidays:
   BA:
@@ -31,47 +34,76 @@ holidays:
           en: 2nd day of the Labour Day
           bs: Drugi dan Dana rada
         substitute: true
-      # Catholic
-      # note: public holiday in counties and municipalities in which Croats are majority
+      # Religious leave follows the employee's faith. Local cantonal or municipal
+      # public-holiday laws are not represented at country level, so these are optional.
       01-06:
         _name: 01-06
+        type: optional
+        note: Catholic believers
       easter:
         _name: easter
+        type: optional
+        note: Catholic believers
       easter 1:
         _name: easter 1
+        type: optional
+        note: Catholic believers
       easter 60:
         _name: easter 60
+        type: optional
+        note: Catholic believers
       08-15:
         _name: 08-15
+        type: optional
+        note: Catholic believers
       11-01:
         _name: 11-01
+        type: optional
+        note: Catholic believers
       11-02:
         _name: 11-02
+        type: optional
+        note: Catholic believers
       12-25:
         _name: 12-25
+        type: optional
+        note: Catholic believers
       12-26:
         _name: 12-26
-      # Orthodox
-      # public holiday in municipalities in which Serbs are majority
+        type: optional
+        note: Catholic believers
       julian 01-01:
         _name: julian 01-01
+        type: optional
+        note: Orthodox believers
       orthodox:
         _name: orthodox
+        type: optional
+        note: Orthodox believers
       julian 08-15:
         _name: 08-15
-        note: orthodox
+        type: optional
+        note: Orthodox believers
       julian 12-25:
         _name: julian 12-25
-      # Muslim
-      # note: public holiday in counties and municipalities in which Bosniaks are majority
+        type: optional
+        note: Orthodox believers
       1 Muharram:
         _name: 1 Muharram
+        type: optional
+        note: Muslim believers
       12 Rabi al-awwal:
         _name: 12 Rabi al-awwal
+        type: optional
+        note: Muslim believers
       10 Dhu al-Hijjah P4D:
         _name: 10 Dhu al-Hijjah
+        type: optional
+        note: Muslim believers
       1 Shawwal P3D:
         _name: 1 Shawwal
+        type: optional
+        note: Muslim believers
     states:
       BIH:
         name: Federation of Bosnia and Herzegovina
@@ -85,9 +117,43 @@ holidays:
         regions:
           W:
             name: Western Herzegovina
+            # 11-25 (Statehood Day) applies here too: the cantonal government declares it non-working every year.
+            # @source https://vladazzh.gov.ba/detaljno.aspx?id=33102
             days:
-              11-25: false
-              # This holiday is celebrated in all counties of the Federation of Bosnia and Herzegovina except in the County of Western Herzegovina
+              # @source https://uip-zzh.com/files/zakoni/rad/9-04.pdf
+              # The cantonal Holidays Act (Narodne novine ŽZH 9/04, art. 2) makes the following days non-working.
+              01-06:
+                _name: 01-06
+                type: public
+              easter 1:
+                _name: easter 1
+                type: public
+              05-30:
+                name:
+                  hr: Dan svehrvatske državnosti
+                  en: All-Croatian Statehood Day
+              easter 60:
+                _name: easter 60
+                type: public
+              08-15:
+                _name: 08-15
+                type: public
+              11-01:
+                _name: 11-01
+                type: public
+              11-02:
+                _name: 11-02
+                type: public
+              11-18:
+                name:
+                  hr: Dan utemeljenja Hrvatske zajednice Herceg-Bosne i Dan Županije Zapadnohercegovačke
+                  en: Herceg-Bosna Foundation Day and Day of the Western Herzegovina Canton
+              12-25:
+                _name: 12-25
+                type: public
+              12-26:
+                _name: 12-26
+                type: public
       BRC:
         name: Brčko District
         days:
