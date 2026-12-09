@@ -5,6 +5,12 @@ import Holidays from '../src/index.js'
 const MIXED_SCRIPT = /[Ѐ-ӿ][A-Za-z]|[A-Za-z][Ѐ-ӿ]/u
 
 describe('#Holiday names', function () {
+  it('localizes the Hari Raya Puasa substitute day in Singapore', function () {
+    const hd = new Holidays('SG', { languages: ['fr'] })
+    const substitute = hd.getHolidays(2028).find(holiday => holiday.rule === '2028-02-28')
+    assert.strictEqual(substitute.name, 'Fête de fin du Ramadan')
+  })
+
   it('do not mix Latin and Cyrillic letters in one word', function () {
     const mixed = []
     const countries = Object.keys(new Holidays().getCountries())
