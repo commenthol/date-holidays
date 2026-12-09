@@ -18,9 +18,10 @@ holidays:
         name:
           en: Worker’s Day
       05-27:
+        # @source https://anydayguide.com/calendar/565
         name:
           en: Children’s Day
-          type: school
+        type: school
       05-29 prior to 2018:
         name:
           en: Democracy Day

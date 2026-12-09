@@ -68,7 +68,7 @@
     "start": "2021-05-26T23:00:00.000Z",
     "end": "2021-05-27T23:00:00.000Z",
     "name": "Children’s Day",
-    "type": "public",
+    "type": "school",
     "rule": "05-27",
     "_weekday": "Thu"
   },
