@@ -9,6 +9,15 @@
     "_weekday": "Wed"
   },
   {
+    "date": "2025-01-27 00:00:00",
+    "start": "2025-01-26T15:00:00.000Z",
+    "end": "2025-01-27T15:00:00.000Z",
+    "name": "임시 공휴일",
+    "type": "public",
+    "rule": "2025-01-27",
+    "_weekday": "Mon"
+  },
+  {
     "date": "2025-01-28 00:00:00",
     "start": "2025-01-27T15:00:00.000Z",
     "end": "2025-01-30T15:00:00.000Z",
@@ -72,6 +81,15 @@
     "type": "public",
     "substitute": true,
     "rule": "substitutes 2025-05-05 if Monday then next Tuesday",
+    "_weekday": "Tue"
+  },
+  {
+    "date": "2025-06-03 00:00:00",
+    "start": "2025-06-02T15:00:00.000Z",
+    "end": "2025-06-03T15:00:00.000Z",
+    "name": "대통령 선거",
+    "type": "public",
+    "rule": "2025-06-03",
     "_weekday": "Tue"
   },
   {
