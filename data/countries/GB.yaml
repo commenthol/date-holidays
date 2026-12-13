@@ -40,8 +40,12 @@ holidays:
         name:
           en: Spring bank holiday
         disable:
+          - "2002-05-27" # was moved to 2002-06-04
+          - "2012-05-28" # was moved to 2012-06-04
           - "2022-05-30" # was moved to 2022-06-02
         enable:
+          - "2002-06-04"
+          - "2012-06-04"
           - "2022-06-02"
       12-25:
         _name: 12-25
@@ -53,6 +57,14 @@ holidays:
       substitutes 12-26 if saturday then next monday if sunday then next tuesday:
         substitute: true
         _name: 12-26
+      # @source https://www.thegazette.co.uk/notice/L-56043-1001
+      "2002-06-03":
+        name:
+          en: Queen’s Golden Jubilee
+      # @source https://www.gov.uk/government/news/pm-welcomes-announcement-of-date-for-royal-wedding
+      "2011-04-29":
+        name:
+          en: Royal Wedding
       "2012-06-05":
         name:
           en: Queen’s Diamond Jubilee
