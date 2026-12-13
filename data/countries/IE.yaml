@@ -37,6 +37,10 @@ holidays:
         type: observance
       easter 1:
         _name: easter 1
+      # @source https://www.irishstatutebook.ie/eli/2022/si/50/made/en/html
+      "2022-03-18":
+        name:
+          en: Day of Remembrance and Recognition
       1st monday in May:
         name:
           en: First Monday in May
