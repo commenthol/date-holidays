@@ -5,7 +5,7 @@
     "end": "2026-01-01T19:00:00.000Z",
     "name": "Yangi yil bayrami",
     "type": "public",
-    "rule": "01-01 and if saturday,sunday then next monday",
+    "rule": "01-01",
     "_weekday": "Thu"
   },
   {
@@ -14,7 +14,7 @@
     "end": "2026-03-08T19:00:00.000Z",
     "name": "Xalqaro xotin-qizlar kuni",
     "type": "public",
-    "rule": "03-08 and if saturday,sunday then next monday",
+    "rule": "03-08",
     "_weekday": "Sun"
   },
   {
@@ -24,7 +24,7 @@
     "name": "Xalqaro xotin-qizlar kuni (koʻchirilgan kun)",
     "type": "public",
     "substitute": true,
-    "rule": "03-08 and if saturday,sunday then next monday",
+    "rule": "substitutes 03-08 if saturday,sunday then next monday if is public holiday then next day omit saturday,sunday",
     "_weekday": "Mon"
   },
   {
@@ -33,7 +33,7 @@
     "end": "2026-03-20T13:00:00.000Z",
     "name": "Roʻza hayiti",
     "type": "public",
-    "rule": "1 Shawwal and if saturday,sunday then next monday",
+    "rule": "1 Shawwal",
     "_weekday": "Fri"
   },
   {
@@ -42,7 +42,7 @@
     "end": "2026-03-21T19:00:00.000Z",
     "name": "Navroʻz bayrami",
     "type": "public",
-    "rule": "03-21 and if saturday,sunday then next monday",
+    "rule": "03-21",
     "_weekday": "Sat"
   },
   {
@@ -52,7 +52,7 @@
     "name": "Navroʻz bayrami (koʻchirilgan kun)",
     "type": "public",
     "substitute": true,
-    "rule": "03-21 and if saturday,sunday then next monday",
+    "rule": "substitutes 03-21 if saturday,sunday then next monday if is public holiday then next day omit saturday,sunday",
     "_weekday": "Mon"
   },
   {
@@ -61,7 +61,7 @@
     "end": "2026-05-09T19:00:00.000Z",
     "name": "Xotira va qadrlash kuni",
     "type": "public",
-    "rule": "05-09 and if saturday,sunday then next monday",
+    "rule": "05-09 since 1999",
     "_weekday": "Sat"
   },
   {
@@ -71,7 +71,7 @@
     "name": "Xotira va qadrlash kuni (koʻchirilgan kun)",
     "type": "public",
     "substitute": true,
-    "rule": "05-09 and if saturday,sunday then next monday",
+    "rule": "substitutes 05-09 if saturday,sunday then next monday if is public holiday then next day omit saturday,sunday",
     "_weekday": "Mon"
   },
   {
@@ -80,7 +80,7 @@
     "end": "2026-05-27T13:00:00.000Z",
     "name": "Qurbon hayiti",
     "type": "public",
-    "rule": "10 Dhu al-Hijjah and if saturday,sunday then next monday",
+    "rule": "10 Dhu al-Hijjah",
     "_weekday": "Wed"
   },
   {
@@ -89,7 +89,7 @@
     "end": "2026-09-01T19:00:00.000Z",
     "name": "Mustaqillik kuni",
     "type": "public",
-    "rule": "09-01 and if saturday,sunday then next monday",
+    "rule": "09-01",
     "_weekday": "Tue"
   },
   {
@@ -98,7 +98,7 @@
     "end": "2026-10-01T19:00:00.000Z",
     "name": "Oʻqituvchi va murabbiylar kuni",
     "type": "public",
-    "rule": "10-01 and if saturday,sunday then next monday",
+    "rule": "10-01",
     "_weekday": "Thu"
   },
   {
@@ -107,7 +107,7 @@
     "end": "2026-12-08T19:00:00.000Z",
     "name": "Konstitutsiya kuni",
     "type": "public",
-    "rule": "12-08 and if saturday,sunday then next monday",
+    "rule": "12-08",
     "_weekday": "Tue"
   }
 ]
