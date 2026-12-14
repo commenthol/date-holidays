@@ -263,6 +263,11 @@ holidays:
                 type: public
                 active:
                   - from: 1956-08-30
+              # Lei Municipal nº 100/1951, art. 3º; reaffirmed by Decreto nº 1.936/2017.
+              # @source https://www.goiania.go.gov.br/html/gabinete_civil/sileg/dados/legis/2017/dc_20170612_000001936.html
+              easter 60:
+                _name: easter 60
+                type: public
       MA:
         name: Maranhão
         zones:
@@ -285,6 +290,11 @@ holidays:
           BH:
             name: Belo Horizonte
             days:
+              # Lei Municipal nº 11.397/2022, Anexo V, cited by TJMG Portaria Conjunta nº 1.798/2026.
+              # @source https://www8.tjmg.jus.br/institucional/at/pdf/pc17982026.pdf
+              easter 60:
+                _name: easter 60
+                type: public
               08-15:
                 _name: 08-15
                 name:
@@ -390,6 +400,11 @@ holidays:
           CU:
             name: Curitiba
             days:
+              # Lei Municipal nº 3.015/1967; listed in Decreto Municipal nº 95/2024.
+              # @source https://mid.curitiba.pr.gov.br/2024/00429306.pdf
+              easter 60:
+                _name: easter 60
+                type: public
               09-08:
                 name:
                   pt: Nossa Senhora da Luz dos Pinhais
