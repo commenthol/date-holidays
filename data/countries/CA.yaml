@@ -246,15 +246,35 @@ holidays:
             name:
               en: Heritage Day
               fr: Fête du Patrimoine
+          # @source https://novascotia.ca/lae/employmentrights/holidaychart.asp
+          # Easter Monday and Victoria Day are commonly recognized as holidays in Nova
+          # Scotia, Thanksgiving Day and Boxing Day are designated retail closing days.
+          # None of them is a paid general holiday under the Labour Standards Code.
+          monday before 05-25:
+            name:
+              en: Victoria Day
+              fr: Fête de la Reine
+            type: optional
+          easter 1:
+            _name: easter 1
+            type: optional
           1st monday in August:
             name:
               en: Natal Day
               fr: Jour de la Fondation
             type: optional
+          2nd monday after 10-01:
+            name:
+              en: Thanksgiving
+              fr: Action de grâce
+            type: optional
           11-11:
             name:
               en: Remembrance Day
               fr: Jour du Souvenir
+          12-26:
+            _name: 12-26
+            type: optional
       NT:
         name: Northwest Territories
         zones:
