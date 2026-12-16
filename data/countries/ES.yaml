@@ -334,9 +334,6 @@ holidays:
                 to: "2017-01-01"
               - from: "2022-01-01"
                 to: "2023-01-01"
-          substitutes 05-01 if Saturday, Sunday then next Monday:
-            substitute: true
-            _name: 05-01
           12-26:
             name:
               ca: Sant Esteve
