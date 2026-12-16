@@ -54,6 +54,15 @@
     "_weekday": "Fri"
   },
   {
+    "date": "2023-04-10 00:00:00",
+    "start": "2023-04-10T03:00:00.000Z",
+    "end": "2023-04-11T03:00:00.000Z",
+    "name": "Easter Monday",
+    "type": "optional",
+    "rule": "easter 1",
+    "_weekday": "Mon"
+  },
+  {
     "date": "2023-05-14 00:00:00",
     "start": "2023-05-14T03:00:00.000Z",
     "end": "2023-05-15T03:00:00.000Z",
@@ -61,6 +70,15 @@
     "type": "observance",
     "rule": "2nd sunday after 05-01",
     "_weekday": "Sun"
+  },
+  {
+    "date": "2023-05-22 00:00:00",
+    "start": "2023-05-22T03:00:00.000Z",
+    "end": "2023-05-23T03:00:00.000Z",
+    "name": "Victoria Day",
+    "type": "optional",
+    "rule": "monday before 05-25",
+    "_weekday": "Mon"
   },
   {
     "date": "2023-06-18 00:00:00",
@@ -109,6 +127,15 @@
     "_weekday": "Sat"
   },
   {
+    "date": "2023-10-09 00:00:00",
+    "start": "2023-10-09T03:00:00.000Z",
+    "end": "2023-10-10T03:00:00.000Z",
+    "name": "Thanksgiving",
+    "type": "optional",
+    "rule": "2nd monday after 10-01",
+    "_weekday": "Mon"
+  },
+  {
     "date": "2023-10-31 18:00:00",
     "start": "2023-10-31T21:00:00.000Z",
     "end": "2023-11-01T03:00:00.000Z",
@@ -134,5 +161,14 @@
     "type": "public",
     "rule": "12-25",
     "_weekday": "Mon"
+  },
+  {
+    "date": "2023-12-26 00:00:00",
+    "start": "2023-12-26T04:00:00.000Z",
+    "end": "2023-12-27T04:00:00.000Z",
+    "name": "Boxing Day",
+    "type": "optional",
+    "rule": "12-26",
+    "_weekday": "Tue"
   }
 ]

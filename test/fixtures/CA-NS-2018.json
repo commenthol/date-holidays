@@ -54,6 +54,15 @@
     "_weekday": "Fri"
   },
   {
+    "date": "2018-04-02 00:00:00",
+    "start": "2018-04-02T03:00:00.000Z",
+    "end": "2018-04-03T03:00:00.000Z",
+    "name": "Easter Monday",
+    "type": "optional",
+    "rule": "easter 1",
+    "_weekday": "Mon"
+  },
+  {
     "date": "2018-05-13 00:00:00",
     "start": "2018-05-13T03:00:00.000Z",
     "end": "2018-05-14T03:00:00.000Z",
@@ -61,6 +70,15 @@
     "type": "observance",
     "rule": "2nd sunday after 05-01",
     "_weekday": "Sun"
+  },
+  {
+    "date": "2018-05-21 00:00:00",
+    "start": "2018-05-21T03:00:00.000Z",
+    "end": "2018-05-22T03:00:00.000Z",
+    "name": "Victoria Day",
+    "type": "optional",
+    "rule": "monday before 05-25",
+    "_weekday": "Mon"
   },
   {
     "date": "2018-06-17 00:00:00",
@@ -99,6 +117,15 @@
     "_weekday": "Mon"
   },
   {
+    "date": "2018-10-08 00:00:00",
+    "start": "2018-10-08T03:00:00.000Z",
+    "end": "2018-10-09T03:00:00.000Z",
+    "name": "Thanksgiving",
+    "type": "optional",
+    "rule": "2nd monday after 10-01",
+    "_weekday": "Mon"
+  },
+  {
     "date": "2018-10-31 18:00:00",
     "start": "2018-10-31T21:00:00.000Z",
     "end": "2018-11-01T03:00:00.000Z",
@@ -124,5 +151,14 @@
     "type": "public",
     "rule": "12-25",
     "_weekday": "Tue"
+  },
+  {
+    "date": "2018-12-26 00:00:00",
+    "start": "2018-12-26T04:00:00.000Z",
+    "end": "2018-12-27T04:00:00.000Z",
+    "name": "Boxing Day",
+    "type": "optional",
+    "rule": "12-26",
+    "_weekday": "Wed"
   }
 ]
