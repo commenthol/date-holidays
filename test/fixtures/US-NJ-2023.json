@@ -118,6 +118,15 @@
     "_weekday": "Mon"
   },
   {
+    "date": "2023-06-16 00:00:00",
+    "start": "2023-06-16T04:00:00.000Z",
+    "end": "2023-06-17T04:00:00.000Z",
+    "name": "Juneteenth Day",
+    "type": "public",
+    "rule": "3rd friday in June since 2021",
+    "_weekday": "Fri"
+  },
+  {
     "date": "2023-06-18 00:00:00",
     "start": "2023-06-18T04:00:00.000Z",
     "end": "2023-06-19T04:00:00.000Z",
@@ -125,15 +134,6 @@
     "type": "observance",
     "rule": "3rd sunday in June",
     "_weekday": "Sun"
-  },
-  {
-    "date": "2023-06-19 00:00:00",
-    "start": "2023-06-19T04:00:00.000Z",
-    "end": "2023-06-20T04:00:00.000Z",
-    "name": "Juneteenth",
-    "type": "public",
-    "rule": "06-19 and if sunday then next monday if saturday then previous friday since 2021",
-    "_weekday": "Mon"
   },
   {
     "date": "2023-07-04 00:00:00",

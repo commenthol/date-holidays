@@ -690,6 +690,10 @@ holidays:
               en: Presidents Day
           easter -2:
             _name: easter -2
+          06-19 and if sunday then next monday if saturday then previous friday since 2021: false
+          3rd friday in June since 2021:
+            name:
+              en: Juneteenth Day
           tuesday after 1st monday in November:
             name:
               en: Election Day
