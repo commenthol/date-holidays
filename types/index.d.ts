@@ -74,8 +74,13 @@ declare module 'date-holidays' {
     }
   }
 
-  export class HolidayRule {
-    constructor(ruleObj: HolidaysTypes.HolidayRule);
+  /**
+   * A holiday rule as returned by `Holidays#getRules()` and `Holidays#getRule()`.
+   *
+   * This export is a type only. There is no runtime export named `HolidayRule`
+   * on the package, so importing it as a value is not possible.
+   */
+  export interface HolidayRule extends HolidaysTypes.HolidayRule {
     /**
      * disable rule in year (month)
      */
