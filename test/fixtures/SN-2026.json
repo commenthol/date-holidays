@@ -9,13 +9,23 @@
     "_weekday": "Thu"
   },
   {
-    "date": "2026-03-20 00:00:00 -0600",
-    "start": "2026-03-19T18:00:00.000Z",
-    "end": "2026-03-20T18:00:00.000Z",
+    "date": "2026-01-19 00:00:00",
+    "start": "2026-01-19T00:00:00.000Z",
+    "end": "2026-01-20T00:00:00.000Z",
+    "name": "Jour férié",
+    "type": "public",
+    "note": "Senegal won the 2025 Africa Cup of Nations",
+    "rule": "2026-01-19",
+    "_weekday": "Mon"
+  },
+  {
+    "date": "2026-03-21 00:00:00",
+    "start": "2026-03-21T00:00:00.000Z",
+    "end": "2026-03-22T00:00:00.000Z",
     "name": "Fête de fin du Ramadan",
     "type": "public",
     "rule": "1 Shawwal and if sunday then next monday",
-    "_weekday": "Fri"
+    "_weekday": "Sat"
   },
   {
     "date": "2026-04-04 00:00:00",
@@ -63,13 +73,13 @@
     "_weekday": "Mon"
   },
   {
-    "date": "2026-05-27 00:00:00 -0600",
-    "start": "2026-05-26T18:00:00.000Z",
-    "end": "2026-05-27T18:00:00.000Z",
+    "date": "2026-05-28 00:00:00",
+    "start": "2026-05-28T00:00:00.000Z",
+    "end": "2026-05-29T00:00:00.000Z",
     "name": "Fête du mouton",
     "type": "public",
     "rule": "10 Dhu al-Hijjah and if sunday then next monday",
-    "_weekday": "Wed"
+    "_weekday": "Thu"
   },
   {
     "date": "2026-06-25 00:00:00 -0600",
@@ -81,13 +91,13 @@
     "_weekday": "Thu"
   },
   {
-    "date": "2026-08-01 00:00:00 -0600",
-    "start": "2026-07-31T18:00:00.000Z",
-    "end": "2026-08-01T18:00:00.000Z",
+    "date": "2026-08-02 00:00:00",
+    "start": "2026-08-02T00:00:00.000Z",
+    "end": "2026-08-03T00:00:00.000Z",
     "name": "Magal de Touba",
     "type": "public",
     "rule": "18 Safar",
-    "_weekday": "Sat"
+    "_weekday": "Sun"
   },
   {
     "date": "2026-08-15 00:00:00",

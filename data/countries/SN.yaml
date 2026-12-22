@@ -28,6 +28,12 @@ holidays:
         _name: 11-01
       12-25:
         _name: 12-25
+      # @source https://web.archive.org/web/20260716043600/https://aps.sn/la-journee-du-lundi19-janvier-chomee-et-payee-chef-de-letat/
+      "2026-01-19":
+        name:
+          fr: Jour férié
+          en: Public holiday
+        note: Senegal won the 2025 Africa Cup of Nations
       easter 1:
         _name: easter 1
       easter 39:
@@ -38,12 +44,36 @@ holidays:
         _name: 12 Rabi al-awwal
       1 Shawwal and if sunday then next monday:
         _name: 1 Shawwal
+        # @source https://web.archive.org/web/20260712054634/https://aps.sn/la-korite-sera-celebree-lundi-au-senegal/
+        # @source https://web.archive.org/web/20260722193110/https://aps.sn/la-korite-celebree-au-senegal-samedi-21-mars-commission/
+        disable:
+          - "2025-03-30"
+          - "2026-03-20"
+        enable:
+          - "2025-03-31"
+          - "2026-03-21"
       10 Dhu al-Hijjah and if sunday then next monday:
         _name: 10 Dhu al-Hijjah
+        # @source https://web.archive.org/web/20260519071229/https://aps.sn/la-tabaski-sera-celebree-le-samedi-7-juin-prochain-conacoc/
+        # @source https://web.archive.org/web/20260613115320/https://aps.sn/la-tabaski-prevue-jeudi-28-mai-selon-la-conacoc/
+        disable:
+          - "2025-06-06"
+          - "2026-05-27"
+        enable:
+          - "2025-06-07"
+          - "2026-05-28"
       10 Muharram:
         _name: 10 Muharram
       18 Safar:
         name: Magal de Touba
+        # @source https://web.archive.org/web/20260611163546/https://aps.sn/le-grand-magal-de-touba-sera-celebre-le-mercredi-13-aout-2025-commission/
+        # @source https://web.archive.org/web/20260914062108/https://primature.sn/publications/conseil-des-ministres/conseil-des-ministres-du-29-juillet-2026
+        disable:
+          - "2025-08-12"
+          - "2026-08-01"
+        enable:
+          - "2025-08-13"
+          - "2026-08-02"
 
 #    states:
 #      DB:
