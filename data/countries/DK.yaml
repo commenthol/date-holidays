@@ -31,6 +31,12 @@ holidays:
           de: Buß- und Bettag
       easter 39:
         _name: easter 39
+      easter 40:
+        name:
+          da: Banklukkedag
+          en: Bank closing day
+        type: bank
+        # @source https://www.nationalbanken.dk/en/what-we-do/stable-prices-monetary-policy-and-the-danish-economy/bank-holidays
       05-01:
         _name: 05-01
         type: observance
@@ -41,22 +47,28 @@ holidays:
         type: observance
       06-05:
         _name: Constitution Day
-        type: observance
+        type: bank
         note: Not a public holiday; shops closed by law
         # @source https://www.retsinformation.dk/eli/lta/2019/515
+        # @source https://www.nationalbanken.dk/en/what-we-do/stable-prices-monetary-policy-and-the-danish-economy/bank-holidays
       easter 49:
         _name: easter 49
       easter 50:
         _name: easter 50
       12-24:
         _name: 12-24
-        type: observance
+        type: bank
         note: Not a public holiday; shops closed by law
         # @source https://www.retsinformation.dk/eli/lta/2019/515
+        # @source https://www.nationalbanken.dk/en/what-we-do/stable-prices-monetary-policy-and-the-danish-economy/bank-holidays
       12-25:
         _name: 12-25
       12-26:
         _name: 12-26
+      12-31:
+        _name: 12-31
+        type: bank
+        # @source https://www.nationalbanken.dk/en/what-we-do/stable-prices-monetary-policy-and-the-danish-economy/bank-holidays
     # states:
     # '81':
     #   name: Northern Denmark
