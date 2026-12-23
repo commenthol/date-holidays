@@ -69,7 +69,7 @@
     "end": "2019-05-09T21:00:00.000Z",
     "name": "День перемоги над нацизмом у Другій світовій війні",
     "type": "public",
-    "rule": "05-09 and if saturday, sunday then next monday",
+    "rule": "05-09 and if saturday, sunday then next monday prior to 2024",
     "_weekday": "Thu"
   },
   {
