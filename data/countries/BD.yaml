@@ -20,8 +20,12 @@ holidays:
           en: Language Martyrs’ Day
       bengali-revised 12-3:
         name:
-          bn: মুজিব জয়ন
+          bn: মুজিব জয়ন্তী
           en: Mujib’s Birthday & Children’s Day
+        # Cancelled together with seven other national days
+        # @source https://en.prothomalo.com/bangladesh/government/ialn7oykq5
+        active:
+          - to: "2024-10-16"
       bengali-revised 12-12:
         name:
           bn: স্বাধীনতা দিবস
@@ -39,19 +43,199 @@ holidays:
         name:
           bn: জাতীয় শোক দিবস
           en: National Mourning Day
+        # Cancelled two days before the holiday of 2024
+        # @source https://en.prothomalo.com/bangladesh/w7ccjdfinl
+        active:
+          - to: "2024-08-13"
+      # @source https://en.prothomalo.com/bangladesh/government/0nww0iewrj
+      08-05:
+        name:
+          bn: জুলাই গণঅভ্যুত্থান দিবস
+          en: July Mass Uprising Day
+        active:
+          - from: "2025-07-02"
+      # @source https://thefinancialexpress.com.bd/national/november-7-declared-general-holiday
+      11-07:
+        name:
+          bn: জাতীয় বিপ্লব ও সংহতি দিবস
+          en: National Revolution and Solidarity Day
+        active:
+          - from: "2026-04-16"
       12-16:
         name:
           bn: বিজয় দিবস
           en: Victory Day
 
+      # Official government holiday lists, used for the dates of 2021 and later.
+      # Dates that depend on the moon were replaced by the observed date when it differed.
+      # 2021 @source https://www.banglatribune.com/651104
+      # 2021 @source https://en.prothomalo.com/bangladesh/govt-reschedules-public-holiday-for-shab-e-barat
+      # 2021 @source https://www.dhakatribune.com/bangladesh/255863/muslims-observe-holy-ashura-in-bangladesh
+      # 2021 @source https://en.prothomalo.com/business/local/banks-to-remain-closed-on-20-oct
+      # 2022 @source https://inews.zoombangla.com/২০২২-সালের-ছুটির-তালিকার/
+      # 2022 @source https://www.bssnews.net/news/60972
+      # 2022 @source https://www.bssnews.net/news/58585
+      # 2022 @source https://www.unb.com.bd/category/bangladesh/shab-e-barat-to-be-observed-tonight/89502
+      # 2022 @source https://en.prothomalo.com/bangladesh/ezmr6ltqv7
+      # 2022 @source https://www.dhakatribune.com/bangladesh/292479/hindus-celebrate-janmashtami-in-bangladesh
+      # 2022 @source https://today.thefinancialexpress.com.bd/print/bijoya-dashami-today-1664904845
+      # 2022 @source https://www.dhakatribune.com/bangladesh/295540/holy-eid-e-miladunnabi-observed
+      # 2023 @source https://thefinancialexpress.com.bd/home/banks-to-enjoy-24-holidays-in-2023-1668336136
+      # 2024 @source https://www.thedailystar.net/node/3517531
+      # 2024 @source https://www.dhakatribune.com/amp/bangladesh/328808/22-holidays-in-2024-two-on-weekends
+      # 2025 @source https://thefinancialexpress.com.bd/home/banks-will-enjoy-27-holidays-in-2025-bb
+      # 2025 @source https://en.prothomalo.com/bangladesh/w2syb6127e
+      # 2026 @source https://bangla.thedailystar.net/news/bangladesh/news-712741
+      # 2027 @source https://en.prothomalo.com/bangladesh/dv8n7bn17x
       10 Muharram:
         _name: 10 Muharram
+        disable:
+          - "2021-08-18"
+          - "2022-08-08"
+          - "2023-07-28"
+          - "2024-07-16"
+          - "2025-07-05"
+          - "2026-06-25"
+          - "2027-06-15"
+        enable:
+          - "2021-08-20"
+          - "2022-08-09"
+          - "2023-07-29"
+          - "2024-07-17"
+          - "2025-07-06"
+          - "2026-06-26"
+          - "2027-06-16"
       12 Rabi al-awwal:
         _name: 12 Rabi al-awwal
+        disable:
+          - "2021-10-18"
+          - "2022-10-08"
+          - "2023-09-27"
+          - "2024-09-15"
+          - "2025-09-04"
+          - "2026-08-25"
+          - "2027-08-14"
+        enable:
+          - "2021-10-20"
+          - "2022-10-09"
+          - "2023-09-28"
+          - "2024-09-16"
+          - "2025-09-06"
+          - "2026-08-26"
+          - "2027-08-15"
+      # Last Friday of Ramadan, listed as a general holiday of its own
+      "2021-05-07":
+        name:
+          bn: জুমাতুল বিদা
+          en: Jumatul Bida
+      "2022-04-29":
+        name:
+          bn: জুমাতুল বিদা
+          en: Jumatul Bida
+      "2023-04-21":
+        name:
+          bn: জুমাতুল বিদা
+          en: Jumatul Bida
+      "2024-04-05":
+        name:
+          bn: জুমাতুল বিদা
+          en: Jumatul Bida
+      "2025-03-28":
+        name:
+          bn: জুমাতুল বিদা
+          en: Jumatul Bida
+      "2026-03-20":
+        name:
+          bn: জুমাতুল বিদা
+          en: Jumatul Bida
+      "2027-03-05":
+        name:
+          bn: জুমাতুল বিদা
+          en: Jumatul Bida
+      # Eid is one day later in Bangladesh than the computed date, and the holiday starts one day
+      # before Eid. So the three computed days are the official ones, with the additions below.
       1 Shawwal P3D:
+        _name: 1 Shawwal
+      # @source https://en.prothomalo.com/bangladesh/qhooo1paej
+      "2023-04-20":
+        _name: 1 Shawwal
+      "2025-03-29":
+        _name: 1 Shawwal
+      # @source https://bdnews24.com/bangladesh/1caf48508b66
+      "2025-04-02 P2D":
+        _name: 1 Shawwal
+      # @source https://www.dhakatribune.com/bangladesh/404739/govt-approves-7-day-eid-holiday
+      "2026-03-18 P2D":
+        _name: 1 Shawwal
+      "2026-03-23":
+        _name: 1 Shawwal
+      "2027-03-08":
+        _name: 1 Shawwal
+      "2027-03-12":
         _name: 1 Shawwal
       10 Dhu al-Hijjah P3D:
         _name: 10 Dhu al-Hijjah
+      # @source https://en.prothomalo.com/bangladesh/qyeuptrr7s
+      "2023-06-27":
+        _name: 10 Dhu al-Hijjah
+      "2025-06-05":
+        _name: 10 Dhu al-Hijjah
+      # @source https://www.thedailystar.net/node/3889016
+      "2025-06-09 P4D":
+        _name: 10 Dhu al-Hijjah
+      # @source https://en.prothomalo.com/bangladesh/ztcjrer7g8
+      "2026-05-25 P2D":
+        _name: 10 Dhu al-Hijjah
+      "2026-05-30 P2D":
+        _name: 10 Dhu al-Hijjah
+      "2027-05-15":
+        _name: 10 Dhu al-Hijjah
+      "2027-05-19 P2D":
+        _name: 10 Dhu al-Hijjah
+      15 Shaban:
+        _name: 15 Shaban
+        name:
+          bn: শবে বরাত
+        active:
+          - from: "2021-01-01"
+        disable:
+          - "2021-03-28"
+          - "2022-03-18"
+          - "2023-03-07"
+          - "2024-02-25"
+          - "2025-02-14"
+          - "2026-02-03"
+          - "2027-01-23"
+        enable:
+          - "2021-03-30"
+          - "2022-03-19"
+          - "2023-03-08"
+          - "2024-02-26"
+          - "2025-02-15"
+          - "2026-02-04"
+          - "2027-01-24"
+      27 Ramadan:
+        _name: 27 Ramadan
+        name:
+          bn: শবে কদর
+        active:
+          - from: "2021-01-01"
+        disable:
+          - "2021-05-09"
+          - "2022-04-28"
+          - "2023-04-18"
+          - "2024-04-06"
+          - "2025-03-27"
+          - "2026-03-16"
+          - "2027-03-06"
+        enable:
+          - "2021-05-10"
+          - "2022-04-29"
+          - "2023-04-19"
+          - "2024-04-07"
+          - "2025-03-28"
+          - "2026-03-17"
+          - "2027-03-07"
 
       05-19:
         name:
@@ -63,12 +247,26 @@ holidays:
           - "2018-04-29"
           - "2019-05-19"
           - "2020-05-07"
+          - "2021-05-26"
+          - "2022-05-15"
+          - "2023-05-04"
+          - "2024-05-22"
+          - "2025-05-11"
+          - "2026-05-01"
+          - "2027-05-20"
         disable:
           - "2016-05-19"
           - "2017-05-19"
           - "2018-05-19"
           - "2019-05-19"
           - "2020-05-19"
+          - "2021-05-19"
+          - "2022-05-19"
+          - "2023-05-19"
+          - "2024-05-19"
+          - "2025-05-19"
+          - "2026-05-19"
+          - "2027-05-19"
       08-24:
         name:
           bn: জন্মাষ্টমী
@@ -79,12 +277,26 @@ holidays:
           - "2018-09-02"
           - "2019-08-24"
           - "2020-08-11"
+          - "2021-08-30"
+          - "2022-08-18"
+          - "2023-09-06"
+          - "2024-08-26"
+          - "2025-08-16"
+          - "2026-09-04"
+          - "2027-08-25"
         disable:
           - "2016-08-24"
           - "2017-08-24"
           - "2018-08-24"
           - "2019-08-24"
           - "2020-08-24"
+          - "2021-08-24"
+          - "2022-08-24"
+          - "2023-08-24"
+          - "2024-08-24"
+          - "2025-08-24"
+          - "2026-08-24"
+          - "2027-08-24"
       10-08:
         name:
           bn: দুর্গা পূজা
@@ -95,12 +307,52 @@ holidays:
           - "2018-10-19"
           - "2019-10-08"
           - "2020-10-25"
+          - "2021-10-15"
+          - "2022-10-05"
+          - "2023-10-24"
+          - "2024-10-13"
+          - "2025-10-02"
+          - "2026-10-21"
+          - "2027-10-10"
         disable:
           - "2016-10-08"
           - "2017-10-08"
           - "2018-10-08"
           - "2019-10-08"
           - "2020-10-08"
+          - "2021-10-08"
+          - "2022-10-08"
+          - "2023-10-08"
+          - "2024-10-08"
+          - "2025-10-08"
+          - "2026-10-08"
+          - "2027-10-08"
+
+      # Second day of Durga Puja, a holiday since 2025
+      # @source https://en.prothomalo.com/bangladesh/government/u0alscbaqv
+      "2025-10-01":
+        name:
+          bn: দুর্গা পূজা (নবমী)
+          en: Durga Puja (Nabami)
+      "2026-10-20":
+        name:
+          bn: দুর্গা পূজা (নবমী)
+          en: Durga Puja (Nabami)
+      "2027-10-09":
+        name:
+          bn: দুর্গা পূজা (নবমী)
+          en: Durga Puja (Nabami)
+      # Additional days by executive order
+      # @source https://www.dhakatribune.com/bangladesh/361152/durga-puja-holidays-extended-by-one-day
+      "2024-10-10":
+        name:
+          bn: দুর্গা পূজা
+          en: Durga Puja
+      # @source https://unb.com.bd/category/Bangladesh/gazette-issued-declaring-3-day-holiday-for-durga-puja/197244
+      "2026-10-22":
+        name:
+          bn: দুর্গা পূজা
+          en: Durga Puja
 
       12-25:
         _name: 12-25
