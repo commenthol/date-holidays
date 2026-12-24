@@ -96,7 +96,7 @@
     "start": "2022-04-16T16:00:00.000Z",
     "end": "2022-04-17T16:00:00.000Z",
     "name": "Easter Sunday",
-    "type": "public",
+    "type": "observance",
     "rule": "easter",
     "_weekday": "Sun"
   },
@@ -119,12 +119,22 @@
     "_weekday": "Sun"
   },
   {
-    "date": "2022-05-02 00:00:00 -0600",
-    "start": "2022-05-01T10:00:00.000Z",
-    "end": "2022-05-02T10:00:00.000Z",
+    "date": "2022-05-03 00:00:00",
+    "start": "2022-05-02T16:00:00.000Z",
+    "end": "2022-05-03T16:00:00.000Z",
     "name": "End of Ramadan (Eid al-Fitr)",
     "type": "public",
     "rule": "1 Shawwal",
+    "_weekday": "Tue"
+  },
+  {
+    "date": "2022-05-09 00:00:00",
+    "start": "2022-05-08T16:00:00.000Z",
+    "end": "2022-05-09T16:00:00.000Z",
+    "name": "Election Day",
+    "type": "optional",
+    "note": "Non-working Day",
+    "rule": "2022-05-09",
     "_weekday": "Mon"
   },
   {
@@ -210,6 +220,16 @@
     "_weekday": "Sat"
   },
   {
+    "date": "2022-10-31 00:00:00",
+    "start": "2022-10-30T16:00:00.000Z",
+    "end": "2022-10-31T16:00:00.000Z",
+    "name": "Additional special non-working day",
+    "type": "optional",
+    "note": "Non-working Day",
+    "rule": "2022-10-31",
+    "_weekday": "Mon"
+  },
+  {
     "date": "2022-11-01 00:00:00",
     "start": "2022-10-31T16:00:00.000Z",
     "end": "2022-11-01T16:00:00.000Z",
@@ -224,9 +244,9 @@
     "start": "2022-11-01T16:00:00.000Z",
     "end": "2022-11-02T16:00:00.000Z",
     "name": "All Souls’ Day",
-    "type": "optional",
-    "note": "Non-working Day",
-    "rule": "11-02",
+    "type": "observance",
+    "note": "Special working day",
+    "rule": "2022-11-02",
     "_weekday": "Wed"
   },
   {
@@ -253,9 +273,9 @@
     "start": "2022-12-23T16:00:00.000Z",
     "end": "2022-12-24T16:00:00.000Z",
     "name": "Christmas Eve",
-    "type": "optional",
-    "note": "Non-working Day",
-    "rule": "12-24",
+    "type": "observance",
+    "note": "Special working day",
+    "rule": "2022-12-24",
     "_weekday": "Sat"
   },
   {
@@ -266,6 +286,16 @@
     "type": "public",
     "rule": "12-25",
     "_weekday": "Sun"
+  },
+  {
+    "date": "2022-12-26 00:00:00",
+    "start": "2022-12-25T16:00:00.000Z",
+    "end": "2022-12-26T16:00:00.000Z",
+    "name": "Additional special non-working day",
+    "type": "optional",
+    "note": "Non-working Day",
+    "rule": "2022-12-26",
+    "_weekday": "Mon"
   },
   {
     "date": "2022-12-30 00:00:00",
@@ -281,9 +311,9 @@
     "start": "2022-12-30T16:00:00.000Z",
     "end": "2022-12-31T16:00:00.000Z",
     "name": "New Year’s Eve",
-    "type": "optional",
-    "note": "Non-working Day",
-    "rule": "12-31",
+    "type": "observance",
+    "note": "Special working day",
+    "rule": "2022-12-31",
     "_weekday": "Sat"
   }
 ]

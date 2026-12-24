@@ -55,13 +55,13 @@
     "_weekday": "Tue"
   },
   {
-    "date": "2025-03-30 00:00:00 -0600",
-    "start": "2025-03-29T10:00:00.000Z",
-    "end": "2025-03-30T10:00:00.000Z",
+    "date": "2025-04-01 00:00:00",
+    "start": "2025-03-31T16:00:00.000Z",
+    "end": "2025-04-01T16:00:00.000Z",
     "name": "End of Ramadan (Eid al-Fitr)",
     "type": "public",
     "rule": "1 Shawwal",
-    "_weekday": "Sun"
+    "_weekday": "Tue"
   },
   {
     "date": "2025-04-09 00:00:00",
@@ -105,7 +105,7 @@
     "start": "2025-04-19T16:00:00.000Z",
     "end": "2025-04-20T16:00:00.000Z",
     "name": "Easter Sunday",
-    "type": "public",
+    "type": "observance",
     "rule": "easter",
     "_weekday": "Sun"
   },
@@ -126,6 +126,16 @@
     "type": "public",
     "rule": "05-01",
     "_weekday": "Thu"
+  },
+  {
+    "date": "2025-05-12 00:00:00",
+    "start": "2025-05-11T16:00:00.000Z",
+    "end": "2025-05-12T16:00:00.000Z",
+    "name": "Election Day",
+    "type": "optional",
+    "note": "Non-working Day",
+    "rule": "2025-05-12",
+    "_weekday": "Mon"
   },
   {
     "date": "2025-06-06 00:00:00 -0600",
@@ -168,8 +178,9 @@
     "start": "2025-07-26T16:00:00.000Z",
     "end": "2025-07-27T16:00:00.000Z",
     "name": "Iglesia ni Cristo Day",
-    "type": "observance",
-    "rule": "07-27",
+    "type": "optional",
+    "note": "Non-working Day",
+    "rule": "2025-07-27",
     "_weekday": "Sun"
   },
   {
@@ -210,6 +221,16 @@
     "_weekday": "Mon"
   },
   {
+    "date": "2025-10-31 00:00:00",
+    "start": "2025-10-30T16:00:00.000Z",
+    "end": "2025-10-31T16:00:00.000Z",
+    "name": "All Saints’ Day Eve",
+    "type": "optional",
+    "note": "Non-working Day",
+    "rule": "2025-10-31",
+    "_weekday": "Fri"
+  },
+  {
     "date": "2025-11-01 00:00:00",
     "start": "2025-10-31T16:00:00.000Z",
     "end": "2025-11-01T16:00:00.000Z",
@@ -218,16 +239,6 @@
     "note": "Non-working Day",
     "rule": "11-01",
     "_weekday": "Sat"
-  },
-  {
-    "date": "2025-11-02 00:00:00",
-    "start": "2025-11-01T16:00:00.000Z",
-    "end": "2025-11-02T16:00:00.000Z",
-    "name": "All Souls’ Day",
-    "type": "optional",
-    "note": "Non-working Day",
-    "rule": "11-02",
-    "_weekday": "Sun"
   },
   {
     "date": "2025-11-30 00:00:00",
