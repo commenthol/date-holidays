@@ -1,4 +1,18 @@
 # @attrib https://en.wikipedia.org/wiki/Public_holidays_in_the_Philippines
+# The President declares the special (non-working) days and moved holidays for each year, here 2015 to 2027:
+# @source https://lawphil.net/executive/proc/proc2014/proc_831_2014.html
+# @source https://lawphil.net/executive/proc/proc2015/proc_1105_2015.html
+# @source https://lawphil.net/executive/proc/proc2016/proc_50_2016.html
+# @source https://lawphil.net/executive/proc/proc2017/proc_269_2017.html
+# @source https://lawphil.net/executive/proc/proc2018/proc_555_2018.html
+# @source https://lawphil.net/executive/proc/proc2019/proc_845_2019.html
+# @source https://lawphil.net/executive/proc/proc2021/proc_1107_2021.html
+# @source https://lawphil.net/executive/proc/proc2021/proc_1236_2021.html
+# @source https://lawphil.net/executive/proc/proc2022/proc_90_2022.html
+# @source https://lawphil.net/executive/proc/proc2023/proc_368_2023.html
+# @source https://lawphil.net/executive/proc/proc2024/proc_727_2024.html
+# @source https://lawphil.net/executive/proc/proc2025/proc_1006_2025.html
+# @source https://www.officialgazette.gov.ph/downloads/2026/09sep/20260908-PROC-1427-FRM.pdf
 holidays:
   PH:
     names:
@@ -12,6 +26,31 @@ holidays:
     days:
       01-01:
         _name: 01-01
+      "2015-01-02":
+        name:
+          en: Additional special non-working day
+          fil: Karagdagang special non-working day
+        type: optional
+        note: Non-working Day
+      "2016-01-02":
+        name:
+          en: Additional special non-working day
+          fil: Karagdagang special non-working day
+        type: optional
+        note: Non-working Day
+      # @source https://lawphil.net/executive/proc/proc2016/proc_117_2016.html
+      "2017-01-02":
+        name:
+          en: Additional special non-working day
+          fil: Karagdagang special non-working day
+        type: optional
+        note: Non-working Day
+      "2023-01-02":
+        name:
+          en: Additional special non-working day
+          fil: Karagdagang special non-working day
+        type: optional
+        note: Non-working Day
       01-23:
         type: observance
         name:
@@ -22,6 +61,15 @@ holidays:
         name:
           en: Chinese New Year
           fil: Bagong Taon ng mga Tsino
+        disable:
+          - "2023-01-22"
+      # @source https://lawphil.net/executive/proc/proc2024/proc_453_2024.html
+      "2024-02-09":
+        name:
+          en: Additional special non-working day
+          fil: Karagdagang special non-working day
+        type: optional
+        note: Non-working Day
       02-02:
         type: observance
         _name: Constitution Day
@@ -31,12 +79,23 @@ holidays:
           en: Lantern Festival
           fil: Piyesta ng mga Parol Tsino
       # @attrib https://en.wikipedia.org/wiki/People_Power_Revolution#Commemoration
+      # @source https://lawphil.net/executive/proc/proc2023/proc_167_2023.html
       02-25 since 2002 prior to 2024:
         name:
           en: EDSA Revolution Anniversary
           fil: Anibersaryo ng Rebolusyon sa EDSA
         type: optional
         note: Non-working Day
+        disable:
+          - "2015-02-25"
+          - "2023-02-25"
+        enable:
+          - "2023-02-24"
+      "2015-02-25":
+        name:
+          en: EDSA Revolution Anniversary
+          fil: Anibersaryo ng Rebolusyon sa EDSA
+        type: school
       02-25 since 2024:
         name:
           en: EDSA Revolution Anniversary
@@ -53,10 +112,15 @@ holidays:
         note: Non-working Day
       easter:
         _name: easter
+        type: observance
       04-09:
         name:
           en: Day of Valor
           fil: Araw ng Kagitingan
+        disable:
+          - "2023-04-09"
+        enable:
+          - "2023-04-10"
       04-27:
         type: observance
         name:
@@ -67,6 +131,41 @@ holidays:
         name:
           en: Labour Day
           fil: Araw ng mga Manggagawa
+      # @source https://lawphil.net/executive/proc/proc2016/proc_1254_2016.html
+      "2016-05-09":
+        name:
+          en: Election Day
+          fil: Araw ng Halalan
+        type: optional
+        note: Non-working Day
+      # @source https://lawphil.net/executive/proc/proc2018/proc_479_2018.html
+      "2018-05-14":
+        name:
+          en: Election Day
+          fil: Araw ng Halalan
+        type: optional
+        note: Non-working Day
+      # @source https://lawphil.net/executive/proc/proc2019/proc_719_2019.html
+      "2019-05-13":
+        name:
+          en: Election Day
+          fil: Araw ng Halalan
+        type: optional
+        note: Non-working Day
+      # @source https://lawphil.net/executive/proc/proc2022/proc_1357_2022.html
+      "2022-05-09":
+        name:
+          en: Election Day
+          fil: Araw ng Halalan
+        type: optional
+        note: Non-working Day
+      # @source https://www.officialgazette.gov.ph/downloads/2025/05may/20250506-PROC-878-FRM.pdf
+      "2025-05-12":
+        name:
+          en: Election Day
+          fil: Araw ng Halalan
+        type: optional
+        note: Non-working Day
       # TODO - Rule missing - day in May of the full moon:
       #   type: observance
       #   name:
@@ -83,22 +182,39 @@ holidays:
           - from: 1961-01-01
         disable:
           - "2011-06-19"
-      "2011-06-19":
+      # @source https://lawphil.net/executive/proc/proc2011/proc_154_2011.html
+      "2011-06-20":
         # Monday, June 20, 2011 was declared a special non-working holiday by President Benigno Aquino III for Rizal's 150th birth anniversary as requested by the National Historical Commission of the Philippines.
         name:
           en: José Rizal’s birthday
           fil: Araw ng Kapanganakan ni José Rizal
+        type: optional
+        note: Non-working Day
       07-27:
         type: observance
         name:
           en: Iglesia ni Cristo Day
           fil: Araw ng Iglesia ni Cristo
+        disable:
+          - "2025-07-27"
+      # @source https://lawphil.net/executive/proc/proc2024/proc_729_2024.html
+      "2025-07-27":
+        name:
+          en: Iglesia ni Cristo Day
+          fil: Araw ng Iglesia ni Cristo
+        type: optional
+        note: Non-working Day
       08-21:
         name:
           en: Ninoy Aquino Day
           fil: Araw ng Kabayanihan ni Ninoy Aquino
         type: optional
         note: Non-working Day
+        # @source https://lawphil.net/executive/proc/proc2024/proc_665_2024.html
+        disable:
+          - "2024-08-21"
+        enable:
+          - "2024-08-23"
       1st monday before September:
         name:
           en: National Heroes’ Day
@@ -108,6 +224,38 @@ holidays:
         name:
           en: Mid-Autumn Festival
           fil: Piyestang Zhōngqiū Jié
+      "2016-10-31":
+        name:
+          en: Additional special non-working day
+          fil: Karagdagang special non-working day
+        type: optional
+        note: Non-working Day
+      "2017-10-31":
+        name:
+          en: Additional special non-working day
+          fil: Karagdagang special non-working day
+        type: optional
+        note: Non-working Day
+      # @source https://lawphil.net/executive/proc/proc2022/proc_79_2022.html
+      "2022-10-31":
+        name:
+          en: Additional special non-working day
+          fil: Karagdagang special non-working day
+        type: optional
+        note: Non-working Day
+      # @source https://lawphil.net/executive/proc/proc2023/proc_359_2023.html
+      "2023-10-30":
+        name:
+          en: Election Day
+          fil: Araw ng Halalan
+        type: optional
+        note: Non-working Day
+      "2025-10-31":
+        name:
+          en: All Saints’ Day Eve
+          fil: Bisperas ng Araw ng mga Santo
+        type: optional
+        note: Non-working Day
       11-01:
         _name: 11-01
         type: optional
@@ -116,10 +264,29 @@ holidays:
         _name: 11-02
         type: optional
         note: Non-working Day
+        disable:
+          - "2015-11-02"
+          - "2016-11-02"
+          - "2017-11-02"
+          - "2021-11-02"
+          - "2022-11-02"
+          - "2025-11-02"
+      "2021-11-02":
+        _name: 11-02
+        type: observance
+        note: Special working day
+      "2022-11-02":
+        _name: 11-02
+        type: observance
+        note: Special working day
       11-30:
         name:
           en: Bonifacio Day
           fil: Araw ng Kapanganakan ni Bonifacio
+        disable:
+          - "2023-11-30"
+        enable:
+          - "2023-11-27"
       12-08:
         _name: 12-08
         name:
@@ -127,12 +294,49 @@ holidays:
           fil: Pagdiriwang ng Kalinis-linisang Paglilihi sa Mahal na Birheng Maria
         type: optional
         note: Non-working Day
+        # @source https://lawphil.net/statutes/repacts/ra2017/ra_10966_2017.html
+        active:
+          - from: "2018-01-01"
       12-24:
         _name: 12-24
         type: optional
         note: Non-working Day
+        disable:
+          - "2017-12-24"
+          - "2021-12-24"
+          - "2022-12-24"
+          - "2023-12-24"
+      "2021-12-24":
+        _name: 12-24
+        type: observance
+        note: Special working day
+      "2022-12-24":
+        _name: 12-24
+        type: observance
+        note: Special working day
       12-25:
         _name: 12-25
+      # @source https://lawphil.net/executive/proc/proc2016/proc_117_2016.html
+      "2016-12-26":
+        name:
+          en: Additional special non-working day
+          fil: Karagdagang special non-working day
+        type: optional
+        note: Non-working Day
+      # @source https://lawphil.net/executive/proc/proc2022/proc_115_2022.html
+      "2022-12-26":
+        name:
+          en: Additional special non-working day
+          fil: Karagdagang special non-working day
+        type: optional
+        note: Non-working Day
+      # @source https://lawphil.net/executive/proc/proc2023/proc_425_2023.html
+      "2023-12-26":
+        name:
+          en: Additional special non-working day
+          fil: Karagdagang special non-working day
+        type: optional
+        note: Non-working Day
       12-30:
         name:
           en: Rizal Day
@@ -141,16 +345,59 @@ holidays:
         _name: 12-31
         type: optional
         note: Non-working Day
+        disable:
+          - "2021-12-31"
+          - "2022-12-31"
+      "2021-12-31":
+        _name: 12-31
+        type: observance
+        note: Special working day
+      "2022-12-31":
+        _name: 12-31
+        type: observance
+        note: Special working day
       1 Muharram:
         type: observance
         _name: 1 Muharram
       12 Rabi al-awwal:
         type: observance
         _name: 12 Rabi al-awwal
+      # Both Eid dates are proclaimed separately, shortly before the day.
+      # @source https://lawphil.net/executive/proc/proc2017/proc_235_2017.html
+      # @source https://lawphil.net/executive/proc/proc2019/proc_729_2019.html
+      # @source https://lawphil.net/executive/proc/proc2020/proc_944_2020.html
+      # @source https://lawphil.net/executive/proc/proc2022/proc_1356_2022.html
+      # @source https://lawphil.net/executive/proc/proc2025/proc_839_2025.html
       1 Shawwal:
         _name: 1 Shawwal
+        disable:
+          - "2017-06-25"
+          - "2019-06-04"
+          - "2020-05-24"
+          - "2022-05-02"
+          - "2025-03-30"
+        enable:
+          - "2017-06-26"
+          - "2019-06-05"
+          - "2020-05-25"
+          - "2022-05-03"
+          - "2025-04-01"
+      # @source https://lawphil.net/executive/proc/proc2015/proc_1128_2015.html
+      # @source https://lawphil.net/executive/proc/proc2016/proc_56_2016.html
+      # @source https://lawphil.net/executive/proc/proc2019/proc_789_2019.html
+      # @source https://lawphil.net/executive/proc/proc2024/proc_579_2024.html
       10 Dhu al-Hijjah:
         _name: 10 Dhu al-Hijjah
+        disable:
+          - "2015-09-23"
+          - "2016-09-11"
+          - "2019-08-11"
+          - "2024-06-16"
+        enable:
+          - "2015-09-25"
+          - "2016-09-12"
+          - "2019-08-12"
+          - "2024-06-17"
     # states:
     #   '10':
     #     name: Northern Mindanao

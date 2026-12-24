@@ -96,7 +96,7 @@
     "start": "2029-03-31T16:00:00.000Z",
     "end": "2029-04-01T16:00:00.000Z",
     "name": "Easter Sunday",
-    "type": "public",
+    "type": "observance",
     "rule": "easter",
     "_weekday": "Sun"
   },
