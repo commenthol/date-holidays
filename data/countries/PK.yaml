@@ -1,5 +1,7 @@
 # @attrib https://en.wikipedia.org/wiki/Public_holidays_in_Pakistan
 # @attrib https://ur.wikipedia.org/wiki/%D8%AA%D8%B9%D8%B7%DB%8C%D9%84%D8%A7%D8%AA_%D9%BE%D8%A7%DA%A9%D8%B3%D8%AA%D8%A7%D9%86
+# @source https://tribune.com.pk/story/2587924/govt-announces-public-and-optional-holidays-for-2026
+# @source https://dailyausaf.com/en/pakistan/pakistan-announces-official-optional-holidays-for-2026/
 holidays:
   PK:
     names:
@@ -11,6 +13,10 @@ holidays:
       - Asia/Karachi
     dayoff: sunday
     days:
+      # Banks are closed to the public but open for their staff
+      01-01:
+        _name: 01-01
+        type: bank
       02-05:
         name:
           en: Kashmir Day
@@ -25,6 +31,12 @@ holidays:
         name:
           en: Youm-e-Takbeer
           ur: یومِ تکبیر
+      07-01:
+        name:
+          en: Bank Holiday
+          ur: بینک تعطیل
+        type: bank
+        note: Banks are closed to the public at the start of the fiscal year
       08-14:
         name:
           en: Independence Day
@@ -37,7 +49,29 @@ holidays:
         name:
           en: Quaid-e-Azam Day
           ur: یومِ قائدِاعظم
+      12-26:
+        name:
+          en: Day after Christmas
+          ur: کرسمس کا اگلا دن
+        type: optional
+        note: Christian employees
       # Islamic holidays
+      # Banks close for the Zakat deduction on the first day of Ramadan as sighted in Pakistan
+      1 Ramadan since 2023:
+        name:
+          en: Bank Holiday (Zakat deduction)
+          ur: بینک تعطیل (زکوٰۃ کی کٹوتی)
+        type: bank
+        disable:
+          - "2023-03-23"
+          - "2024-03-11"
+          - "2025-03-01"
+          - "2026-02-18"
+        enable:
+          - "2023-03-24"
+          - "2024-03-12"
+          - "2025-03-02"
+          - "2026-02-19"
       9 Muharram P2D:
         name:
           en: Ashura
@@ -46,7 +80,73 @@ holidays:
         _name: 12 Rabi al-awwal
       1 Shawwal P3D:
         _name: 1 Shawwal
+        disable:
+          - "2014-07-28"
+          - "2015-07-17"
+          - "2017-06-25"
+          - "2018-06-15"
+          - "2019-06-04"
+          - "2022-05-02"
+          - "2023-04-21"
+          - "2025-03-30"
+          - "2026-03-20"
       10 Dhu al-Hijjah P3D:
+        _name: 10 Dhu al-Hijjah
+        disable:
+          - "2014-10-04"
+          - "2015-09-23"
+          - "2016-09-11"
+          - "2017-09-01"
+          - "2018-08-21"
+          - "2019-08-11"
+          - "2020-07-31"
+          - "2021-07-20"
+          - "2022-07-09"
+          - "2023-06-28"
+          - "2024-06-16"
+          - "2025-06-06"
+      # Eid dates as announced in Pakistan where they differ from the calculated date
+      "2014-07-29 P3D":
+        _name: 1 Shawwal
+      "2015-07-18 P3D":
+        _name: 1 Shawwal
+      "2017-06-26 P3D":
+        _name: 1 Shawwal
+      "2018-06-16 P3D":
+        _name: 1 Shawwal
+      "2019-06-05 P3D":
+        _name: 1 Shawwal
+      "2022-05-03 P3D":
+        _name: 1 Shawwal
+      "2023-04-22 P3D":
+        _name: 1 Shawwal
+      "2025-03-31 P3D":
+        _name: 1 Shawwal
+      "2026-03-21 P3D":
+        _name: 1 Shawwal
+      "2014-10-06 P3D":
+        _name: 10 Dhu al-Hijjah
+      "2015-09-25 P3D":
+        _name: 10 Dhu al-Hijjah
+      "2016-09-13 P3D":
+        _name: 10 Dhu al-Hijjah
+      "2017-09-02 P3D":
+        _name: 10 Dhu al-Hijjah
+      "2018-08-22 P3D":
+        _name: 10 Dhu al-Hijjah
+      "2019-08-12 P3D":
+        _name: 10 Dhu al-Hijjah
+      "2020-08-01 P3D":
+        _name: 10 Dhu al-Hijjah
+      "2021-07-21 P3D":
+        _name: 10 Dhu al-Hijjah
+      "2022-07-10 P3D":
+        _name: 10 Dhu al-Hijjah
+      "2023-06-29 P3D":
+        _name: 10 Dhu al-Hijjah
+      "2024-06-17 P3D":
+        _name: 10 Dhu al-Hijjah
+      "2025-06-07 P3D":
         _name: 10 Dhu al-Hijjah
     states:
       BA:

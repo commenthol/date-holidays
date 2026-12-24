@@ -1,5 +1,14 @@
 [
   {
+    "date": "2017-01-01 00:00:00",
+    "start": "2016-12-31T19:00:00.000Z",
+    "end": "2017-01-01T19:00:00.000Z",
+    "name": "New Year’s Day",
+    "type": "bank",
+    "rule": "01-01",
+    "_weekday": "Sun"
+  },
+  {
     "date": "2017-02-05 00:00:00",
     "start": "2017-02-04T19:00:00.000Z",
     "end": "2017-02-05T19:00:00.000Z",
@@ -36,13 +45,23 @@
     "_weekday": "Sun"
   },
   {
-    "date": "2017-06-25 00:00:00 -0600",
-    "start": "2017-06-24T13:00:00.000Z",
-    "end": "2017-06-27T13:00:00.000Z",
+    "date": "2017-06-26 00:00:00",
+    "start": "2017-06-25T19:00:00.000Z",
+    "end": "2017-06-28T19:00:00.000Z",
     "name": "End of Ramadan (Eid al-Fitr)",
     "type": "public",
-    "rule": "1 Shawwal P3D",
-    "_weekday": "Sun"
+    "rule": "2017-06-26 P3D",
+    "_weekday": "Mon"
+  },
+  {
+    "date": "2017-07-01 00:00:00",
+    "start": "2017-06-30T19:00:00.000Z",
+    "end": "2017-07-01T19:00:00.000Z",
+    "name": "بینک تعطیل",
+    "type": "bank",
+    "note": "Banks are closed to the public at the start of the fiscal year",
+    "rule": "07-01",
+    "_weekday": "Sat"
   },
   {
     "date": "2017-08-14 00:00:00",
@@ -54,13 +73,13 @@
     "_weekday": "Mon"
   },
   {
-    "date": "2017-09-01 00:00:00 -0600",
-    "start": "2017-08-31T13:00:00.000Z",
-    "end": "2017-09-03T13:00:00.000Z",
+    "date": "2017-09-02 00:00:00",
+    "start": "2017-09-01T19:00:00.000Z",
+    "end": "2017-09-04T19:00:00.000Z",
     "name": "Feast of the Sacrifice (Eid al-Adha)",
     "type": "public",
-    "rule": "10 Dhu al-Hijjah P3D",
-    "_weekday": "Fri"
+    "rule": "2017-09-02 P3D",
+    "_weekday": "Sat"
   },
   {
     "date": "2017-09-29 00:00:00 -0600",
@@ -97,5 +116,15 @@
     "type": "public",
     "rule": "12-25",
     "_weekday": "Mon"
+  },
+  {
+    "date": "2017-12-26 00:00:00",
+    "start": "2017-12-25T19:00:00.000Z",
+    "end": "2017-12-26T19:00:00.000Z",
+    "name": "کرسمس کا اگلا دن",
+    "type": "optional",
+    "note": "Christian employees",
+    "rule": "12-26",
+    "_weekday": "Tue"
   }
 ]
