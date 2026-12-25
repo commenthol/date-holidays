@@ -1,5 +1,6 @@
 # @attrib https://en.wikipedia.org/wiki/Public_holidays_in_Bermuda
 holidays:
+  # @source https://www.gov.bm/public-holidays
   BM:
     names:
       en: Bermuda
@@ -18,9 +19,35 @@ holidays:
         note: Goverment offices close
       easter -2:
         _name: easter -2
+      05-24:
+        name:
+          en: Bermuda Day
+        active:
+          - to: 2018
+      substitutes 05-24 if saturday, sunday then next monday:
+        name:
+          en: Bermuda Day
+        substitute: true
+        type: bank
+        note: Goverment offices close
+        active:
+          - to: 2018
       friday before 06-01:
         name:
           en: Bermuda Day
+        active:
+          - from: 2018
+            to: 2021
+        disable:
+          - "2019-05-31"
+        enable:
+          - "2019-05-24"
+      # Friday before the last Monday in May
+      friday before 05-29:
+        name:
+          en: Bermuda Day
+        active:
+          - from: 2021
       3nd monday in June:
         name:
           en: National Heroes Day
@@ -30,6 +57,13 @@ holidays:
       friday before 08-05:
         name:
           en: Somers’ Day
+        active:
+          - to: 2020
+      "friday before 08-05 #1":
+        name:
+          en: Mary Prince Day
+        active:
+          - from: 2020
       monday after 09-01:
         name:
           en: Labour Day
