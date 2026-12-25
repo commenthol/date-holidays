@@ -1,5 +1,6 @@
 holidays:
   # @attrib https://en.wikipedia.org/wiki/Public_holidays_in_Chile
+  # @source https://dt.gob.cl/legislacion/1624/w3-article-126661.html
   CL:
     names:
       es: Chile
@@ -19,6 +20,8 @@ holidays:
           - from: 2017
       easter -2:
         _name: easter -2
+      easter -1:
+        _name: easter -1
       easter:
         _name: easter
       05-01:
