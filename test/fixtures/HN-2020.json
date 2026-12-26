@@ -108,30 +108,12 @@
     "_weekday": "Thu"
   },
   {
-    "date": "2020-10-03 00:00:00",
-    "start": "2020-10-03T06:00:00.000Z",
-    "end": "2020-10-04T06:00:00.000Z",
-    "name": "Día del Soldado",
+    "date": "2020-10-07 12:00:00",
+    "start": "2020-10-07T18:00:00.000Z",
+    "end": "2020-10-10T18:00:00.000Z",
+    "name": "Semana Morazánica",
     "type": "public",
-    "rule": "10-03",
-    "_weekday": "Sat"
-  },
-  {
-    "date": "2020-10-12 00:00:00",
-    "start": "2020-10-12T06:00:00.000Z",
-    "end": "2020-10-13T06:00:00.000Z",
-    "name": "Día de la Raza",
-    "type": "public",
-    "rule": "10-12",
-    "_weekday": "Mon"
-  },
-  {
-    "date": "2020-10-21 00:00:00",
-    "start": "2020-10-21T06:00:00.000Z",
-    "end": "2020-10-22T06:00:00.000Z",
-    "name": "Día de las Fuerzas Armadas",
-    "type": "public",
-    "rule": "10-21",
+    "rule": "1st wednesday in October 12:00 P3D since 2015",
     "_weekday": "Wed"
   },
   {
