@@ -41,7 +41,7 @@
     "start": "2023-04-09T04:00:00.000Z",
     "end": "2023-04-10T04:00:00.000Z",
     "name": "Easter Sunday",
-    "type": "public",
+    "type": "observance",
     "rule": "easter",
     "_weekday": "Sun"
   },
@@ -50,7 +50,7 @@
     "start": "2023-04-10T04:00:00.000Z",
     "end": "2023-04-11T04:00:00.000Z",
     "name": "Easter Monday",
-    "type": "observance",
+    "type": "public",
     "rule": "easter 1",
     "_weekday": "Mon"
   },
