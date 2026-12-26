@@ -31,7 +31,7 @@
     "start": "2021-04-04T04:00:00.000Z",
     "end": "2021-04-05T04:00:00.000Z",
     "name": "Easter Sunday",
-    "type": "public",
+    "type": "observance",
     "rule": "easter",
     "_weekday": "Sun"
   },
@@ -40,7 +40,7 @@
     "start": "2021-04-05T04:00:00.000Z",
     "end": "2021-04-06T04:00:00.000Z",
     "name": "Easter Monday",
-    "type": "observance",
+    "type": "public",
     "rule": "easter 1",
     "_weekday": "Mon"
   },

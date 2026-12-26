@@ -1,4 +1,5 @@
 # @attrib https://en.wikipedia.org/wiki/Public_holidays_in_Trinidad_and_Tobago
+# @source https://web.archive.org/web/20250429121623/https://otp.tt/trinidad-and-tobago/national-holidays-and-awards/
 holidays:
   TT:
     names:
@@ -16,9 +17,9 @@ holidays:
         _name: easter -2
       easter:
         _name: easter
+        type: observance
       easter 1:
         _name: easter 1
-        type: observance
       03-30 and if Sunday then next Monday:
         substitute: true
         name:
@@ -55,10 +56,8 @@ holidays:
       # Divali
       "2012-11-13":
         _name: Deepavali
-      "2013-11-03":
-        _name: Deepavali
-      "2013-11-04":
-        substitute: true
+      # @source https://web.archive.org/web/20261224211120/https://www.printery.gov.tt/e-gazette/2013/Legal%20Notice/Legal%20Notice%20No.%20228%20of%203013.pdf
+      "2013-11-02":
         _name: Deepavali
       "2014-10-23":
         _name: Deepavali
