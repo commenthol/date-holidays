@@ -81,22 +81,31 @@
     "_weekday": "Mon"
   },
   {
-    "date": "2022-09-15 00:00:00",
-    "start": "2022-09-15T06:00:00.000Z",
-    "end": "2022-09-16T06:00:00.000Z",
+    "date": "2022-09-04 00:00:00",
+    "start": "2022-09-04T06:00:00.000Z",
+    "end": "2022-09-05T06:00:00.000Z",
+    "name": "Día de la Persona Negra y la Cultura Afrocostarricense",
+    "type": "public",
+    "rule": "08-31 since 2022",
+    "_weekday": "Sun"
+  },
+  {
+    "date": "2022-09-19 00:00:00",
+    "start": "2022-09-19T06:00:00.000Z",
+    "end": "2022-09-20T06:00:00.000Z",
     "name": "Día de la Independencia",
     "type": "public",
     "rule": "09-15",
-    "_weekday": "Thu"
+    "_weekday": "Mon"
   },
   {
-    "date": "2022-10-12 00:00:00",
-    "start": "2022-10-12T06:00:00.000Z",
-    "end": "2022-10-13T06:00:00.000Z",
-    "name": "Día de la Raza",
+    "date": "2022-12-05 00:00:00",
+    "start": "2022-12-05T06:00:00.000Z",
+    "end": "2022-12-06T06:00:00.000Z",
+    "name": "Día de la Abolición del Ejército",
     "type": "public",
-    "rule": "10-12 if monday then previous friday",
-    "_weekday": "Wed"
+    "rule": "12-01 since 2020",
+    "_weekday": "Mon"
   },
   {
     "date": "2022-12-25 00:00:00",

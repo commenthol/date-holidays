@@ -47,15 +47,21 @@ holidays:
           en: Teacher’s Day
           es: Día del Maestro
         type: observance
-      10-03:
+      # @source https://web.archive.org/web/20250414065149/https://www.tsc.gob.hn/web/leyes/Decreto_78-2015_Traslado_de_Feriados_Octubre.pdf
+      # the holidays on October 3, 12 and 21 are taken together since 2015
+      1st wednesday in October 12:00 P3D since 2015:
+        name:
+          en: Morazán Week
+          es: Semana Morazánica
+      10-03 prior to 2015:
         name:
           en: Soldier’s Day
           es: Día del Soldado
-      10-12:
+      10-12 prior to 2015:
         name:
           es: Día de la Raza
           en: Columbus Day
-      10-21:
+      10-21 prior to 2015:
         name:
           es: Día de las Fuerzas Armadas
           en: Armed forces Day

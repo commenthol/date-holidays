@@ -95,7 +95,7 @@
     "end": "2019-10-13T06:00:00.000Z",
     "name": "Día de la Raza",
     "type": "public",
-    "rule": "10-12 if monday then previous friday",
+    "rule": "10-12 if tuesday,wednesday,thursday,friday then next monday prior to 2020",
     "_weekday": "Sat"
   },
   {
