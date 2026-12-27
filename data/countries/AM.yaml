@@ -1,5 +1,8 @@
 holidays:
   # @source www.parliament.am/legislation.php?sel=show&ID=1274&lang=arm
+  # @source https://www.arlis.am/hy/acts/228516
+  # @source https://www.arlis.am/en/acts/158030
+  # @source http://www.parliament.am/legislation.php?sel=show&ID=10146&lang=arm
   AM:
     names:
       hy: Հայաստան
@@ -14,12 +17,16 @@ holidays:
         _name: 12-31
       01-01 P2D:
         _name: 01-01
-      01-03 P3D:
+      01-03 P3D prior to 2022:
         name:
           en: Pre-Christmas holidays
           hy: Նախածննդյան տոներ
       01-06:
         _name: 12-25
+      01-27 since 2026:
+        name:
+          en: Day of Remembrance for Those Fallen in Defense of the Homeland
+          hy: Հայրենիքի պաշտպանության համար զոհվածների հիշատակի օր
       01-28:
         name:
           en: Army Day
@@ -43,7 +50,9 @@ holidays:
           hy: Մայրության, գեղեցկության եւ սիրո տոն
         type: observance
       04-24:
-        _name: Mothers Day
+        name:
+          en: Armenian Genocide Remembrance Day
+          hy: Հայոց ցեղասպանության զոհերի հիշատակի օր
       05-01:
         _name: 05-01
       05-08:
