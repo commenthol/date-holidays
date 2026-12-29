@@ -1,6 +1,8 @@
 holidays:
   # @source https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html
   # @source https://eco.mtk.nao.ac.jp/koyomi/yoko/index.html.en
+  # @source https://laws.e-gov.go.jp/law/357CO0000000040#Mp-At_5
+  # @source https://laws.e-gov.go.jp/law/363AC0000000091
   # @attrib https://ja.wikipedia.org/wiki/%E5%9B%BD%E6%B0%91%E3%81%AE%E7%A5%9D%E6%97%A5
   # Japan
   JP:
