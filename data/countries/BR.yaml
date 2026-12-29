@@ -343,11 +343,22 @@ holidays:
         zones:
           - America/Recife
         days:
+          # Data Magna do Estado: first Sunday of March under Lei 13.835/2009,
+          # fixed on March 6 by Lei 16.059/2017 (now Lei 16.241/2017, art. 49).
+          # @source https://legis.alepe.pe.gov.br/texto.aspx?id=3767
+          # @source https://legis.alepe.pe.gov.br/texto.aspx?id=28224
+          # @source https://legis.alepe.pe.gov.br/texto.aspx?id=34393
           1st sunday in March:
             name:
               pt: Revolução Pernambucana de 1817
             active:
               - from: 2009-07-02
+                to: 2017-06-08
+          03-06:
+            name:
+              pt: Revolução Pernambucana de 1817
+            active:
+              - from: 2017-06-08
         regions:
           RE:
             name: Recife
