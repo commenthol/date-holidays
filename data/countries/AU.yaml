@@ -23,6 +23,7 @@ holidays:
       - Australia/Eucla
     days:
       01-01 and if saturday,sunday then next monday:
+        substitute: true
         _name: 01-01
       01-26 if saturday,sunday then next monday:
         substitute: true
