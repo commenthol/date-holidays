@@ -1,3 +1,4 @@
+# @source https://lokaleregelgeving.overheid.nl/CVDR10375
 # @attrib https://en.wikipedia.org/wiki/Public_holidays_in_Sint_Maarten
 # @source http://www.sintmaartengov.org/government/VSA/labour/Pages/Public-Holiday-Schedule.aspx
 holidays:
@@ -18,7 +19,7 @@ holidays:
         _name: easter
       easter 1:
         _name: easter 1
-      04-27:
+      04-27 if sunday then previous saturday since 2014:
         name:
           nl: Koningsdag
           en: King’s Day

@@ -1,3 +1,4 @@
+# @source https://lokaleregelgeving.overheid.nl/CVDR10375
 # @source http://www.bonairegov.nl/nl/onderwijs/primair/vakantierooster
 # @attrib https://nl.wikipedia.org/wiki/Feestdagen_in_Nederland
 # @source https://www.infobonaire.com/annual-events/
@@ -23,11 +24,16 @@ holidays:
         type: observance
       easter 1:
         _name: easter 1
-      04-27:
+      04-27 if sunday then previous saturday since 2014:
         name:
           pap: Aña di Rey
           nl: Koningsdag
           en: Kings Day
+      04-30 if sunday then previous saturday prior to 2014:
+        name:
+          pap: Dia di la Reina
+          nl: Koninginnedag
+          en: Queen’s Day
       05-01 if sunday then next monday:
         substitute: true
         _name: 05-01
