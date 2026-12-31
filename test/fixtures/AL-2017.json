@@ -159,7 +159,7 @@
     "end": "2017-10-19T22:00:00.000Z",
     "name": "Dita e Nënë Terezës",
     "type": "public",
-    "rule": "10-19 and if saturday,sunday then next monday",
+    "rule": "10-19 and if saturday,sunday then next monday since 2004 and prior to 2018",
     "_weekday": "Thu"
   },
   {
@@ -168,7 +168,7 @@
     "end": "2017-11-22T23:00:00.000Z",
     "name": "Dita e Alfabetit",
     "type": "observance",
-    "rule": "11-22",
+    "rule": "11-22 prior to 2024",
     "_weekday": "Wed"
   },
   {
@@ -177,7 +177,7 @@
     "end": "2017-11-28T23:00:00.000Z",
     "name": "Dita e Pavarësisë",
     "type": "public",
-    "rule": "11-28 and if saturday,sunday then next monday",
+    "rule": "11-28 and if saturday then next monday if sunday then next tuesday",
     "_weekday": "Tue"
   },
   {
@@ -186,7 +186,7 @@
     "end": "2017-11-29T23:00:00.000Z",
     "name": "Dita e Çlirimit",
     "type": "public",
-    "rule": "11-29 and if saturday,sunday then next monday",
+    "rule": "11-29 and if saturday then next monday if sunday then next tuesday",
     "_weekday": "Wed"
   },
   {

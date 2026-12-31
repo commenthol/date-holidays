@@ -70,22 +70,33 @@ holidays:
           sq: Dita Ndërkombëtare e Fëmijëve
           en: Children’s Day
         type: observance
-      10-19 and if saturday,sunday then next monday:
+      # moved from 19 October to 5 September by Law No. 1/2018
+      # @source https://www.mondaq.com/Article/712356
+      09-05 and if saturday,sunday then next monday since 2018:
+        name:
+          sq: Dita e Shenjtërimit të Shenjt Terezës
+          en: Mother Teresa Day
+        substitute: true
+      10-19 and if saturday,sunday then next monday since 2004 and prior to 2018:
         name:
           sq: Dita e Nënë Terezës
           en: Mother Teresa Day
         substitute: true
-        active:
-          - from: 2004
-      11-22:
+      11-22 prior to 2024:
         name:
           sq: Dita e Alfabetit
           en: Alphabet Day
         type: observance
-      11-28 and if saturday,sunday then next monday:
+      # @source https://argumentum.al/?p=118498
+      11-22 and if saturday,sunday then next monday since 2024:
+        name:
+          sq: Dita e Alfabetit
+          en: Alphabet Day
+        substitute: true
+      11-28 and if saturday then next monday if sunday then next tuesday:
         _name: Independence Day
         substitute: true
-      11-29 and if saturday,sunday then next monday:
+      11-29 and if saturday then next monday if sunday then next tuesday:
         _name: Liberation Day
         substitute: true
       12-08 and if saturday,sunday then next monday:
