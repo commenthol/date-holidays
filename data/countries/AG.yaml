@@ -1,6 +1,6 @@
 holidays:
   # @source http://www.ab.gov.ag/detail_page.php?page=4
-  # @source http://www.laws.gov.ag/acts/2005/a2005-8.pdf
+  # @source https://laws.gov.ag/wp-content/uploads/2018/08/a2005-8.pdf
   AG:
     names:
       en: Antigua & Barbuda
@@ -23,19 +23,19 @@ holidays:
         type: observance
       easter 1:
         _name: easter 1
-      05-01:
+      1st monday in May:
         _name: 05-01
       easter 49:
         _name: easter 49
         type: observance
       easter 50:
         _name: easter 50
-      08-01:
+      1st monday in August:
         name:
-          en: J’Ouvert Morning
-      08-02:
+          en: Carnival Monday
+      tuesday after 1st monday in August since 2006:
         name:
-          en: Last Lap
+          en: Carnival Tuesday
       11-01 if saturday,sunday then next monday:
         _name: Independence Day
       12-09:
