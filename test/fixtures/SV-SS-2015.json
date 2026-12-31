@@ -4,7 +4,7 @@
     "start": "2015-01-01T06:00:00.000Z",
     "end": "2015-01-02T06:00:00.000Z",
     "name": "Año Nuevo",
-    "type": "observance",
+    "type": "public",
     "rule": "01-01",
     "_weekday": "Thu"
   },
@@ -87,7 +87,7 @@
     "name": "Día de la Madre",
     "type": "optional",
     "note": "Public Offices only",
-    "rule": "05-10",
+    "rule": "05-10 prior to 2016",
     "_weekday": "Sun"
   },
   {
@@ -95,8 +95,8 @@
     "start": "2015-06-17T06:00:00.000Z",
     "end": "2015-06-18T06:00:00.000Z",
     "name": "Día del Padre",
-    "type": "observance",
-    "rule": "06-17",
+    "type": "public",
+    "rule": "06-17 since 2013",
     "_weekday": "Wed"
   },
   {
