@@ -328,6 +328,12 @@ holidays:
         name:
           en: National Holiday for the World Football Champions in the FIFA World Cup QATAR 2022
           es: Feriado Nacional de los Campeones Mundiales de Fútbol en la Copa Mundial de la FIFA CATAR 2022
+      # @source https://www.boletinoficial.gob.ar/detalleAviso/primera/348022/20260928
+      # @source https://chequeado.com/el-explicador/visita-del-papa-leon-xiv-cuales-son-los-feriados-del-9-10-y-11-de-noviembre-y-donde-rigen/
+      "2026-11-09":
+        name:
+          en: Visit of Pope Leo XIV
+          es: Visita del Papa León XIV
       # 2026 non-working days for tourism purposes
       # @source https://www.argentina.gob.ar/normativa/nacional/resoluci%C3%B3n-164-2025-421799
       "2026-03-23":
