@@ -54,15 +54,6 @@
     "_weekday": "Fri"
   },
   {
-    "date": "2029-03-31 00:00:00",
-    "start": "2029-03-30T16:00:00.000Z",
-    "end": "2029-03-31T16:00:00.000Z",
-    "name": "Hari Angkatan Bersenjata Diraja Brunei",
-    "type": "public",
-    "rule": "03-31",
-    "_weekday": "Sat"
-  },
-  {
     "date": "2029-04-24 00:00:00 -0600",
     "start": "2029-04-23T10:00:00.000Z",
     "end": "2029-04-24T10:00:00.000Z",
@@ -79,6 +70,15 @@
     "type": "public",
     "rule": "1 Muharram",
     "_weekday": "Mon"
+  },
+  {
+    "date": "2029-05-31 00:00:00",
+    "start": "2029-05-30T16:00:00.000Z",
+    "end": "2029-05-31T16:00:00.000Z",
+    "name": "Hari Angkatan Bersenjata Diraja Brunei",
+    "type": "public",
+    "rule": "05-31",
+    "_weekday": "Thu"
   },
   {
     "date": "2029-07-15 00:00:00",

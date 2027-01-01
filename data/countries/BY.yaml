@@ -13,6 +13,11 @@ holidays:
     days:
       01-01:
         _name: 01-01
+      # @source https://neg.by/novosti/otkrytj/2-yanvarya-postoyanno-budet-vyhodnym/
+      01-02:
+        _name: 01-01
+        active:
+          - from: 2020
       # Orthodox christmas
       julian 12-25:
         _name: 12-25

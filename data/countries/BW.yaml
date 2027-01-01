@@ -1,5 +1,6 @@
 holidays:
   # @source http://www.ilo.org/dyn/travail/docs/1766/Public%20Holidays%20Act.pdf
+  # @source https://e-laws.botswanalaws.com/?p=36827
   BW:
     names:
       en: Botswana
@@ -63,7 +64,13 @@ holidays:
       09-30:
         name:
           en: Botswana Day
-      substitutes 09-30 if saturday,sunday then next monday:
+      substitutes 09-30 if saturday then next monday:
+        name:
+          en: Public Holiday
+      10-01:
+        name:
+          en: Botswana Day Holiday
+      substitutes 10-01 if sunday then next monday if monday then next tuesday:
         name:
           en: Public Holiday
       12-25:

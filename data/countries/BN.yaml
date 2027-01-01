@@ -1,4 +1,5 @@
 # @attrib https://en.wikipedia.org/wiki/Public_holidays_in_Brunei
+# @source https://asean.org/wp-content/uploads/2026/01/2026-Calendar-Digital.pdf
 holidays:
   BN:
     names:
@@ -19,7 +20,7 @@ holidays:
         name:
           en: National Day
           ms: Hari Kebangsaan
-      03-31:
+      05-31:
         name:
           en: Armed Forces Day
           ms: Hari Angkatan Bersenjata Diraja Brunei
