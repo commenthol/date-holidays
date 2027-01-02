@@ -91,11 +91,20 @@
     "_weekday": "Thu"
   },
   {
+    "date": "2022-05-27 00:00:00",
+    "start": "2022-05-26T22:00:00.000Z",
+    "end": "2022-05-27T22:00:00.000Z",
+    "name": "Banklukkedag",
+    "type": "bank",
+    "rule": "easter 40",
+    "_weekday": "Fri"
+  },
+  {
     "date": "2022-06-05 00:00:00",
     "start": "2022-06-04T22:00:00.000Z",
     "end": "2022-06-05T22:00:00.000Z",
     "name": "Grundlovsdag",
-    "type": "observance",
+    "type": "bank",
     "note": "Not a public holiday; shops closed by law",
     "rule": "06-05",
     "_weekday": "Sun"
@@ -123,7 +132,7 @@
     "start": "2022-12-23T23:00:00.000Z",
     "end": "2022-12-24T23:00:00.000Z",
     "name": "Juleaftensdag",
-    "type": "observance",
+    "type": "bank",
     "note": "Not a public holiday; shops closed by law",
     "rule": "12-24",
     "_weekday": "Sat"
@@ -145,5 +154,14 @@
     "type": "public",
     "rule": "12-26",
     "_weekday": "Mon"
+  },
+  {
+    "date": "2022-12-31 00:00:00",
+    "start": "2022-12-30T23:00:00.000Z",
+    "end": "2022-12-31T23:00:00.000Z",
+    "name": "Nytårsaften",
+    "type": "bank",
+    "rule": "12-31",
+    "_weekday": "Sat"
   }
 ]
