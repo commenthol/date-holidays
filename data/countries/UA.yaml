@@ -1,4 +1,5 @@
 # @source http://ukurier.gov.ua/uk/news/v-ukrayini-zyavivsya-she-odin-vihidnij-14-zhovtnya/
+# @source https://zakon.rada.gov.ua/laws/show/3107-20
 # @attrib https://en.wikipedia.org/wiki/Public_holidays_in_Ukraine
 holidays:
   UA:
@@ -54,10 +55,15 @@ holidays:
       05-02 and if saturday, sunday then next monday prior to 2018:
         _name: 05-01
         substitute: true
-      05-09 and if saturday, sunday then next monday:
+      05-09 and if saturday, sunday then next monday prior to 2024:
         name:
           uk: День перемоги над нацизмом у Другій світовій війні
           en: Victory Day
+        substitute: true
+      05-08 and if saturday, sunday then next monday since 2024:
+        name:
+          uk: День пам’яті та перемоги над нацизмом у Другій світовій війні 1939-1945 років
+          en: Day of Remembrance and Victory over Nazism in World War II 1939-1945
         substitute: true
       06-28 and if saturday, sunday then next monday:
         _name: Constitution Day

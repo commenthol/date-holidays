@@ -75,22 +75,22 @@
     "_weekday": "Tue"
   },
   {
-    "date": "2027-05-09 00:00:00",
-    "start": "2027-05-08T21:00:00.000Z",
-    "end": "2027-05-09T21:00:00.000Z",
-    "name": "День перемоги над нацизмом у Другій світовій війні",
+    "date": "2027-05-08 00:00:00",
+    "start": "2027-05-07T21:00:00.000Z",
+    "end": "2027-05-08T21:00:00.000Z",
+    "name": "День пам’яті та перемоги над нацизмом у Другій світовій війні 1939-1945 років",
     "type": "public",
-    "rule": "05-09 and if saturday, sunday then next monday",
-    "_weekday": "Sun"
+    "rule": "05-08 and if saturday, sunday then next monday since 2024",
+    "_weekday": "Sat"
   },
   {
     "date": "2027-05-10 00:00:00",
     "start": "2027-05-09T21:00:00.000Z",
     "end": "2027-05-10T21:00:00.000Z",
-    "name": "День перемоги над нацизмом у Другій світовій війні (замінити день)",
+    "name": "День пам’яті та перемоги над нацизмом у Другій світовій війні 1939-1945 років (замінити день)",
     "type": "public",
     "substitute": true,
-    "rule": "05-09 and if saturday, sunday then next monday",
+    "rule": "05-08 and if saturday, sunday then next monday since 2024",
     "_weekday": "Mon"
   },
   {
