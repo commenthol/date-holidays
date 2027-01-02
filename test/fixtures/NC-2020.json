@@ -48,15 +48,6 @@
     "date": "2020-05-31 00:00:00",
     "start": "2020-05-30T13:00:00.000Z",
     "end": "2020-05-31T13:00:00.000Z",
-    "name": "Fête des Mères",
-    "type": "observance",
-    "rule": "sunday before 06-01",
-    "_weekday": "Sun"
-  },
-  {
-    "date": "2020-05-31 00:00:00",
-    "start": "2020-05-30T13:00:00.000Z",
-    "end": "2020-05-31T13:00:00.000Z",
     "name": "Pentecôte",
     "type": "observance",
     "rule": "easter 49",
@@ -70,6 +61,15 @@
     "type": "public",
     "rule": "easter 50",
     "_weekday": "Mon"
+  },
+  {
+    "date": "2020-06-07 00:00:00",
+    "start": "2020-06-06T13:00:00.000Z",
+    "end": "2020-06-07T13:00:00.000Z",
+    "name": "Fête des Mères",
+    "type": "observance",
+    "rule": "sunday before 06-01",
+    "_weekday": "Sun"
   },
   {
     "date": "2020-07-14 00:00:00",
