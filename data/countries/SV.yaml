@@ -1,6 +1,7 @@
 holidays:
   # @source http://www.tusalario.org/elsalvador/Portada/derechos-laborales/vacaciones/trabajo-en-feriado-y-dias-de-descanso
   # @source http://www.asamblea.gob.sv/eparlamento/indice-legislativo/buscador-de-documentos-legislativos/ley-de-asuetos-vacaciones-y-licencias-de-los-empleados-publicos/archivo_documento_legislativo
+  # @source https://www.csj.gob.sv/wp-content/uploads/2021/06/11-C%C3%B3digo-de-Trabajo-de-El-Salvador-D%C3%ADas-de-asueto.pdf
   SV:
     names:
       es: El Salvador
@@ -13,7 +14,6 @@ holidays:
     days:
       01-01:
         _name: 01-01
-        type: observance
       01-16:
         name:
           es: Firma de los Acuerdos de Paz
@@ -38,13 +38,19 @@ holidays:
           en: Soldier’s Day
           es: Día del Soldado
         type: observance
-      05-10:
+      05-10 prior to 2016:
         _name: Mothers Day
         type: optional
         note: Public Offices only
-      06-17:
+      # @source https://www.jurisprudencia.gob.sv/DocumentosBoveda/D/2/2010-2019/2016/04/B815C.PDF
+      05-10 since 2016:
+        _name: Mothers Day
+      06-17 prior to 2013:
         _name: Fathers Day
         type: observance
+      # @source https://www.jurisprudencia.gob.sv/DocumentosBoveda/D/2/2010-2019/2012/12/9DCC7.PDF
+      06-17 since 2013:
+        _name: Fathers Day
       06-22:
         name:
           es: Día del Maestro

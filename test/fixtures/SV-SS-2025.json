@@ -4,7 +4,7 @@
     "start": "2025-01-01T06:00:00.000Z",
     "end": "2025-01-02T06:00:00.000Z",
     "name": "Año Nuevo",
-    "type": "observance",
+    "type": "public",
     "rule": "01-01",
     "_weekday": "Wed"
   },
@@ -85,9 +85,8 @@
     "start": "2025-05-10T06:00:00.000Z",
     "end": "2025-05-11T06:00:00.000Z",
     "name": "Día de la Madre",
-    "type": "optional",
-    "note": "Public Offices only",
-    "rule": "05-10",
+    "type": "public",
+    "rule": "05-10 since 2016",
     "_weekday": "Sat"
   },
   {
@@ -95,8 +94,8 @@
     "start": "2025-06-17T06:00:00.000Z",
     "end": "2025-06-18T06:00:00.000Z",
     "name": "Día del Padre",
-    "type": "observance",
-    "rule": "06-17",
+    "type": "public",
+    "rule": "06-17 since 2013",
     "_weekday": "Tue"
   },
   {
