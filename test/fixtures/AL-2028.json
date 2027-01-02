@@ -164,21 +164,21 @@
     "_weekday": "Thu"
   },
   {
-    "date": "2028-10-19 00:00:00",
-    "start": "2028-10-18T22:00:00.000Z",
-    "end": "2028-10-19T22:00:00.000Z",
-    "name": "Dita e Nënë Terezës",
+    "date": "2028-09-05 00:00:00",
+    "start": "2028-09-04T22:00:00.000Z",
+    "end": "2028-09-05T22:00:00.000Z",
+    "name": "Dita e Shenjtërimit të Shenjt Terezës",
     "type": "public",
-    "rule": "10-19 and if saturday,sunday then next monday",
-    "_weekday": "Thu"
+    "rule": "09-05 and if saturday,sunday then next monday since 2018",
+    "_weekday": "Tue"
   },
   {
     "date": "2028-11-22 00:00:00",
     "start": "2028-11-21T23:00:00.000Z",
     "end": "2028-11-22T23:00:00.000Z",
     "name": "Dita e Alfabetit",
-    "type": "observance",
-    "rule": "11-22",
+    "type": "public",
+    "rule": "11-22 and if saturday,sunday then next monday since 2024",
     "_weekday": "Wed"
   },
   {
@@ -187,7 +187,7 @@
     "end": "2028-11-28T23:00:00.000Z",
     "name": "Dita e Pavarësisë",
     "type": "public",
-    "rule": "11-28 and if saturday,sunday then next monday",
+    "rule": "11-28 and if saturday then next monday if sunday then next tuesday",
     "_weekday": "Tue"
   },
   {
@@ -196,7 +196,7 @@
     "end": "2028-11-29T23:00:00.000Z",
     "name": "Dita e Çlirimit",
     "type": "public",
-    "rule": "11-29 and if saturday,sunday then next monday",
+    "rule": "11-29 and if saturday then next monday if sunday then next tuesday",
     "_weekday": "Wed"
   },
   {
