@@ -362,6 +362,27 @@ holidays:
         name:
           en: Korean New Year
           ko: 설날
+      # temporary public holiday to extend the Seollal (Korean New Year) break
+      # @source https://www.korea.net/NewsFocus/Society/view?articleId=265023
+      # @source https://en.yna.co.kr/view/AEN20250108003500315
+      "2025-01-27":
+        name:
+          en: Temporary Holiday
+          ko: 임시 공휴일
+      # 21st presidential election day designated a temporary public holiday
+      # @source https://www.korea.net/NewsFocus/policies/view?articleId=269443
+      # @source https://en.yna.co.kr/view/AEN20250408003900315
+      "2025-06-03":
+        name:
+          en: Presidential Election Day
+          ko: 대통령 선거
+      # nationwide local elections day designated a temporary public holiday
+      # @source https://www.customs.go.kr/engportal/cm/cntnts/cntntsView.do?mi=13284&cntntsId=7401
+      # @source https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?vcontsId=140038
+      "2026-06-03":
+        name:
+          en: Local Election Day
+          ko: 전국동시지방선거
     # states:
     #   11:
     #     name: Seoul
