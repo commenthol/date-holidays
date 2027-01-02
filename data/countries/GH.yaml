@@ -1,3 +1,6 @@
+# @source https://www.judy.legal/legislation/akn/gh/act/2025/1142 Public Holidays and Commemorative Days (Amendment) Act, 2025
+# @source https://www.graphic.com.gh/news/general-news/ghana-news-july-1-holiday-reinstated.html
+# @source https://mint.gov.gh/documents/statutory-public-holidays-commemorative-days-in-the-republic-of-ghana-for-the-year-2027/ list for 2027
 # @attrib https://en.wikipedia.org/wiki/Public_holidays_in_Ghana
 holidays:
   GH:
@@ -12,8 +15,19 @@ holidays:
       01-01 and if Saturday, Sunday then next Monday:
         substitute: true
         _name: 01-01
-      01-07 since 2019:
+      # @source https://www.graphic.com.gh/news/general-news/friday-january-9-declared-public-holiday-to-mark-constitution-day.html
+      # @source https://www.graphic.com.gh/news/general-news/january-1-and-8-2027-declared-statutory-public-holidays.html
+      # @source https://www.adomonline.com/january-9-declared-public-holiday/
+      # @source https://www.bog.gov.gh/holidays_calendar/constitution-day/
+      01-07 and if Saturday, Sunday then next Monday since 2019:
+        substitute: true
         _name: Constitution Day
+        disable:
+          - "2026-01-07"
+          - "2027-01-07"
+        enable:
+          - "2026-01-09"
+          - "2027-01-08"
       03-06 and if Saturday, Sunday then next Monday:
         substitute: true
         _name: Independence Day
@@ -27,26 +41,65 @@ holidays:
       05-01 and if Saturday, Sunday then next Monday:
         substitute: true
         _name: 05-01
-      08-04 and if Saturday, Sunday then next Monday:
+      # @source https://www.myjoyonline.com/mahama-declares-friday-4-july-as-public-holiday-for-republic-day-observance/
+      # @source https://yen.com.gh/ghana/306823-government-declares-july-3-republic-day-holiday/
+      07-01 and if Saturday, Sunday then next Monday since 2025:
+        substitute: true
+        name:
+          en: Republic Day
+        disable:
+          - "2025-07-01"
+          - "2026-07-01"
+          - "2027-07-01"
+        enable:
+          - "2025-07-04"
+          - "2026-07-03"
+          - "2027-07-02"
+      08-04 and if Saturday, Sunday then next Monday prior to 2025:
         substitute: true
         name:
           en: Founders Day
-      09-21 and if Saturday, Sunday then next Monday:
+      09-21 and if Saturday, Sunday then next Monday prior to 2025:
         substitute: true
         name:
           en: Kwame Nkrumah Memorial Day
+      09-21 and if Saturday, Sunday then next Monday since 2025:
+        substitute: true
+        name:
+          en: Founder's Day
+        disable:
+          - "2027-09-21"
+        enable:
+          - "2027-09-24"
       1st Friday in December since 1988:
         name:
           en: Farmers Day
-      12-25 and if Saturday then next Monday if Sunday then next Tuesday:
+      12-25:
+        _name: 12-25
+      substitutes 12-25 if Saturday then next Monday if Sunday then next Tuesday:
         substitute: true
         _name: 12-25
-      12-26 and if Saturday then next Monday if Sunday then next Tuesday:
+        disable:
+          - "2027-12-27"
+        enable:
+          - "2027-12-24"
+      12-26:
+        _name: 12-26
+      substitutes 12-26 if Saturday then next Monday if Sunday then next Tuesday:
         substitute: true
         _name: 12-26
+        disable:
+          - "2027-12-28"
+        enable:
+          - "2027-12-27"
       1 Shawwal and if Saturday, Sunday then next Monday:
         substitute: true
         _name: 1 Shawwal
+      # @source https://www.graphic.com.gh/news/general-news/march-20-and-23-declared-public-holidays-for-eid-ul-fitr-and-shaqq-day.html
+      2 Shawwal and if Saturday then next Monday if Sunday then next Tuesday since 2026:
+        substitute: true
+        name:
+          en: Shaqq Day
       10 Dhu al-Hijjah and if Saturday, Sunday then next Monday:
         substitute: true
         _name: 10 Dhu al-Hijjah

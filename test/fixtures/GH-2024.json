@@ -14,8 +14,18 @@
     "end": "2024-01-08T00:00:00.000Z",
     "name": "Constitution Day",
     "type": "public",
-    "rule": "01-07 since 2019",
+    "rule": "01-07 and if Saturday, Sunday then next Monday since 2019",
     "_weekday": "Sun"
+  },
+  {
+    "date": "2024-01-08 00:00:00",
+    "start": "2024-01-08T00:00:00.000Z",
+    "end": "2024-01-09T00:00:00.000Z",
+    "name": "Constitution Day (substitute day)",
+    "type": "public",
+    "substitute": true,
+    "rule": "01-07 and if Saturday, Sunday then next Monday since 2019",
+    "_weekday": "Mon"
   },
   {
     "date": "2024-03-06 00:00:00",
@@ -96,7 +106,7 @@
     "end": "2024-08-05T00:00:00.000Z",
     "name": "Founders Day",
     "type": "public",
-    "rule": "08-04 and if Saturday, Sunday then next Monday",
+    "rule": "08-04 and if Saturday, Sunday then next Monday prior to 2025",
     "_weekday": "Sun"
   },
   {
@@ -106,7 +116,7 @@
     "name": "Founders Day (substitute day)",
     "type": "public",
     "substitute": true,
-    "rule": "08-04 and if Saturday, Sunday then next Monday",
+    "rule": "08-04 and if Saturday, Sunday then next Monday prior to 2025",
     "_weekday": "Mon"
   },
   {
@@ -115,7 +125,7 @@
     "end": "2024-09-22T00:00:00.000Z",
     "name": "Kwame Nkrumah Memorial Day",
     "type": "public",
-    "rule": "09-21 and if Saturday, Sunday then next Monday",
+    "rule": "09-21 and if Saturday, Sunday then next Monday prior to 2025",
     "_weekday": "Sat"
   },
   {
@@ -125,7 +135,7 @@
     "name": "Kwame Nkrumah Memorial Day (substitute day)",
     "type": "public",
     "substitute": true,
-    "rule": "09-21 and if Saturday, Sunday then next Monday",
+    "rule": "09-21 and if Saturday, Sunday then next Monday prior to 2025",
     "_weekday": "Mon"
   },
   {
@@ -143,7 +153,7 @@
     "end": "2024-12-26T00:00:00.000Z",
     "name": "Christmas Day",
     "type": "public",
-    "rule": "12-25 and if Saturday then next Monday if Sunday then next Tuesday",
+    "rule": "12-25",
     "_weekday": "Wed"
   },
   {
@@ -152,7 +162,7 @@
     "end": "2024-12-27T00:00:00.000Z",
     "name": "Boxing Day",
     "type": "public",
-    "rule": "12-26 and if Saturday then next Monday if Sunday then next Tuesday",
+    "rule": "12-26",
     "_weekday": "Thu"
   }
 ]

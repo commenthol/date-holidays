@@ -14,7 +14,7 @@
     "end": "2021-01-08T00:00:00.000Z",
     "name": "Constitution Day",
     "type": "public",
-    "rule": "01-07 since 2019",
+    "rule": "01-07 and if Saturday, Sunday then next Monday since 2019",
     "_weekday": "Thu"
   },
   {
@@ -106,7 +106,7 @@
     "end": "2021-08-05T00:00:00.000Z",
     "name": "Founders Day",
     "type": "public",
-    "rule": "08-04 and if Saturday, Sunday then next Monday",
+    "rule": "08-04 and if Saturday, Sunday then next Monday prior to 2025",
     "_weekday": "Wed"
   },
   {
@@ -115,7 +115,7 @@
     "end": "2021-09-22T00:00:00.000Z",
     "name": "Kwame Nkrumah Memorial Day",
     "type": "public",
-    "rule": "09-21 and if Saturday, Sunday then next Monday",
+    "rule": "09-21 and if Saturday, Sunday then next Monday prior to 2025",
     "_weekday": "Tue"
   },
   {
@@ -133,7 +133,7 @@
     "end": "2021-12-26T00:00:00.000Z",
     "name": "Christmas Day",
     "type": "public",
-    "rule": "12-25 and if Saturday then next Monday if Sunday then next Tuesday",
+    "rule": "12-25",
     "_weekday": "Sat"
   },
   {
@@ -142,7 +142,7 @@
     "end": "2021-12-27T00:00:00.000Z",
     "name": "Boxing Day",
     "type": "public",
-    "rule": "12-26 and if Saturday then next Monday if Sunday then next Tuesday",
+    "rule": "12-26",
     "_weekday": "Sun"
   },
   {
@@ -152,7 +152,7 @@
     "name": "Christmas Day (substitute day)",
     "type": "public",
     "substitute": true,
-    "rule": "12-25 and if Saturday then next Monday if Sunday then next Tuesday",
+    "rule": "substitutes 12-25 if Saturday then next Monday if Sunday then next Tuesday",
     "_weekday": "Mon"
   },
   {
@@ -162,7 +162,7 @@
     "name": "Boxing Day (substitute day)",
     "type": "public",
     "substitute": true,
-    "rule": "12-26 and if Saturday then next Monday if Sunday then next Tuesday",
+    "rule": "substitutes 12-26 if Saturday then next Monday if Sunday then next Tuesday",
     "_weekday": "Tue"
   }
 ]
