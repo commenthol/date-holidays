@@ -285,27 +285,27 @@
   "dependencies": {
     "caldate": "^3.0.0",
     "date-holidays-parser": "^4.0.1",
-    "js-yaml": "^5.5.0",
+    "js-yaml": "^5.7.0",
     "lodash": "^4.18.1"
   },
   "devDependencies": {
-    "@babel/core": "^8.1.5",
+    "@babel/core": "^8.1.9",
     "@babel/preset-env": "^8.1.5",
     "@eslint/js": "^10.0.1",
     "@mocha/contributors": "git+https://github.com/commenthol/contributors.git#semver:1.1.0-0",
     "babel-loader": "^10.1.1",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "eslint-plugin-yml": "^3.10.1",
-    "globals": "^17.15.0",
+    "globals": "^17.15.1",
     "mocha": "^12.0.3",
     "npm-run-all2": "^9.1.0",
-    "rimraf": "^6.1.4",
-    "rollup": "^4.70.0",
-    "typescript": "^7.0.2",
+    "rimraf": "^6.1.7",
+    "rollup": "^5.2.1",
+    "typescript": "^7.1.2",
     "watch-run": "^1.2.5",
-    "webpack": "^5.113.0",
+    "webpack": "^5.114.5",
     "webpack-bundle-analyzer": "^5.4.3",
-    "webpack-cli": "^7.3.1"
+    "webpack-cli": "^7.3.4"
   },
   "engines": {
     "node": ">=26.0.0"
