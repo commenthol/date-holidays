@@ -4,9 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { load } from "js-yaml";
-import lodash from "lodash";
 
-const { pick: _pick, omit: _omit } = lodash;
 const scriptFile = fileURLToPath(import.meta.url);
 const scriptDir = path.dirname(scriptFile);
 const resolve = path.resolve;
@@ -81,9 +79,17 @@ Holidays2json.prototype = {
     Object.assign(obj, this.load(null, resolve(config.dirname, "names.yaml")));
 
     if (this.opts.pick) {
-      obj.holidays = _pick(obj.holidays, this.opts.pick);
+      // Keep only the explicitly selected countries.
+      for (const country of Object.keys(obj.holidays)) {
+        if (!this.opts.pick.includes(country)) {
+          delete obj.holidays[country];
+        }
+      }
     } else if (this.opts.omit) {
-      obj.holidays = _omit(obj.holidays, this.opts.omit);
+      // Remove only the explicitly excluded countries.
+      for (const country of this.opts.omit) {
+        delete obj.holidays[country];
+      }
     }
 
     obj.version = new Date().toISOString().replace(/^(.*)T.*$/, "$1");

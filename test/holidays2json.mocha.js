@@ -17,6 +17,35 @@ function getPlugins (days, opts = { pick: ['XX'], min: true }) {
 }
 
 describe('#holidays2json', function () {
+  it('picks and omits holiday countries without changing values', function () {
+    const holidays = {
+      DE: { name: 'Germany' },
+      FR: { name: 'France' },
+      US: { name: 'United States' }
+    }
+    const load = function (cc) {
+      if (cc === '0') return { holidays: {} }
+      if (cc === 'XX') return { holidays }
+      return {}
+    }
+
+    const picked = new Holidays2json({ list: ['XX'], pick: ['DE', 'US'] })
+    picked.load = load
+    picked.build()
+    assert.deepStrictEqual(picked.holidays.holidays, {
+      DE: holidays.DE,
+      US: holidays.US
+    })
+
+    const omitted = new Holidays2json({ list: ['XX'], omit: ['FR', 'XX'] })
+    omitted.load = load
+    omitted.build()
+    assert.deepStrictEqual(omitted.holidays.holidays, {
+      DE: holidays.DE,
+      US: holidays.US
+    })
+  })
+
   it('finds only CalendarPlugins used in the reduced data set', function () {
     const days = {
       easter: {},
