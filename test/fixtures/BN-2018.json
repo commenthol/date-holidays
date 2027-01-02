@@ -27,15 +27,6 @@
     "_weekday": "Fri"
   },
   {
-    "date": "2018-03-31 00:00:00",
-    "start": "2018-03-30T16:00:00.000Z",
-    "end": "2018-03-31T16:00:00.000Z",
-    "name": "Hari Angkatan Bersenjata Diraja Brunei",
-    "type": "public",
-    "rule": "03-31",
-    "_weekday": "Sat"
-  },
-  {
     "date": "2018-04-13 00:00:00 -0600",
     "start": "2018-04-12T10:00:00.000Z",
     "end": "2018-04-13T10:00:00.000Z",
@@ -52,6 +43,15 @@
     "type": "public",
     "rule": "1 Ramadan",
     "_weekday": "Wed"
+  },
+  {
+    "date": "2018-05-31 00:00:00",
+    "start": "2018-05-30T16:00:00.000Z",
+    "end": "2018-05-31T16:00:00.000Z",
+    "name": "Hari Angkatan Bersenjata Diraja Brunei",
+    "type": "public",
+    "rule": "05-31",
+    "_weekday": "Thu"
   },
   {
     "date": "2018-06-01 00:00:00 -0600",

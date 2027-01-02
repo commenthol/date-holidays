@@ -139,10 +139,19 @@
     "date": "2029-10-01 00:00:00",
     "start": "2029-09-30T22:00:00.000Z",
     "end": "2029-10-01T22:00:00.000Z",
+    "name": "Botswana Day Holiday",
+    "type": "public",
+    "rule": "10-01",
+    "_weekday": "Mon"
+  },
+  {
+    "date": "2029-10-02 00:00:00",
+    "start": "2029-10-01T22:00:00.000Z",
+    "end": "2029-10-02T22:00:00.000Z",
     "name": "Public Holiday",
     "type": "public",
-    "rule": "substitutes 09-30 if saturday,sunday then next monday",
-    "_weekday": "Mon"
+    "rule": "substitutes 10-01 if sunday then next monday if monday then next tuesday",
+    "_weekday": "Tue"
   },
   {
     "date": "2029-12-25 00:00:00",

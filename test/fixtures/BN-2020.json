@@ -36,15 +36,6 @@
     "_weekday": "Sun"
   },
   {
-    "date": "2020-03-31 00:00:00",
-    "start": "2020-03-30T16:00:00.000Z",
-    "end": "2020-03-31T16:00:00.000Z",
-    "name": "Hari Angkatan Bersenjata Diraja Brunei",
-    "type": "public",
-    "rule": "03-31",
-    "_weekday": "Tue"
-  },
-  {
     "date": "2020-04-24 00:00:00 -0600",
     "start": "2020-04-23T10:00:00.000Z",
     "end": "2020-04-24T10:00:00.000Z",
@@ -69,6 +60,15 @@
     "name": "Hari Raya Aidil Fitri",
     "type": "public",
     "rule": "1 Shawwal P3D",
+    "_weekday": "Sun"
+  },
+  {
+    "date": "2020-05-31 00:00:00",
+    "start": "2020-05-30T16:00:00.000Z",
+    "end": "2020-05-31T16:00:00.000Z",
+    "name": "Hari Angkatan Bersenjata Diraja Brunei",
+    "type": "public",
+    "rule": "05-31",
     "_weekday": "Sun"
   },
   {
