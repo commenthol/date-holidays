@@ -9,13 +9,13 @@
     "_weekday": "Fri"
   },
   {
-    "date": "2027-01-07 00:00:00",
-    "start": "2027-01-07T00:00:00.000Z",
-    "end": "2027-01-08T00:00:00.000Z",
+    "date": "2027-01-08 00:00:00",
+    "start": "2027-01-08T00:00:00.000Z",
+    "end": "2027-01-09T00:00:00.000Z",
     "name": "Constitution Day",
     "type": "public",
-    "rule": "01-07 since 2019",
-    "_weekday": "Thu"
+    "rule": "01-07 and if Saturday, Sunday then next Monday since 2019",
+    "_weekday": "Fri"
   },
   {
     "date": "2027-03-06 00:00:00",
@@ -44,6 +44,15 @@
     "type": "public",
     "rule": "1 Shawwal and if Saturday, Sunday then next Monday",
     "_weekday": "Tue"
+  },
+  {
+    "date": "2027-03-10 00:00:00 -0600",
+    "start": "2027-03-09T18:00:00.000Z",
+    "end": "2027-03-10T18:00:00.000Z",
+    "name": "Shaqq Day",
+    "type": "public",
+    "rule": "2 Shawwal and if Saturday then next Monday if Sunday then next Tuesday since 2026",
+    "_weekday": "Wed"
   },
   {
     "date": "2027-03-26 00:00:00",
@@ -111,22 +120,22 @@
     "_weekday": "Mon"
   },
   {
-    "date": "2027-08-04 00:00:00",
-    "start": "2027-08-04T00:00:00.000Z",
-    "end": "2027-08-05T00:00:00.000Z",
-    "name": "Founders Day",
+    "date": "2027-07-02 00:00:00",
+    "start": "2027-07-02T00:00:00.000Z",
+    "end": "2027-07-03T00:00:00.000Z",
+    "name": "Republic Day",
     "type": "public",
-    "rule": "08-04 and if Saturday, Sunday then next Monday",
-    "_weekday": "Wed"
+    "rule": "07-01 and if Saturday, Sunday then next Monday since 2025",
+    "_weekday": "Fri"
   },
   {
-    "date": "2027-09-21 00:00:00",
-    "start": "2027-09-21T00:00:00.000Z",
-    "end": "2027-09-22T00:00:00.000Z",
-    "name": "Kwame Nkrumah Memorial Day",
+    "date": "2027-09-24 00:00:00",
+    "start": "2027-09-24T00:00:00.000Z",
+    "end": "2027-09-25T00:00:00.000Z",
+    "name": "Founder's Day",
     "type": "public",
-    "rule": "09-21 and if Saturday, Sunday then next Monday",
-    "_weekday": "Tue"
+    "rule": "09-21 and if Saturday, Sunday then next Monday since 2025",
+    "_weekday": "Fri"
   },
   {
     "date": "2027-12-03 00:00:00",
@@ -138,12 +147,21 @@
     "_weekday": "Fri"
   },
   {
+    "date": "2027-12-24 00:00:00",
+    "start": "2027-12-24T00:00:00.000Z",
+    "end": "2027-12-25T00:00:00.000Z",
+    "name": "Christmas Day",
+    "type": "public",
+    "rule": "substitutes 12-25 if Saturday then next Monday if Sunday then next Tuesday",
+    "_weekday": "Fri"
+  },
+  {
     "date": "2027-12-25 00:00:00",
     "start": "2027-12-25T00:00:00.000Z",
     "end": "2027-12-26T00:00:00.000Z",
     "name": "Christmas Day",
     "type": "public",
-    "rule": "12-25 and if Saturday then next Monday if Sunday then next Tuesday",
+    "rule": "12-25",
     "_weekday": "Sat"
   },
   {
@@ -152,27 +170,16 @@
     "end": "2027-12-27T00:00:00.000Z",
     "name": "Boxing Day",
     "type": "public",
-    "rule": "12-26 and if Saturday then next Monday if Sunday then next Tuesday",
+    "rule": "12-26",
     "_weekday": "Sun"
   },
   {
     "date": "2027-12-27 00:00:00",
     "start": "2027-12-27T00:00:00.000Z",
     "end": "2027-12-28T00:00:00.000Z",
-    "name": "Christmas Day (substitute day)",
+    "name": "Boxing Day",
     "type": "public",
-    "substitute": true,
-    "rule": "12-25 and if Saturday then next Monday if Sunday then next Tuesday",
+    "rule": "substitutes 12-26 if Saturday then next Monday if Sunday then next Tuesday",
     "_weekday": "Mon"
-  },
-  {
-    "date": "2027-12-28 00:00:00",
-    "start": "2027-12-28T00:00:00.000Z",
-    "end": "2027-12-29T00:00:00.000Z",
-    "name": "Boxing Day (substitute day)",
-    "type": "public",
-    "substitute": true,
-    "rule": "12-26 and if Saturday then next Monday if Sunday then next Tuesday",
-    "_weekday": "Tue"
   }
 ]
