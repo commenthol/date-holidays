@@ -94,7 +94,7 @@
     "start": "2027-05-27T03:00:00.000Z",
     "end": "2027-05-28T03:00:00.000Z",
     "name": "Corpo de Deus",
-    "type": "bank",
+    "type": "public",
     "rule": "easter 60",
     "_weekday": "Thu"
   },
