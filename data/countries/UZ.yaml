@@ -14,60 +14,207 @@ holidays:
       - Asia/Samarkand
       - Asia/Tashkent
     days:
-      01-01 and if saturday,sunday then next monday:
+      # Labour Code of 2022, Article 208, in force since 2023-04-30: a day off
+      # that falls on a non-working holiday moves to the next working day after
+      # the holiday. The Labour Code of 1995 (Article 131) had no such rule.
+      # Extra days off moved by presidential decree each year are not included.
+      # @source https://lex.uz/docs/6257288
+      # @source https://lex.uz/docs/-142859
+      01-01:
+        name:
+          uz: Yangi yil bayrami
+          ru: Новый год
+          en: New Year’s Day
+      substitutes 01-01 if saturday,sunday then next monday if is public holiday then next day omit saturday,sunday:
         substitute: true
         name:
           uz: Yangi yil bayrami
           ru: Новый год
           en: New Year’s Day
-      03-08 and if saturday,sunday then next monday:
+        active:
+          - from: "2023-04-30"
+      03-08:
+        name:
+          uz: Xalqaro xotin-qizlar kuni
+          ru: Международный женский день
+          en: International Women’s Day
+      substitutes 03-08 if saturday,sunday then next monday if is public holiday then next day omit saturday,sunday:
         substitute: true
         name:
           uz: Xalqaro xotin-qizlar kuni
           ru: Международный женский день
           en: International Women’s Day
-      03-21 and if saturday,sunday then next monday:
+        active:
+          - from: "2023-04-30"
+      # A day off since 1991, decree UP-143 of 1991-02-12
+      # @source https://lex.uz/docs/225316
+      03-21:
+        name:
+          uz: Navroʻz bayrami
+          ru: Праздник Навруз
+          en: Nowruz
+        active:
+          - from: "1991-01-01"
+      substitutes 03-21 if saturday,sunday then next monday if is public holiday then next day omit saturday,sunday:
         substitute: true
         name:
           uz: Navroʻz bayrami
           ru: Праздник Навруз
           en: Nowruz
-      05-09 and if saturday,sunday then next monday:
+        active:
+          - from: "2023-04-30"
+      # Victory Day in Law 669-XII of 1992-07-03, renamed by Law 772-I of 1999-04-15
+      # @source https://lex.uz/docs/102240
+      05-09 prior to 1999:
+        name:
+          uz: Gʻalaba kuni
+          ru: День Победы
+          en: Victory Day
+      05-09 since 1999:
+        name:
+          uz: Xotira va qadrlash kuni
+          ru: День памяти и почестей
+          en: Day of Memory and Honour
+      substitutes 05-09 if saturday,sunday then next monday if is public holiday then next day omit saturday,sunday:
         substitute: true
         name:
           uz: Xotira va qadrlash kuni
           ru: День памяти и почестей
           en: Day of Memory and Honour
-      09-01 and if saturday,sunday then next monday:
+        active:
+          - from: "2023-04-30"
+      # Law 669-XII of 1992-07-03
+      # @source https://lex.uz/docs/102240
+      09-01:
+        name:
+          uz: Mustaqillik kuni
+          ru: День независимости
+          en: Independence Day
+        active:
+          - from: "1992-01-01"
+      substitutes 09-01 if saturday,sunday then next monday if is public holiday then next day omit saturday,sunday:
         substitute: true
         name:
           uz: Mustaqillik kuni
           ru: День независимости
           en: Independence Day
-      10-01 and if saturday,sunday then next monday:
+        active:
+          - from: "2023-04-30"
+      # Added to Article 131 of the Labour Code of 1995 by Law 367-I of 1996-12-27
+      # @source https://lex.uz/docs/-142859
+      10-01:
+        name:
+          uz: Oʻqituvchi va murabbiylar kuni
+          ru: День учителя и наставника
+          en: Teachers and Mentors Day
+        active:
+          - from: "1997-01-01"
+      substitutes 10-01 if saturday,sunday then next monday if is public holiday then next day omit saturday,sunday:
         substitute: true
         name:
           uz: Oʻqituvchi va murabbiylar kuni
           ru: День учителя и наставника
           en: Teachers and Mentors Day
-      12-08 and if saturday,sunday then next monday:
+        active:
+          - from: "2023-04-30"
+      # Law 724-XII, passed on 1992-12-08, the day the Constitution was adopted
+      # @source https://lex.uz/docs/20740
+      12-08:
+        name:
+          uz: Konstitutsiya kuni
+          ru: День Конституции
+          en: Constitution Day
+        active:
+          - from: "1993-01-01"
+      substitutes 12-08 if saturday,sunday then next monday if is public holiday then next day omit saturday,sunday:
         substitute: true
         name:
           uz: Konstitutsiya kuni
           ru: День Конституции
           en: Constitution Day
-      1 Shawwal and if saturday,sunday then next monday:
+        active:
+          - from: "2023-04-30"
+      # The President sets the first day of each Eid every year by resolution, on
+      # the advice of the Muslim Board of Uzbekistan, a few days before it.
+      # The dates below are those resolutions where they differ from the calculated date.
+      # Day off since 1992, decree UP-368 of 1992-03-27
+      # @source https://lex.uz/docs/239372
+      1 Shawwal:
+        name:
+          uz: Roʻza hayiti
+          ru: Руза хайит
+          en: Eid al-Fitr
+        active:
+          - from: "1992-01-01"
+        disable:
+          - "2009-09-20"
+          - "2011-08-30"
+          - "2013-08-08"
+          - "2015-07-17"
+          - "2017-06-25"
+          - "2019-06-04"
+        enable:
+          # @source https://lex.uz/docs/-1535942
+          - "2009-09-21"
+          # resolution of 2011-08-25, not on lex.uz, published by the state news agency UzA
+          # @source https://uza.uz/posts/110482
+          - "2011-08-31"
+          # @source https://lex.uz/docs/-2219963
+          - "2013-08-09"
+          # resolution of 2015-07-14, not on lex.uz, published by the state news agency UzA
+          # @source https://uza.uz/posts/110677
+          - "2015-07-18"
+          # @source https://lex.uz/docs/-3238672
+          - "2017-06-26"
+          # @source https://lex.uz/docs/-4358658
+          - "2019-06-05"
+      substitutes 1 Shawwal if saturday,sunday then next monday if is public holiday then next day omit saturday,sunday:
         substitute: true
         name:
           uz: Roʻza hayiti
           ru: Руза хайит
           en: Eid al-Fitr
-      10 Dhu al-Hijjah and if saturday,sunday then next monday:
+        active:
+          - from: "2023-04-30"
+      # Day off since 1991, decree UP-221 of 1991-06-20
+      # @source https://lex.uz/docs/190497
+      10 Dhu al-Hijjah:
+        name:
+          uz: Qurbon hayiti
+          ru: Курбан хайит
+          en: Eid al-Adha
+        active:
+          - from: "1991-01-01"
+        disable:
+          - "2006-12-31"
+          - "2007-12-20"
+          - "2015-09-23"
+          - "2016-09-11"
+        enable:
+          # @source https://lex.uz/docs/-2349154
+          - "2006-12-30"
+          # @source https://lex.uz/docs/-2354725
+          - "2007-12-19"
+          # resolution of 2015-09-18, not on lex.uz, published by the state news agency UzA
+          # @source https://uza.uz/posts/110685
+          - "2015-09-24"
+          # @source https://lex.uz/docs/-3132004
+          - "2016-09-12"
+      # 2006 has two Eid al-Adha. Moving the second one drops the whole year
+      # from the rule above, so the first one keeps its calculated date here.
+      "2006-01-10":
+        name:
+          uz: Qurbon hayiti
+          ru: Курбан хайит
+          en: Eid al-Adha
+      substitutes 10 Dhu al-Hijjah if saturday,sunday then next monday if is public holiday then next day omit saturday,sunday:
         substitute: true
         name:
           uz: Qurbon hayiti
           ru: Курбан хайит
           en: Eid al-Adha
+        active:
+          - from: "2023-04-30"
     # states:
     #   AN:
     #     name: Andijan
