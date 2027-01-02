@@ -87,7 +87,7 @@
     "start": "2021-04-03T16:00:00.000Z",
     "end": "2021-04-04T16:00:00.000Z",
     "name": "Easter Sunday",
-    "type": "public",
+    "type": "observance",
     "rule": "easter",
     "_weekday": "Sun"
   },
@@ -224,9 +224,9 @@
     "start": "2021-11-01T16:00:00.000Z",
     "end": "2021-11-02T16:00:00.000Z",
     "name": "All Souls’ Day",
-    "type": "optional",
-    "note": "Non-working Day",
-    "rule": "11-02",
+    "type": "observance",
+    "note": "Special working day",
+    "rule": "2021-11-02",
     "_weekday": "Tue"
   },
   {
@@ -253,9 +253,9 @@
     "start": "2021-12-23T16:00:00.000Z",
     "end": "2021-12-24T16:00:00.000Z",
     "name": "Christmas Eve",
-    "type": "optional",
-    "note": "Non-working Day",
-    "rule": "12-24",
+    "type": "observance",
+    "note": "Special working day",
+    "rule": "2021-12-24",
     "_weekday": "Fri"
   },
   {
@@ -281,9 +281,9 @@
     "start": "2021-12-30T16:00:00.000Z",
     "end": "2021-12-31T16:00:00.000Z",
     "name": "New Year’s Eve",
-    "type": "optional",
-    "note": "Non-working Day",
-    "rule": "12-31",
+    "type": "observance",
+    "note": "Special working day",
+    "rule": "2021-12-31",
     "_weekday": "Fri"
   }
 ]

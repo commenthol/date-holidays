@@ -9,6 +9,16 @@
     "_weekday": "Fri"
   },
   {
+    "date": "2016-01-02 00:00:00",
+    "start": "2016-01-01T16:00:00.000Z",
+    "end": "2016-01-02T16:00:00.000Z",
+    "name": "Additional special non-working day",
+    "type": "optional",
+    "note": "Non-working Day",
+    "rule": "2016-01-02",
+    "_weekday": "Sat"
+  },
+  {
     "date": "2016-01-23 00:00:00",
     "start": "2016-01-22T16:00:00.000Z",
     "end": "2016-01-23T16:00:00.000Z",
@@ -87,7 +97,7 @@
     "start": "2016-03-26T16:00:00.000Z",
     "end": "2016-03-27T16:00:00.000Z",
     "name": "Easter Sunday",
-    "type": "public",
+    "type": "observance",
     "rule": "easter",
     "_weekday": "Sun"
   },
@@ -117,6 +127,16 @@
     "type": "public",
     "rule": "05-01",
     "_weekday": "Sun"
+  },
+  {
+    "date": "2016-05-09 00:00:00",
+    "start": "2016-05-08T16:00:00.000Z",
+    "end": "2016-05-09T16:00:00.000Z",
+    "name": "Election Day",
+    "type": "optional",
+    "note": "Non-working Day",
+    "rule": "2016-05-09",
+    "_weekday": "Mon"
   },
   {
     "date": "2016-06-12 00:00:00",
@@ -174,13 +194,13 @@
     "_weekday": "Mon"
   },
   {
-    "date": "2016-09-11 00:00:00 -0600",
-    "start": "2016-09-10T10:00:00.000Z",
-    "end": "2016-09-11T10:00:00.000Z",
+    "date": "2016-09-12 00:00:00",
+    "start": "2016-09-11T16:00:00.000Z",
+    "end": "2016-09-12T16:00:00.000Z",
     "name": "Feast of the Sacrifice (Eid al-Adha)",
     "type": "public",
     "rule": "10 Dhu al-Hijjah",
-    "_weekday": "Sun"
+    "_weekday": "Mon"
   },
   {
     "date": "2016-09-15 00:00:00",
@@ -201,6 +221,16 @@
     "_weekday": "Sun"
   },
   {
+    "date": "2016-10-31 00:00:00",
+    "start": "2016-10-30T16:00:00.000Z",
+    "end": "2016-10-31T16:00:00.000Z",
+    "name": "Additional special non-working day",
+    "type": "optional",
+    "note": "Non-working Day",
+    "rule": "2016-10-31",
+    "_weekday": "Mon"
+  },
+  {
     "date": "2016-11-01 00:00:00",
     "start": "2016-10-31T16:00:00.000Z",
     "end": "2016-11-01T16:00:00.000Z",
@@ -211,16 +241,6 @@
     "_weekday": "Tue"
   },
   {
-    "date": "2016-11-02 00:00:00",
-    "start": "2016-11-01T16:00:00.000Z",
-    "end": "2016-11-02T16:00:00.000Z",
-    "name": "All Souls’ Day",
-    "type": "optional",
-    "note": "Non-working Day",
-    "rule": "11-02",
-    "_weekday": "Wed"
-  },
-  {
     "date": "2016-11-30 00:00:00",
     "start": "2016-11-29T16:00:00.000Z",
     "end": "2016-11-30T16:00:00.000Z",
@@ -228,16 +248,6 @@
     "type": "public",
     "rule": "11-30",
     "_weekday": "Wed"
-  },
-  {
-    "date": "2016-12-08 00:00:00",
-    "start": "2016-12-07T16:00:00.000Z",
-    "end": "2016-12-08T16:00:00.000Z",
-    "name": "Feast of the Immaculate Conception of the Blessed Virgin Mary",
-    "type": "optional",
-    "note": "Non-working Day",
-    "rule": "12-08",
-    "_weekday": "Thu"
   },
   {
     "date": "2016-12-11 00:00:00 -0600",
@@ -266,6 +276,16 @@
     "type": "public",
     "rule": "12-25",
     "_weekday": "Sun"
+  },
+  {
+    "date": "2016-12-26 00:00:00",
+    "start": "2016-12-25T16:00:00.000Z",
+    "end": "2016-12-26T16:00:00.000Z",
+    "name": "Additional special non-working day",
+    "type": "optional",
+    "note": "Non-working Day",
+    "rule": "2016-12-26",
+    "_weekday": "Mon"
   },
   {
     "date": "2016-12-30 00:00:00",
