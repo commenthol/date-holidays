@@ -22,7 +22,7 @@
     "start": "2017-05-26T14:00:00.000Z",
     "end": "2017-05-27T14:00:00.000Z",
     "name": "اليوم الأول من رمضان",
-    "type": "public",
+    "type": "observance",
     "rule": "1 Ramadan",
     "_weekday": "Sat"
   },
@@ -34,6 +34,15 @@
     "type": "public",
     "rule": "1 Shawwal P3D",
     "_weekday": "Sun"
+  },
+  {
+    "date": "2017-08-31 00:00:00 -0600",
+    "start": "2017-08-30T14:00:00.000Z",
+    "end": "2017-08-31T14:00:00.000Z",
+    "name": "يوم عرفة",
+    "type": "public",
+    "rule": "9 Dhu al-Hijjah",
+    "_weekday": "Thu"
   },
   {
     "date": "2017-09-01 00:00:00 -0600",

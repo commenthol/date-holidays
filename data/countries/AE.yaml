@@ -1,3 +1,4 @@
+# @source https://u.ae/en/information-and-services/public-holidays-and-religious-affairs/public-holidays
 # @attrib https://en.wikipedia.org/wiki/Public_holidays_in_the_United_Arab_Emirates
 holidays:
   AE:
@@ -18,16 +19,25 @@ holidays:
         name:
           en: National Day
           ar: اليوم الوطني
+      12-03 since 2019:
+        name:
+          en: National Day
+          ar: اليوم الوطني
       1 Muharram:
         _name: 1 Muharram
       1 Shawwal P3D:
         _name: 1 Shawwal
+      9 Dhu al-Hijjah:
+        _name: 9 Dhu al-Hijjah
       10 Dhu al-Hijjah P3D:
         _name: 10 Dhu al-Hijjah
       27 Rajab:
         _name: 27 Rajab
+        active:
+          - to: 2019-01-01
       1 Ramadan:
         _name: 1 Ramadan
+        type: observance
       12 Rabi al-awwal:
         _name: 12 Rabi al-awwal
     # states:
