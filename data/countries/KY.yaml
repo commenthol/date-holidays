@@ -1,6 +1,6 @@
 holidays:
   KY:
-    # @source https://www.gov.ky/calendar/public-holidays
+    # @source https://gov.ky/public-holidays
     names:
       en: Cayman Islands
     langs:
@@ -24,22 +24,52 @@ holidays:
         type: observance
       easter 1:
         _name: easter 1
+      1st Monday in May:
+        name:
+          en: Emancipation Day
+        active:
+          - from: 2024
       3rd Monday in May:
         name:
           en: Discovery Day
       1st Monday in July:
         name:
           en: Constitution Day
+      # @source https://gov.ky/w/public-holidays-order-2026-lg63-s1
+      2nd Monday in October:
+        name:
+          en: National Day of Wellness
+        active:
+          - from: 2027
+      # Monday after the 2nd Sunday in November
+      monday after 11-09:
+        name:
+          en: Remembrance Day
       12-25:
         _name: 12-25
+      substitutes 12-25 if saturday then next monday if sunday then next tuesday:
+        _name: 12-25
+        substitute: true
       12-26:
         _name: 12-26
+      substitutes 12-26 if saturday then next monday if sunday then next tuesday:
+        _name: 12-26
+        substitute: true
       # General Election Day
       "2017-05-24":
         name: General Election Day
       "2021-04-14":
         name: General Election Day
-      # Queen's Birthday
+      # @source https://legislation.gov.ky/cms/images/LEGISLATION/SUBORDINATE/2025/2025-0015/2025-0015_SL%2015%20of%202025.pdf
+      "2025-04-30":
+        name: General Election Day
+      "2023-05-08":
+        name:
+          en: King Charles III’s Coronation
+      # Sovereign's Birthday, confirmed every year
+      "2015-06-15":
+        name:
+          en: Queen’s Birthday
       "2016-06-13":
         name:
           en: Queen’s Birthday
@@ -63,13 +93,13 @@ holidays:
           en: Queen’s Birthday
       "2023-06-19":
         name:
-          en: Queen’s Birthday
+          en: King’s Birthday
       "2024-06-17":
         name:
-          en: Queen’s Birthday
-      "2025-06-16":
+          en: King’s Birthday
+      "2025-06-23":
         name:
-          en: Queen’s Birthday
+          en: King’s Birthday
       "2026-06-15":
         name:
-          en: Queen’s Birthday
+          en: King’s Birthday

@@ -63,12 +63,12 @@
     "_weekday": "Mon"
   },
   {
-    "date": "2026-06-12 00:00:00",
-    "start": "2026-06-11T23:00:00.000Z",
-    "end": "2026-06-12T23:00:00.000Z",
+    "date": "2026-06-05 00:00:00",
+    "start": "2026-06-04T23:00:00.000Z",
+    "end": "2026-06-05T23:00:00.000Z",
     "name": "Tourist Trophy, Senior Race Day",
     "type": "public",
-    "rule": "2nd friday in June",
+    "rule": "friday after 06-05",
     "_weekday": "Fri"
   },
   {
@@ -86,8 +86,27 @@
     "end": "2026-07-05T23:00:00.000Z",
     "name": "Tynwald Day",
     "type": "public",
-    "rule": "07-05",
+    "rule": "07-05 and if saturday, sunday then next monday",
     "_weekday": "Sun"
+  },
+  {
+    "date": "2026-07-06 00:00:00",
+    "start": "2026-07-05T23:00:00.000Z",
+    "end": "2026-07-06T23:00:00.000Z",
+    "name": "Tynwald Day (substitute day)",
+    "type": "public",
+    "substitute": true,
+    "rule": "07-05 and if saturday, sunday then next monday",
+    "_weekday": "Mon"
+  },
+  {
+    "date": "2026-08-31 00:00:00",
+    "start": "2026-08-30T23:00:00.000Z",
+    "end": "2026-08-31T23:00:00.000Z",
+    "name": "Summer bank holiday",
+    "type": "public",
+    "rule": "1st monday before 09-01",
+    "_weekday": "Mon"
   },
   {
     "date": "2026-12-25 00:00:00",

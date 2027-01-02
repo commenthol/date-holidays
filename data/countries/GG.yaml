@@ -1,4 +1,5 @@
 holidays:
+  # @source https://www.gov.gg/holidaydates
   GG:
     names:
       en: Guernsey
@@ -13,3 +14,6 @@ holidays:
       05-09:
         name:
           en: Liberation Day
+      1st monday before 09-01:
+        name:
+          en: Summer bank holiday

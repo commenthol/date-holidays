@@ -1,4 +1,5 @@
 holidays:
+  # @source https://www.gov.im/categories/home-and-neighbourhood/bank-holidays
   IM:
     names:
       en: Isle of Man
@@ -12,6 +13,24 @@ holidays:
       2nd friday in June:
         name:
           en: "Tourist Trophy, Senior Race Day"
-      07-05:
+        active:
+          - to: 2019
+      # Friday of the week after the Spring bank holiday
+      friday after 06-05:
+        name:
+          en: "Tourist Trophy, Senior Race Day"
+        active:
+          - from: 2019
+        disable: # races were cancelled
+          - "2020-06-05"
+          - "2021-06-11"
+        enable:
+          - "2020-08-28"
+          - "2021-08-27"
+      07-05 and if saturday, sunday then next monday:
+        substitute: true
         name:
           en: Tynwald Day
+      1st monday before 09-01:
+        name:
+          en: Summer bank holiday

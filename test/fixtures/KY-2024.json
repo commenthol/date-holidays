@@ -54,6 +54,15 @@
     "_weekday": "Mon"
   },
   {
+    "date": "2024-05-06 00:00:00",
+    "start": "2024-05-06T05:00:00.000Z",
+    "end": "2024-05-07T05:00:00.000Z",
+    "name": "Emancipation Day",
+    "type": "public",
+    "rule": "1st Monday in May",
+    "_weekday": "Mon"
+  },
+  {
     "date": "2024-05-20 00:00:00",
     "start": "2024-05-20T05:00:00.000Z",
     "end": "2024-05-21T05:00:00.000Z",
@@ -66,7 +75,7 @@
     "date": "2024-06-17 00:00:00",
     "start": "2024-06-17T05:00:00.000Z",
     "end": "2024-06-18T05:00:00.000Z",
-    "name": "Queen’s Birthday",
+    "name": "King’s Birthday",
     "type": "public",
     "rule": "2024-06-17",
     "_weekday": "Mon"
@@ -78,6 +87,15 @@
     "name": "Constitution Day",
     "type": "public",
     "rule": "1st Monday in July",
+    "_weekday": "Mon"
+  },
+  {
+    "date": "2024-11-11 00:00:00",
+    "start": "2024-11-11T05:00:00.000Z",
+    "end": "2024-11-12T05:00:00.000Z",
+    "name": "Remembrance Day",
+    "type": "public",
+    "rule": "monday after 11-09",
     "_weekday": "Mon"
   },
   {

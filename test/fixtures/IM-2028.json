@@ -78,7 +78,7 @@
     "end": "2028-06-09T23:00:00.000Z",
     "name": "Tourist Trophy, Senior Race Day",
     "type": "public",
-    "rule": "2nd friday in June",
+    "rule": "friday after 06-05",
     "_weekday": "Fri"
   },
   {
@@ -96,8 +96,17 @@
     "end": "2028-07-05T23:00:00.000Z",
     "name": "Tynwald Day",
     "type": "public",
-    "rule": "07-05",
+    "rule": "07-05 and if saturday, sunday then next monday",
     "_weekday": "Wed"
+  },
+  {
+    "date": "2028-08-28 00:00:00",
+    "start": "2028-08-27T23:00:00.000Z",
+    "end": "2028-08-28T23:00:00.000Z",
+    "name": "Summer bank holiday",
+    "type": "public",
+    "rule": "1st monday before 09-01",
+    "_weekday": "Mon"
   },
   {
     "date": "2028-12-25 00:00:00",
