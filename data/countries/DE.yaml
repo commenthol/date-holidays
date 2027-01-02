@@ -15,6 +15,10 @@ holidays:
       02-14:
         _name: 02-14
         type: observance
+      # @source https://www.bpb.de/kurz-knapp/hintergrund-aktuell/576012/internationaler-frauentag-2026/
+      03-08:
+        _name: 03-08
+        type: observance
       easter -52:
         name:
           de: Weiberfastnacht
@@ -123,10 +127,8 @@ holidays:
       BE:
         name: Berlin
         days:
-          03-08:
+          03-08 since 2019:
             _name: 03-08
-            active:
-              - from: 2019-01-01
           easter:
             _name: easter
             type: observance
