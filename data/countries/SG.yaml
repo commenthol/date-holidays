@@ -76,6 +76,7 @@ holidays:
           # @source https://publicholidays.sg/
           - "2028-02-27"
       "2028-02-28":
+        _name: 1 Shawwal
         substitute: true
         name:
           en: Hari Raya Puasa
