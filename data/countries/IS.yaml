@@ -47,7 +47,8 @@ holidays:
         _name: easter
       easter 1:
         _name: easter 1
-      thursday after 04-18:
+      # @source https://reykjavik.is/frettir/2024/sumardagurinn-fyrsti-barnamenningin-blomstrar-i-borginni
+      thursday after 04-19:
         name:
           is: Sumardagurinn fyrsti
           en: First Day of Summer

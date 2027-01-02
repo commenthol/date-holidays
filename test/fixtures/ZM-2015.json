@@ -9,12 +9,22 @@
     "_weekday": "Thu"
   },
   {
+    "date": "2015-03-08 00:00:00",
+    "start": "2015-03-07T22:00:00.000Z",
+    "end": "2015-03-08T22:00:00.000Z",
+    "name": "Women’s Day",
+    "type": "public",
+    "rule": "03-08 and if sunday then next monday since 2008",
+    "_weekday": "Sun"
+  },
+  {
     "date": "2015-03-09 00:00:00",
     "start": "2015-03-08T22:00:00.000Z",
     "end": "2015-03-09T22:00:00.000Z",
-    "name": "Women’s Day",
+    "name": "Women’s Day (substitute day)",
     "type": "public",
-    "rule": "03-09",
+    "substitute": true,
+    "rule": "03-08 and if sunday then next monday since 2008",
     "_weekday": "Mon"
   },
   {
@@ -87,25 +97,6 @@
     "name": "Farmers’ Day",
     "type": "public",
     "rule": "1st monday in August",
-    "_weekday": "Mon"
-  },
-  {
-    "date": "2015-10-18 00:00:00",
-    "start": "2015-10-17T22:00:00.000Z",
-    "end": "2015-10-18T22:00:00.000Z",
-    "name": "National Day of Prayers",
-    "type": "public",
-    "rule": "10-18 and if sunday then next monday",
-    "_weekday": "Sun"
-  },
-  {
-    "date": "2015-10-19 00:00:00",
-    "start": "2015-10-18T22:00:00.000Z",
-    "end": "2015-10-19T22:00:00.000Z",
-    "name": "National Day of Prayers (substitute day)",
-    "type": "public",
-    "substitute": true,
-    "rule": "10-18 and if sunday then next monday",
     "_weekday": "Mon"
   },
   {

@@ -1,6 +1,7 @@
 # @source https://psc.gov.vu/index.php/fr/jours-feries
 # @source https://www.jours-feries.com/country/Vanuatu_184.htm
 # @source http://joursferies-fr.blogspot.com/2019/02/jours-feries-vanuatu.html
+# @source https://web.archive.org/web/20250419062251/https://gov.vu/index.php/events/holidays
 # @source https://www.vfsc.vu/wp-content/uploads/2021/01/Public-Holidays-2021.pdf
 holidays:
   VU:
@@ -19,8 +20,9 @@ holidays:
         _name: 01-01
       02-21:
         name: Mémoire du père de l'indépendance Rév. Dr. W.H. Lini
-      02-22:
-        _name: Public Holiday
+      "2021-02-22":
+        substitute: true
+        name: Mémoire du père de l'indépendance Rév. Dr. W.H. Lini
       03-05:
         name: Fête des chefs coutumiers
       easter -2:
@@ -37,18 +39,20 @@ holidays:
         _name: Independence Day
       08-15:
         _name: 08-15
-      08-16:
-        _name: Public Holiday
+      "2021-08-16":
+        substitute: true
+        _name: 08-15
       10-05:
         _name: Constitution Day
-      10-29:
+      11-29:
         name: Jour de l'Unité
       12-25:
         _name: 12-25
       12-26:
         name: Fête de Famille
-      12-27:
-        _name: Public Holiday
+      "2021-12-27":
+        substitute: true
+        name: Fête de Famille
 #    states:
 #      MAP:
 #        name: Malampa

@@ -60,7 +60,7 @@
     "start": "2025-04-20T04:00:00.000Z",
     "end": "2025-04-21T04:00:00.000Z",
     "name": "Easter Sunday",
-    "type": "public",
+    "type": "observance",
     "rule": "easter",
     "_weekday": "Sun"
   },
@@ -69,7 +69,7 @@
     "start": "2025-04-21T04:00:00.000Z",
     "end": "2025-04-22T04:00:00.000Z",
     "name": "Easter Monday",
-    "type": "observance",
+    "type": "public",
     "rule": "easter 1",
     "_weekday": "Mon"
   },

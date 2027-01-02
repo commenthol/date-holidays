@@ -13,7 +13,9 @@ holidays:
       01-01 and if sunday then next monday:
         substitute: true
         _name: 01-01
-      03-09:
+      # @source https://web.archive.org/web/20260618090525/https://media.zambialii.org/media/legislation/40206/source_file/4ae8f8a36bdf2102/zm-act-si-2007-33-publication-document.pdf
+      03-08 and if sunday then next monday since 2008:
+        substitute: true
         name:
           en: Women’s Day
       03-12 and if sunday then next monday:
@@ -41,11 +43,12 @@ holidays:
         name:
           en: Farmers’ Day
       # @source https://www.lusakatimes.com/2021/07/07/april-28-declared-holiday-in-honour-of-the-late-dr-kaunda/
-      04-28 since 2022 and if sunday then next monday:
+      04-28 and if sunday then next monday since 2022:
         substitute: true
         name:
           en: Kenneth Kaunda Day
-      10-18 and if sunday then next monday:
+      # @source https://web.archive.org/web/20260619040408/https://media.zambialii.org/media/legislation/41471/source_file/c067d60ca47e5b94/zm-act-si-2015-78-publication-document.pdf
+      10-18 and if sunday then next monday since 2016 and prior to 2026:
         substitute: true
         name:
           en: National Day of Prayers
@@ -55,3 +58,8 @@ holidays:
       12-25 and if sunday then next monday:
         substitute: true
         _name: 12-25
+      # @source https://web.archive.org/web/20261010150533/https://www.mwebantu.com/18th-october-2026-will-not-be-observed-as-a-public-holiday-says-government/
+      12-29 and if sunday then next monday since 2026:
+        substitute: true
+        name:
+          en: National Day of Prayer and Christian Heritage

@@ -9,13 +9,13 @@
     "_weekday": "Mon"
   },
   {
-    "date": "2029-03-09 00:00:00",
-    "start": "2029-03-08T22:00:00.000Z",
-    "end": "2029-03-09T22:00:00.000Z",
+    "date": "2029-03-08 00:00:00",
+    "start": "2029-03-07T22:00:00.000Z",
+    "end": "2029-03-08T22:00:00.000Z",
     "name": "Women’s Day",
     "type": "public",
-    "rule": "03-09",
-    "_weekday": "Fri"
+    "rule": "03-08 and if sunday then next monday since 2008",
+    "_weekday": "Thu"
   },
   {
     "date": "2029-03-12 00:00:00",
@@ -50,7 +50,7 @@
     "end": "2029-04-28T22:00:00.000Z",
     "name": "Kenneth Kaunda Day",
     "type": "public",
-    "rule": "04-28 since 2022 and if sunday then next monday",
+    "rule": "04-28 and if sunday then next monday since 2022",
     "_weekday": "Sat"
   },
   {
@@ -99,15 +99,6 @@
     "_weekday": "Mon"
   },
   {
-    "date": "2029-10-18 00:00:00",
-    "start": "2029-10-17T22:00:00.000Z",
-    "end": "2029-10-18T22:00:00.000Z",
-    "name": "National Day of Prayers",
-    "type": "public",
-    "rule": "10-18 and if sunday then next monday",
-    "_weekday": "Thu"
-  },
-  {
     "date": "2029-10-24 00:00:00",
     "start": "2029-10-23T22:00:00.000Z",
     "end": "2029-10-24T22:00:00.000Z",
@@ -124,5 +115,14 @@
     "type": "public",
     "rule": "12-25 and if sunday then next monday",
     "_weekday": "Tue"
+  },
+  {
+    "date": "2029-12-29 00:00:00",
+    "start": "2029-12-28T22:00:00.000Z",
+    "end": "2029-12-29T22:00:00.000Z",
+    "name": "National Day of Prayer and Christian Heritage",
+    "type": "public",
+    "rule": "12-29 and if sunday then next monday since 2026",
+    "_weekday": "Sat"
   }
 ]
