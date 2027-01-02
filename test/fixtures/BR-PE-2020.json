@@ -45,13 +45,13 @@
     "_weekday": "Wed"
   },
   {
-    "date": "2020-03-01 00:00:00",
-    "start": "2020-03-01T03:00:00.000Z",
-    "end": "2020-03-02T03:00:00.000Z",
+    "date": "2020-03-06 00:00:00",
+    "start": "2020-03-06T03:00:00.000Z",
+    "end": "2020-03-07T03:00:00.000Z",
     "name": "Revolução Pernambucana de 1817",
     "type": "public",
-    "rule": "1st sunday in March",
-    "_weekday": "Sun"
+    "rule": "03-06",
+    "_weekday": "Fri"
   },
   {
     "date": "2020-04-10 00:00:00",
