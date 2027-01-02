@@ -49,7 +49,7 @@
     "start": "2026-04-02T03:00:00.000Z",
     "end": "2026-04-03T03:00:00.000Z",
     "name": "Jueves Santo",
-    "type": "public",
+    "type": "observance",
     "rule": "easter -3",
     "_weekday": "Thu"
   },
@@ -58,7 +58,7 @@
     "start": "2026-04-03T03:00:00.000Z",
     "end": "2026-04-04T03:00:00.000Z",
     "name": "Viernes Santo",
-    "type": "public",
+    "type": "observance",
     "rule": "easter -2",
     "_weekday": "Fri"
   },

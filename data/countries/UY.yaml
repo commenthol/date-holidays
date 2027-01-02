@@ -2,6 +2,7 @@ holidays:
   # @source http://www.parlamento.gub.uy/leyes/AccesoTextoLey.asp?Ley=14977
   # @source http://www.parlamento.gub.uy/leyes/AccesoTextoLey.asp?Ley=16805
   # @source http://www.parlamento.gub.uy/leyes/AccesoTextoLey.asp?Ley=17414
+  # @source https://www.gub.uy/ministerio-trabajo-seguridad-social/institucional/derecho-laboral-uruguayo/feriados
   UY:
     names:
       es: Uruguay
@@ -30,8 +31,10 @@ holidays:
         type: observance
       easter -3:
         _name: easter -3
+        type: observance
       easter -2:
         _name: easter -2
+        type: observance
       easter:
         _name: easter
         type: observance
