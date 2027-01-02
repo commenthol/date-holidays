@@ -238,12 +238,19 @@ holidays:
       JK:
         name: Jammu and Kashmir
         days:
-          07-13:
+          # @source https://jkgad.nic.in/common/showOrder.aspx?actCode=O35349#page=2
+          # @source https://obps.jk.gov.in/BPAMSClient/HomePageHtml/HolidayOrder.pdf#page=2
+          07-13 prior to 2020:
             name:
-              en: Bhanu Jayanti / Martyrs’ Day
-              hi: भानु जयंती / शहीद दिवस
-              ta: பானு ஜெயந்தி / தியாகிகள் தினம்
-            note: Birth anniversary of Bhanubhakta Acharya in Sikkim; Commemorates people killed in 1931 protests in Jammu and Kashmir
+              en: Martyrs’ Day
+              hi: शहीद दिवस
+              ta: தியாகிகள் தினம்
+            note: Commemorates people killed in 1931 protests in Jammu and Kashmir
+          10-26 since 2020:
+            name:
+              en: Accession Day
+              hi: विलय दिवस
+              ta: இணைப்பு தினம்
       KA:
         name: Karnataka
         days:
