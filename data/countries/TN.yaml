@@ -18,24 +18,30 @@ holidays:
       01-01:
         _name: 01-01
       01-14:
+        active:
+          - from: "2012-01-01"
+            to: "2022-01-01"
         name:
           fr: Fête de la Révolution et de la Jeunesse
           ar: "عيد الثورة و الشباب"
+          en: Revolution and Youth Day
       03-20:
         name:
           fr: Fête de l'indépendance
           ar: "عيد الإستقلال"
+          en: Independence Day
       04-09:
         name:
           fr: Journée des Martyrs
           ar: "عيد الشهداء"
+          en: Martyrs' Day
       12 Rabi al-awwal:
         _name: 12 Rabi al-awwal
       1 Muharram:
         _name: 1 Muharram
-      1 Shawwal:
+      1 Shawwal P3D:
         _name: 1 Shawwal
-      10 Dhu al-Hijjah:
+      10 Dhu al-Hijjah P2D:
         _name: 10 Dhu al-Hijjah
       05-01:
         _name: 05-01
@@ -43,14 +49,24 @@ holidays:
         name:
           fr: Fête de la République
           ar: "عيد الجمهورية"
+          en: Republic Day
       08-13:
         name:
           fr: Fête de la Femme et de la Famille
           ar: "عيد المرأة"
+          en: Women's Day
       10-15:
         name:
           fr: Fête de l'Évacuation
           ar: "عيد الجلاء"
+          en: Evacuation Day
+      12-17:
+        active:
+          - from: "2021-01-01"
+        name:
+          fr: Fête de la Révolution
+          ar: "عيد الثورة"
+          en: Revolution Day
 
 #    states:
 #      '11':
