@@ -606,12 +606,7 @@ holidays:
             _name: easter 60
           08-15:
             _name: 08-15
-          monday after 3rd sunday after 09-01:
-            name:
-              de: Bettagsmontag
-              fr: Lundi du Jeûne Fédéral
-              en: Monday after Federal Day of Thanksgiving, Repentance and Prayer
-            type: bank
+          3rd sunday after 09-01: false
           11-01:
             _name: 11-01
           12-08:
