@@ -32,8 +32,19 @@ holidays:
         _name: orthodox 1
       05-01 if sunday then next tuesday:
         _name: 05-01
+      # If Orthodox Easter falls on May 2nd, the substitute day for Labour Day
+      # collides with Easter Monday and moves to Tuesday May 4th.
+      # @source https://www.paragraf.rs/dnevne-vesti/030321/030321-vest7.html
       05-02 if sunday then next monday:
         _name: 05-01
+        disable:
+          - "2021-05-03"
+          - "2027-05-03"
+          - "2032-05-03"
+        enable:
+          - "2021-05-04"
+          - "2027-05-04"
+          - "2032-05-04"
       11-11 if sunday then next monday:
         name:
           sr: Дан примирја
