@@ -1,5 +1,14 @@
 [
   {
+    "date": "2020-01-01 00:00:00",
+    "start": "2019-12-31T19:00:00.000Z",
+    "end": "2020-01-01T19:00:00.000Z",
+    "name": "New Year’s Day",
+    "type": "bank",
+    "rule": "01-01",
+    "_weekday": "Wed"
+  },
+  {
     "date": "2020-02-05 00:00:00",
     "start": "2020-02-04T19:00:00.000Z",
     "end": "2020-02-05T19:00:00.000Z",
@@ -45,13 +54,23 @@
     "_weekday": "Thu"
   },
   {
-    "date": "2020-07-31 00:00:00 -0600",
-    "start": "2020-07-30T13:00:00.000Z",
-    "end": "2020-08-02T13:00:00.000Z",
+    "date": "2020-07-01 00:00:00",
+    "start": "2020-06-30T19:00:00.000Z",
+    "end": "2020-07-01T19:00:00.000Z",
+    "name": "بینک تعطیل",
+    "type": "bank",
+    "note": "Banks are closed to the public at the start of the fiscal year",
+    "rule": "07-01",
+    "_weekday": "Wed"
+  },
+  {
+    "date": "2020-08-01 00:00:00",
+    "start": "2020-07-31T19:00:00.000Z",
+    "end": "2020-08-03T19:00:00.000Z",
     "name": "Feast of the Sacrifice (Eid al-Adha)",
     "type": "public",
-    "rule": "10 Dhu al-Hijjah P3D",
-    "_weekday": "Fri"
+    "rule": "2020-08-01 P3D",
+    "_weekday": "Sat"
   },
   {
     "date": "2020-08-14 00:00:00",
@@ -97,5 +116,15 @@
     "type": "public",
     "rule": "12-25",
     "_weekday": "Fri"
+  },
+  {
+    "date": "2020-12-26 00:00:00",
+    "start": "2020-12-25T19:00:00.000Z",
+    "end": "2020-12-26T19:00:00.000Z",
+    "name": "کرسمس کا اگلا دن",
+    "type": "optional",
+    "note": "Christian employees",
+    "rule": "12-26",
+    "_weekday": "Sat"
   }
 ]

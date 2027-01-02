@@ -1,5 +1,14 @@
 [
   {
+    "date": "2024-01-01 00:00:00",
+    "start": "2023-12-31T19:00:00.000Z",
+    "end": "2024-01-01T19:00:00.000Z",
+    "name": "New Year’s Day",
+    "type": "bank",
+    "rule": "01-01",
+    "_weekday": "Mon"
+  },
+  {
     "date": "2024-02-05 00:00:00",
     "start": "2024-02-04T19:00:00.000Z",
     "end": "2024-02-05T19:00:00.000Z",
@@ -7,6 +16,15 @@
     "type": "public",
     "rule": "02-05",
     "_weekday": "Mon"
+  },
+  {
+    "date": "2024-03-12 00:00:00",
+    "start": "2024-03-11T19:00:00.000Z",
+    "end": "2024-03-12T19:00:00.000Z",
+    "name": "بینک تعطیل (زکوٰۃ کی کٹوتی)",
+    "type": "bank",
+    "rule": "1 Ramadan since 2023",
+    "_weekday": "Tue"
   },
   {
     "date": "2024-03-23 00:00:00",
@@ -45,13 +63,23 @@
     "_weekday": "Tue"
   },
   {
-    "date": "2024-06-16 00:00:00 -0600",
-    "start": "2024-06-15T13:00:00.000Z",
-    "end": "2024-06-18T13:00:00.000Z",
+    "date": "2024-06-17 00:00:00",
+    "start": "2024-06-16T19:00:00.000Z",
+    "end": "2024-06-19T19:00:00.000Z",
     "name": "Feast of the Sacrifice (Eid al-Adha)",
     "type": "public",
-    "rule": "10 Dhu al-Hijjah P3D",
-    "_weekday": "Sun"
+    "rule": "2024-06-17 P3D",
+    "_weekday": "Mon"
+  },
+  {
+    "date": "2024-07-01 00:00:00",
+    "start": "2024-06-30T19:00:00.000Z",
+    "end": "2024-07-01T19:00:00.000Z",
+    "name": "بینک تعطیل",
+    "type": "bank",
+    "note": "Banks are closed to the public at the start of the fiscal year",
+    "rule": "07-01",
+    "_weekday": "Mon"
   },
   {
     "date": "2024-07-15 00:00:00 -0600",
@@ -97,5 +125,15 @@
     "type": "public",
     "rule": "12-25",
     "_weekday": "Wed"
+  },
+  {
+    "date": "2024-12-26 00:00:00",
+    "start": "2024-12-25T19:00:00.000Z",
+    "end": "2024-12-26T19:00:00.000Z",
+    "name": "کرسمس کا اگلا دن",
+    "type": "optional",
+    "note": "Christian employees",
+    "rule": "12-26",
+    "_weekday": "Thu"
   }
 ]
