@@ -1,6 +1,7 @@
 holidays:
   # @attrib https://en.wikipedia.org/wiki/Public_holidays_in_Costa_Rica
   # @source http://www.tse.go.cr/pdf/normativa/codigodetrabajo.pdf  ARTICULO 148
+  # @source https://bufetedecostarica.com/wp-content/uploads/2026/11/adicion-de-un-transitorio-al-articulo-148-de-la-ley-2-codigo-de-trabajo-de-27-de-agosto-de-1943-para-trasladar-los-feriados-a-los-lunes-con-el-fin-de_9875.pdf Ley 9875, moved days 2020-2024
   CR:
     names:
       es: Costa Rica
@@ -21,11 +22,31 @@ holidays:
         _name: easter
         type: observance
       04-11:
+        disable:
+          - "2023-04-11"
+          - "2024-04-11"
+        enable:
+          - "2023-04-10"
+          - "2024-04-15"
         name:
           es: Gesta Heroica de Juan Santamaría
       05-01:
+        disable:
+          - "2021-05-01"
+        enable:
+          - "2021-05-03"
         _name: 05-01
       07-25:
+        disable:
+          - "2020-07-25"
+          - "2021-07-25"
+          - "2023-07-25"
+          - "2024-07-25"
+        enable:
+          - "2020-07-27"
+          - "2021-07-26"
+          - "2023-07-24"
+          - "2024-07-29"
         name:
           en: Guanacaste Day
           es: Anexión del Partido de Nicoya
@@ -34,13 +55,54 @@ holidays:
           en: Our Lady of Los Ángeles
           es: Día de la Virgen de los Ángeles
       08-15:
+        disable:
+          - "2020-08-15"
+          - "2023-08-15"
+          - "2024-08-15"
+        enable:
+          - "2020-08-17"
+          - "2023-08-14"
+          - "2024-08-19"
         _name: Mothers Day
+      # @source https://www.mtss.go.cr/prensa/comunicados/2022/agosto/cp_034_2022.html
+      08-31 since 2022:
+        disable:
+          - "2022-08-31"
+          - "2023-08-31"
+        enable:
+          - "2022-09-04"
+          - "2023-09-03"
+        name:
+          en: Day of the Black Person and Afro-Costa Rican Culture
+          es: Día de la Persona Negra y la Cultura Afrocostarricense
       09-15:
+        disable:
+          - "2020-09-15"
+          - "2021-09-15"
+          - "2022-09-15"
+        enable:
+          - "2020-09-14"
+          - "2021-09-13"
+          - "2022-09-19"
         _name: Independence Day
-      10-12 if monday then previous friday:
+      # @source https://www.mtss.go.cr/prensa/comunicados/2018/octubre/cp_053_2018.html
+      10-12 if tuesday,wednesday,thursday,friday then next monday prior to 2020:
         name:
           en: Columbus Day
           es: Día de la Raza
+      # @source https://www.mtss.go.cr/prensa/comunicados/2020/octubre/cp_42_2020.html
+      12-01 since 2020:
+        disable:
+          - "2020-12-01"
+          - "2021-12-01"
+          - "2022-12-01"
+        enable:
+          - "2020-11-30"
+          - "2021-11-29"
+          - "2022-12-05"
+        name:
+          en: Army Abolition Day
+          es: Día de la Abolición del Ejército
       12-25:
         _name: 12-25
     # states:

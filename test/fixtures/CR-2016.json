@@ -90,13 +90,13 @@
     "_weekday": "Thu"
   },
   {
-    "date": "2016-10-12 00:00:00",
-    "start": "2016-10-12T06:00:00.000Z",
-    "end": "2016-10-13T06:00:00.000Z",
+    "date": "2016-10-17 00:00:00",
+    "start": "2016-10-17T06:00:00.000Z",
+    "end": "2016-10-18T06:00:00.000Z",
     "name": "Día de la Raza",
     "type": "public",
-    "rule": "10-12 if monday then previous friday",
-    "_weekday": "Wed"
+    "rule": "10-12 if tuesday,wednesday,thursday,friday then next monday prior to 2020",
+    "_weekday": "Mon"
   },
   {
     "date": "2016-12-25 00:00:00",

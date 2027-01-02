@@ -45,22 +45,22 @@
     "_weekday": "Sun"
   },
   {
-    "date": "2021-05-01 00:00:00",
-    "start": "2021-05-01T06:00:00.000Z",
-    "end": "2021-05-02T06:00:00.000Z",
+    "date": "2021-05-03 00:00:00",
+    "start": "2021-05-03T06:00:00.000Z",
+    "end": "2021-05-04T06:00:00.000Z",
     "name": "Día del Trabajador",
     "type": "public",
     "rule": "05-01",
-    "_weekday": "Sat"
+    "_weekday": "Mon"
   },
   {
-    "date": "2021-07-25 00:00:00",
-    "start": "2021-07-25T06:00:00.000Z",
-    "end": "2021-07-26T06:00:00.000Z",
+    "date": "2021-07-26 00:00:00",
+    "start": "2021-07-26T06:00:00.000Z",
+    "end": "2021-07-27T06:00:00.000Z",
     "name": "Anexión del Partido de Nicoya",
     "type": "public",
     "rule": "07-25",
-    "_weekday": "Sun"
+    "_weekday": "Mon"
   },
   {
     "date": "2021-08-02 00:00:00",
@@ -81,22 +81,22 @@
     "_weekday": "Sun"
   },
   {
-    "date": "2021-09-15 00:00:00",
-    "start": "2021-09-15T06:00:00.000Z",
-    "end": "2021-09-16T06:00:00.000Z",
+    "date": "2021-09-13 00:00:00",
+    "start": "2021-09-13T06:00:00.000Z",
+    "end": "2021-09-14T06:00:00.000Z",
     "name": "Día de la Independencia",
     "type": "public",
     "rule": "09-15",
-    "_weekday": "Wed"
+    "_weekday": "Mon"
   },
   {
-    "date": "2021-10-12 00:00:00",
-    "start": "2021-10-12T06:00:00.000Z",
-    "end": "2021-10-13T06:00:00.000Z",
-    "name": "Día de la Raza",
+    "date": "2021-11-29 00:00:00",
+    "start": "2021-11-29T06:00:00.000Z",
+    "end": "2021-11-30T06:00:00.000Z",
+    "name": "Día de la Abolición del Ejército",
     "type": "public",
-    "rule": "10-12 if monday then previous friday",
-    "_weekday": "Tue"
+    "rule": "12-01 since 2020",
+    "_weekday": "Mon"
   },
   {
     "date": "2021-12-25 00:00:00",

@@ -81,6 +81,15 @@
     "_weekday": "Wed"
   },
   {
+    "date": "2029-08-31 00:00:00",
+    "start": "2029-08-31T06:00:00.000Z",
+    "end": "2029-09-01T06:00:00.000Z",
+    "name": "Día de la Persona Negra y la Cultura Afrocostarricense",
+    "type": "public",
+    "rule": "08-31 since 2022",
+    "_weekday": "Fri"
+  },
+  {
     "date": "2029-09-15 00:00:00",
     "start": "2029-09-15T06:00:00.000Z",
     "end": "2029-09-16T06:00:00.000Z",
@@ -90,13 +99,13 @@
     "_weekday": "Sat"
   },
   {
-    "date": "2029-10-12 00:00:00",
-    "start": "2029-10-12T06:00:00.000Z",
-    "end": "2029-10-13T06:00:00.000Z",
-    "name": "Día de la Raza",
+    "date": "2029-12-01 00:00:00",
+    "start": "2029-12-01T06:00:00.000Z",
+    "end": "2029-12-02T06:00:00.000Z",
+    "name": "Día de la Abolición del Ejército",
     "type": "public",
-    "rule": "10-12 if monday then previous friday",
-    "_weekday": "Fri"
+    "rule": "12-01 since 2020",
+    "_weekday": "Sat"
   },
   {
     "date": "2029-12-25 00:00:00",
