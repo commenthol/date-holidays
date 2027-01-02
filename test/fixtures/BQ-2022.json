@@ -41,7 +41,7 @@
     "end": "2022-04-28T04:00:00.000Z",
     "name": "Koningsdag",
     "type": "public",
-    "rule": "04-27",
+    "rule": "04-27 if sunday then previous saturday since 2014",
     "_weekday": "Wed"
   },
   {
