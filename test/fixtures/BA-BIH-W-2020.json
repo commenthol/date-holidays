@@ -23,6 +23,7 @@
     "end": "2020-01-06T23:00:00.000Z",
     "name": "Bogojavljenje ili Sveta tri kralja",
     "type": "public",
+    "note": "Catholic believers",
     "rule": "01-06",
     "_weekday": "Mon"
   },
@@ -31,7 +32,8 @@
     "start": "2020-01-06T23:00:00.000Z",
     "end": "2020-01-07T23:00:00.000Z",
     "name": "Pravoslavni Božić",
-    "type": "public",
+    "type": "optional",
+    "note": "Orthodox believers",
     "rule": "julian 12-25",
     "_weekday": "Tue"
   },
@@ -40,7 +42,8 @@
     "start": "2020-01-13T23:00:00.000Z",
     "end": "2020-01-14T23:00:00.000Z",
     "name": "Pravoslavni novogodišnji dan",
-    "type": "public",
+    "type": "optional",
+    "note": "Orthodox believers",
     "rule": "julian 01-01",
     "_weekday": "Tue"
   },
@@ -58,7 +61,8 @@
     "start": "2020-04-11T22:00:00.000Z",
     "end": "2020-04-12T22:00:00.000Z",
     "name": "Vaskrs",
-    "type": "public",
+    "type": "optional",
+    "note": "Catholic believers",
     "rule": "easter",
     "_weekday": "Sun"
   },
@@ -68,6 +72,7 @@
     "end": "2020-04-13T22:00:00.000Z",
     "name": "Uskrsni ponedjeljak",
     "type": "public",
+    "note": "Catholic believers",
     "rule": "easter 1",
     "_weekday": "Mon"
   },
@@ -76,7 +81,8 @@
     "start": "2020-04-18T22:00:00.000Z",
     "end": "2020-04-19T22:00:00.000Z",
     "name": "Pravoslavni Vaskrs",
-    "type": "public",
+    "type": "optional",
+    "note": "Orthodox believers",
     "rule": "orthodox",
     "_weekday": "Sun"
   },
@@ -103,9 +109,19 @@
     "start": "2020-05-23T16:00:00.000Z",
     "end": "2020-05-26T16:00:00.000Z",
     "name": "Ramazanski bajram",
-    "type": "public",
+    "type": "optional",
+    "note": "Muslim believers",
     "rule": "1 Shawwal P3D",
     "_weekday": "Sun"
+  },
+  {
+    "date": "2020-05-30 00:00:00",
+    "start": "2020-05-29T22:00:00.000Z",
+    "end": "2020-05-30T22:00:00.000Z",
+    "name": "Dan svehrvatske državnosti",
+    "type": "public",
+    "rule": "05-30",
+    "_weekday": "Sat"
   },
   {
     "date": "2020-06-11 00:00:00",
@@ -113,6 +129,7 @@
     "end": "2020-06-11T22:00:00.000Z",
     "name": "Tijelovo",
     "type": "public",
+    "note": "Catholic believers",
     "rule": "easter 60",
     "_weekday": "Thu"
   },
@@ -121,7 +138,8 @@
     "start": "2020-07-30T16:00:00.000Z",
     "end": "2020-08-03T16:00:00.000Z",
     "name": "Kurbanski bajram",
-    "type": "public",
+    "type": "optional",
+    "note": "Muslim believers",
     "rule": "10 Dhu al-Hijjah P4D",
     "_weekday": "Fri"
   },
@@ -131,6 +149,7 @@
     "end": "2020-08-15T22:00:00.000Z",
     "name": "Velika Gospa",
     "type": "public",
+    "note": "Catholic believers",
     "rule": "08-15",
     "_weekday": "Sat"
   },
@@ -139,7 +158,8 @@
     "start": "2020-08-19T16:00:00.000Z",
     "end": "2020-08-20T16:00:00.000Z",
     "name": "Nova hidžretska godina",
-    "type": "public",
+    "type": "optional",
+    "note": "Muslim believers",
     "rule": "1 Muharram",
     "_weekday": "Thu"
   },
@@ -148,8 +168,8 @@
     "start": "2020-08-27T22:00:00.000Z",
     "end": "2020-08-28T22:00:00.000Z",
     "name": "Velika Gospa",
-    "type": "public",
-    "note": "orthodox",
+    "type": "optional",
+    "note": "Orthodox believers",
     "rule": "julian 08-15",
     "_weekday": "Fri"
   },
@@ -158,7 +178,8 @@
     "start": "2020-10-28T17:00:00.000Z",
     "end": "2020-10-29T17:00:00.000Z",
     "name": "Mevlud",
-    "type": "public",
+    "type": "optional",
+    "note": "Muslim believers",
     "rule": "12 Rabi al-awwal",
     "_weekday": "Thu"
   },
@@ -168,6 +189,7 @@
     "end": "2020-11-01T23:00:00.000Z",
     "name": "Dita e të gjithë Shenjtorëve",
     "type": "public",
+    "note": "Catholic believers",
     "rule": "11-01",
     "_weekday": "Sun"
   },
@@ -177,8 +199,27 @@
     "end": "2020-11-02T23:00:00.000Z",
     "name": "Dušni dan",
     "type": "public",
+    "note": "Catholic believers",
     "rule": "11-02",
     "_weekday": "Mon"
+  },
+  {
+    "date": "2020-11-18 00:00:00",
+    "start": "2020-11-17T23:00:00.000Z",
+    "end": "2020-11-18T23:00:00.000Z",
+    "name": "Dan utemeljenja Hrvatske zajednice Herceg-Bosne i Dan Županije Zapadnohercegovačke",
+    "type": "public",
+    "rule": "11-18",
+    "_weekday": "Wed"
+  },
+  {
+    "date": "2020-11-25 00:00:00",
+    "start": "2020-11-24T23:00:00.000Z",
+    "end": "2020-11-25T23:00:00.000Z",
+    "name": "Dan državnosti",
+    "type": "public",
+    "rule": "11-25",
+    "_weekday": "Wed"
   },
   {
     "date": "2020-12-25 00:00:00",
@@ -186,6 +227,7 @@
     "end": "2020-12-25T23:00:00.000Z",
     "name": "Božić",
     "type": "public",
+    "note": "Catholic believers",
     "rule": "12-25",
     "_weekday": "Fri"
   },
@@ -195,6 +237,7 @@
     "end": "2020-12-26T23:00:00.000Z",
     "name": "Sveti Stjepan",
     "type": "public",
+    "note": "Catholic believers",
     "rule": "12-26",
     "_weekday": "Sat"
   }
