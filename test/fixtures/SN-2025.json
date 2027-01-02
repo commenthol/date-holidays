@@ -9,18 +9,9 @@
     "_weekday": "Wed"
   },
   {
-    "date": "2025-03-30 00:00:00 -0600",
-    "start": "2025-03-29T18:00:00.000Z",
-    "end": "2025-03-30T18:00:00.000Z",
-    "name": "Fête de fin du Ramadan",
-    "type": "public",
-    "rule": "1 Shawwal and if sunday then next monday",
-    "_weekday": "Sun"
-  },
-  {
-    "date": "2025-03-31 00:00:00 -0600",
-    "start": "2025-03-30T18:00:00.000Z",
-    "end": "2025-03-31T18:00:00.000Z",
+    "date": "2025-03-31 00:00:00",
+    "start": "2025-03-31T00:00:00.000Z",
+    "end": "2025-04-01T00:00:00.000Z",
     "name": "Fête de fin du Ramadan",
     "type": "public",
     "rule": "1 Shawwal and if sunday then next monday",
@@ -63,13 +54,13 @@
     "_weekday": "Thu"
   },
   {
-    "date": "2025-06-06 00:00:00 -0600",
-    "start": "2025-06-05T18:00:00.000Z",
-    "end": "2025-06-06T18:00:00.000Z",
+    "date": "2025-06-07 00:00:00",
+    "start": "2025-06-07T00:00:00.000Z",
+    "end": "2025-06-08T00:00:00.000Z",
     "name": "Fête du mouton",
     "type": "public",
     "rule": "10 Dhu al-Hijjah and if sunday then next monday",
-    "_weekday": "Fri"
+    "_weekday": "Sat"
   },
   {
     "date": "2025-06-09 00:00:00",
@@ -90,13 +81,13 @@
     "_weekday": "Sat"
   },
   {
-    "date": "2025-08-12 00:00:00 -0600",
-    "start": "2025-08-11T18:00:00.000Z",
-    "end": "2025-08-12T18:00:00.000Z",
+    "date": "2025-08-13 00:00:00",
+    "start": "2025-08-13T00:00:00.000Z",
+    "end": "2025-08-14T00:00:00.000Z",
     "name": "Magal de Touba",
     "type": "public",
     "rule": "18 Safar",
-    "_weekday": "Tue"
+    "_weekday": "Wed"
   },
   {
     "date": "2025-08-15 00:00:00",
