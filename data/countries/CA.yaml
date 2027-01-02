@@ -152,6 +152,11 @@ holidays:
               fr: Fête de la famille
             active:
               - from: 2019
+          # @source https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/statutory-holidays
+          09-30 since 2023:
+            name:
+              en: National Day for Truth and Reconciliation
+              fr: Journée nationale de la vérité et de la réconciliation
       MB:
         name: Manitoba
         zones:
@@ -179,6 +184,11 @@ holidays:
               en: Remembrance Day
               fr: Jour du Souvenir
             type: optional
+          # @source https://web2.gov.mb.ca/bills/43-1/b004e.php
+          09-30 since 2024:
+            name:
+              en: National Day for Truth and Reconciliation
+              fr: Journée nationale de la vérité et de la réconciliation
       NB:
         name: New Brunswick
         zones:
@@ -309,6 +319,11 @@ holidays:
           # @source https://my.hr.gov.nt.ca/employees/leave-time/statutory-holidays
           12-26:
             _name: 12-26
+          # @source https://www.gov.nt.ca/en/newsroom/national-day-truth-and-reconciliation-declared-statutory-holiday-northwest-territories
+          09-30 since 2022:
+            name:
+              en: National Day for Truth and Reconciliation
+              fr: Journée nationale de la vérité et de la réconciliation
       NU:
         name: Nunavut
         zones:
@@ -340,6 +355,11 @@ holidays:
               en: Remembrance Day
               fr: Jour du Souvenir
           09-30 since 2021: false
+          # @source https://nunavutlegislation.ca/en/file-download/download/public/7172
+          09-30 since 2022:
+            name:
+              en: National Day for Truth and Reconciliation
+              fr: Journée nationale de la vérité et de la réconciliation
       "ON":
         name: Ontario
         zones:
@@ -397,6 +417,11 @@ holidays:
               en: Remembrance Day
               fr: Jour du Souvenir
           09-30 since 2021: false
+          # @source https://www.princeedwardisland.ca/en/information/workforce-and-advanced-learning/paid-holidays
+          09-30 since 2022:
+            name:
+              en: National Day for Truth and Reconciliation
+              fr: Journée nationale de la vérité et de la réconciliation
       # @source https://www.cnesst.gouv.qc.ca/en/working-conditions/leave/statutory-holidays/statutory-holidays
       QC:
         name: Quebec
@@ -486,3 +511,8 @@ holidays:
             name:
               en: National Indigenous Peoples Day
               fr: Journée nationale des Autochthones
+          # @source https://yukon.ca/en/find-yukon-statutory-holiday
+          09-30 since 2023:
+            name:
+              en: National Day for Truth and Reconciliation
+              fr: Journée nationale de la vérité et de la réconciliation

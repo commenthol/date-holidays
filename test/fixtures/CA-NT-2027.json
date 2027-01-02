@@ -121,9 +121,8 @@
     "start": "2027-09-30T06:00:00.000Z",
     "end": "2027-10-01T06:00:00.000Z",
     "name": "National Day for Truth and Reconciliation",
-    "type": "observance",
-    "note": "Not a paid statutory holiday in all provinces and territories; Only federally-regulated employers governed by the Canada Labour Code are required to give their employees a paid day off work",
-    "rule": "09-30 since 2021",
+    "type": "public",
+    "rule": "09-30 since 2022",
     "_weekday": "Thu"
   },
   {
